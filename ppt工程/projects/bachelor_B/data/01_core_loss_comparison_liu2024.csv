@@ -1,0 +1,6 @@
+sample_id,alloy_composition,phase_state,density_g_cm3,permeability_1kHz,core_loss_100kHz_50mT_mW_cm3,measurement_condition,source_locator
+FeSiB-SS,Fe78Si9B13,Amorphous,5.82,28.2,59.1,"100 kHz, 50 mT, 1 wt% resin, 800 MPa, 423K 1h + 673K 1h N2","Liu et al., JMPT 333 (2024) 118610, p8, Fig5f"
+FeSiBCuNb-SS,Fe73.5Si13.5B9Cu1Nb3,Amorphous,5.85,28.5,70.1,"100 kHz, 50 mT, 1 wt% resin, 800 MPa, 423K 1h + 673K 1h N2","Liu et al., JMPT 333 (2024) 118610, p8, Fig5f"
+FeSi-SS,Fe94.2Si5.8,Crystalline,6.15,20.4,122.6,"100 kHz, 50 mT, 1 wt% resin, 800 MPa, 423K 1h + 673K 1h N2","Liu et al., JMPT 333 (2024) 118610, p8, Fig5f"
+FeSiB-LS,Fe78Si9B13 (Large size),Amorphous,5.71,29.1,150.3,"100 kHz, 50 mT, 1 wt% resin, 800 MPa, 423K 1h + 673K 1h N2 (D50=10.3um)","Liu et al., JMPT 333 (2024) 118610, p8, Fig5f"
+FeSiB-CS,Fe78Si9B13 (Commercial atomized),Amorphous,5.62,30.6,198.5,"100 kHz, 50 mT, 1 wt% resin, 800 MPa, 423K 1h + 673K 1h N2 (no in-situ oxide layer)","Liu et al., JMPT 333 (2024) 118610, p8, Fig5f"

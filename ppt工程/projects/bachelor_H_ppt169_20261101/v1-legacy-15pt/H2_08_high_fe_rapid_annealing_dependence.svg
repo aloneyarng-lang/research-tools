@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="1280" height="8" fill="#0352A4"/>
+  
+  <!-- Header & Logo -->
+  <text x="60" y="52" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4" letter-spacing="1">候选稿 H2-08 · 特种装备依赖反思</text>
+  <text x="60" y="90" font-size="28" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0F172A">无Cu/Nb高Fe体系工艺依赖：秒级接触快热与装备壁垒</text>
+  <line x1="60" y1="108" x2="1220" y2="108" stroke="#CBD5E1" stroke-width="1.5"/>
+  <image href="../images/buaa_logo.png" x="1060" y="28" width="160" height="36" preserveAspectRatio="xMidYMid meet"/>
+
+  <!-- Left: Li 2021 Case Study -->
+  <g transform="translate(60, 126)">
+    <rect width="565" height="510" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+    <rect width="565" height="42" rx="6" fill="#EBF3FB"/>
+    <text x="20" y="28" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4">Li 2021 Materials Today 反例实证核验 [S5/F014-F015]</text>
+
+    <g transform="translate(24, 60)">
+      <text x="0" y="24" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0F172A">成分设计：Fe85.5B10Si2P2C0.5 (不含Cu/Nb)</text>
+      <text x="0" y="56" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 理论突破：ΔTx=Tx2-Tx1 达 143 ℃，优化后 Bs 达 1.87 T；</text>
+      <text x="0" y="84" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 摆脱了昂贵的 Cu/Nb 微合金化添加剂，极具学术新意。</text>
+
+      <line x1="0" y1="110" x2="517" y2="110" stroke="#CBD5E1" stroke-width="1"/>
+
+      <rect y="125" width="517" height="150" rx="4" fill="#FFFFFF" stroke="#0352A4" stroke-width="1.5"/>
+      <text x="16" y="32" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4">其性能达成的绝对硬件前提：自制接触式秒级快退火</text>
+      <text x="16" y="65" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 依赖铜块接触传热实现超高升温速率 (文献称 ~10⁴ ℃/s)；</text>
+      <text x="16" y="95" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#C00000">• 退火时间必须极其精确地控制在 <tspan font-weight="bold">12 秒！</tspan> (470~520 ℃)；</text>
+      <text x="16" y="125" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 12 秒处理获得 ~21 nm 细晶，普通退火试样晶粒粗大且软磁恶化。</text>
+
+      <rect y="295" width="517" height="120" rx="4" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+      <text x="16" y="30" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0F172A">科学界限核实：</text>
+      <text x="16" y="58" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">文中宣称的“优良制造性”仅针对其特定自制快热装置下的甩带；未取得同配方经水中放电制粉后的同工况直接证据！</text>
+    </g>
+  </g>
+
+  <!-- Right: Undergraduate Lab Reality -->
+  <g transform="translate(655, 126)">
+    <rect width="565" height="510" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+    <rect width="565" height="42" rx="6" fill="#FEE2E2"/>
+    <text x="20" y="28" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#B91C1C">本科毕设现实断层：常规装备无法跨越的鸿沟</text>
+
+    <g transform="translate(24, 60)">
+      <text x="0" y="24" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#B91C1C">1. 实验室退火炉升温速率断层</text>
+      <text x="0" y="56" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 普通实验室管式炉升温速率仅 10~20 ℃/min，升温需半小时；</text>
+      <text x="0" y="84" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 在慢速升温过程中，高Fe无Nb合金的晶粒必然发生恶性粗化；</text>
+      <text x="0" y="112" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 根本无法实现 12 秒恒温即停的纳秒/微秒级响应。</text>
+
+      <line x1="0" y1="135" x2="517" y2="135" stroke="#E2E8F0" stroke-width="1"/>
+
+      <text x="0" y="165" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#B91C1C">2. 微细粉末无法采用“接触传导”快退火</text>
+      <text x="0" y="196" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• Li 2021 的接触退火是针对连续平整的带材设计的；</text>
+      <text x="0" y="224" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 微米级微球粉末导热热阻极大，夹压接触退火极易导致粉末冷焊烧结；</text>
+      <text x="0" y="252" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 无法将薄带快退火工艺直接套用到放电粉末后处理上。</text>
+
+      <rect y="295" width="517" height="120" rx="4" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1"/>
+      <text x="16" y="32" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#B91C1C">选型裁决：</text>
+      <text x="16" y="62" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#7F1D1D">本科绝不可将高Fe快退火作为方案；<tspan x="16" dy="24">若无专用装备，工程上绝对不可行。</tspan></text>
+    </g>
+  </g>
+
+  <!-- Footer Info -->
+  <text x="60" y="680" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#64748B">北京航空航天大学 本科毕业设计材料选型论证 · 批次H候选稿</text>
+  <text x="1160" y="680" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4">第 19 页</text>
+</svg>

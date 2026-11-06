@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" lang="zh-CN" font-family="'Microsoft YaHei', Arial, sans-serif">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <!-- Header Section -->
+  <g id="Header">
+    <text x="60" y="46" font-size="18" font-weight="bold" fill="#0352A4" letter-spacing="1.5">02 / 实验证据 · STRUCTURE &amp;amp; SURFACE</text>
+    <text x="60" y="82" font-size="30" font-weight="bold" fill="#0F172A">放电微球微观非晶结构确认与表面绝缘钝化层分析</text>
+    <image href="../images/buaa_logo.png" x="1050" y="32" width="160" height="36" preserveAspectRatio="xMidYMid meet"/>
+    <line x1="60" y1="104" x2="1220" y2="104" stroke="#CBD5E1" stroke-width="1.5"/>
+  </g>
+
+  <!-- Left Card: XRD & TEM Evidence -->
+  <g transform="translate(60 125)">
+    <rect width="560" height="450" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+    <rect width="560" height="48" rx="8" fill="#0352A4"/>
+    <rect y="36" width="560" height="12" fill="#0352A4"/>
+    <text x="20" y="32" font-size="22" font-weight="bold" fill="#FFFFFF">微球物相结构与磁性保持 [F004, F005]</text>
+
+    <g transform="translate(20 70)">
+      <text x="0" y="24" font-size="20" font-weight="bold" fill="#0352A4">1. XRD 非晶弥散宽峰确认：</text>
+      <text x="0" y="54" font-size="20" fill="#0F172A">在 2.52 mJ 较高能量放电下，FeSiB 与</text>
+      <text x="0" y="82" font-size="20" fill="#0F172A">FeSiBCuNb 两种粉末 XRD 均仅有弥散漫散峰，</text>
+      <text x="0" y="110" font-size="20" font-weight="bold" fill="#059669">未见任何晶态衍射锐峰，证实保持完全非晶。</text>
+
+      <line x1="0" y1="130" x2="520" y2="130" stroke="#E2E8F0" stroke-width="1"/>
+
+      <text x="0" y="160" font-size="20" font-weight="bold" fill="#0352A4">2. TEM / SAED 选区衍射：</text>
+      <text x="0" y="190" font-size="20" fill="#0F172A">透射电镜微观分析显示，典型微球内部与表层</text>
+      <text x="0" y="218" font-size="20" fill="#0F172A">均呈现完全非晶电子衍射环（无晶格条纹）。</text>
+
+      <line x1="0" y1="238" x2="520" y2="238" stroke="#E2E8F0" stroke-width="1"/>
+
+      <text x="0" y="268" font-size="20" font-weight="bold" fill="#0352A4">3. 室温饱和磁化强度保持：</text>
+      <text x="0" y="298" font-size="20" fill="#0F172A">室温 ±20 kOe 下测量 VSM 磁滞回线，放电粉体</text>
+      <text x="0" y="326" font-size="20" fill="#059669">与母合金薄带的 Ms 基本完全相同，无磁性劣化。</text>
+    </g>
+
+    <rect x="20" y="415" width="520" height="26" rx="4" fill="#EFF6FF"/>
+    <text x="30" y="434" font-size="18" fill="#1D4ED8">来源：Liu et al., JMPT 2024, PDF p8 正文及 Fig.5a-b</text>
+  </g>
+
+  <!-- Right Card: AES Oxide Layer & Light Element Boundaries -->
+  <g transform="translate(660 125)">
+    <rect width="560" height="450" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+    <rect width="560" height="48" rx="8" fill="#1E293B"/>
+    <rect y="36" width="560" height="12" fill="#1E293B"/>
+    <text x="20" y="32" font-size="22" font-weight="bold" fill="#FFFFFF">微球表面原位钝化层特征 [F004, F010]</text>
+
+    <g transform="translate(20 70)">
+      <text x="0" y="24" font-size="20" font-weight="bold" fill="#0F172A">1. AES 俄歇深度剖析事实：</text>
+      <text x="0" y="54" font-size="20" fill="#0F172A">对典型约 9~10 μm 微球表面进行 AES 深度剖析，</text>
+      <text x="0" y="82" font-size="20" fill="#0352A4">测得厚度约 40 nm 的富氧原位绝缘钝化层。</text>
+      <text x="0" y="110" font-size="18" fill="#64748B">注：正文称颗粒约 9 μm，图注称约 10 μm (近似范围)。</text>
+
+      <line x1="0" y1="130" x2="520" y2="130" stroke="#E2E8F0" stroke-width="1"/>
+
+      <text x="0" y="160" font-size="20" font-weight="bold" fill="#0F172A">2. 原位绝缘层的重要工程意义：</text>
+      <text x="0" y="190" font-size="20" fill="#0F172A">水下放电自发形成的纳米级富氧层天然提供颗粒间</text>
+      <text x="0" y="218" font-size="20" fill="#0F172A">电阻屏障，大幅降低压制磁粉芯的层间涡流损耗。</text>
+
+      <line x1="0" y1="238" x2="520" y2="238" stroke="#E2E8F0" stroke-width="1"/>
+
+      <text x="0" y="268" font-size="20" font-weight="bold" fill="#DC2626">3. 严正科学边界声明：</text>
+      <text x="0" y="298" font-size="20" fill="#0F172A">1. 40 nm 为典型微球单点证据，非全粉末平均值。</text>
+      <text x="0" y="326" font-size="20" fill="#0F172A">2. 普通 SEM/EDS 难以精确验收轻元素 (B/C/O)。</text>
+    </g>
+
+    <rect x="20" y="415" width="520" height="26" rx="4" fill="#FEF2F2"/>
+    <text x="30" y="434" font-size="18" fill="#B91C1C">事实边界：F004, F010；XRD未见氧化物峰不等于无富氧层</text>
+  </g>
+
+  <!-- Bottom Takeaway -->
+  <g transform="translate(60 595)">
+    <rect width="1160" height="75" rx="6" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.5"/>
+    <text x="24" y="32" font-size="20" font-weight="bold" fill="#0F172A">学术严谨性结论：</text>
+    <text x="190" y="32" font-size="20" fill="#334155">实验证明水介质放电兼具“完全保持非晶态超急冷”与“表面原位生成纳米绝缘层”双重优势；</text>
+    <text x="24" y="58" font-size="20" fill="#334155">但本科表征中切忌将 EDS 测得的相对氧含量当作定量绝缘厚度依据，必须保持证据透明度。</text>
+  </g>
+</svg>

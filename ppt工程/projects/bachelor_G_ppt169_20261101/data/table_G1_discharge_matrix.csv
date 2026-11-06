@@ -1,0 +1,5 @@
+group,discharge_condition,energy_level_mJ,expected_D50_um,expected_D99_um,primary_control,inspection_target,literature_reference
+E1,低能量脉冲,1.0-1.2,3.5-4.0,11.5-13.0,低峰值电流/短脉宽,亚微米细粉产率与非晶保留,Liu2024 JMPT p4-5 (1.08 mJ / D50 3.9 um)
+E2,基准放电工况,1.5-1.6,4.2-4.8,13.5-15.0,标定送进速度与脉冲匹配,制粉产率与粒径分布平衡基准,Liu2024 JMPT p4-5 (1.56 mJ / D50 4.5 um)
+E3,中高能量工况,1.9-2.1,4.8-5.3,15.0-16.5,增大电极间距/提升放电能量,考察能量与颗粒粗化正相关性,Liu2024 JMPT p4-5 (1.98 mJ / D50 5.0 um)
+E4,极限放电工况,2.5-2.6,5.5-6.2,17.0-18.5,接近额定功率限值放电,考察热积累与非晶稳定性边界,Liu2024 JMPT p4-5 (2.52 mJ / D50 5.9 um)

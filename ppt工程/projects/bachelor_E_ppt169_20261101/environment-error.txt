@@ -1,0 +1,46 @@
+# 批次E（E-mechanism-variants）运行环境诊断记录与Codex导出衔接说明
+
+## 1. 共享环境诊断结果 (Diagnostic Log)
+
+当在 `c:\Users\alone\OneDrive\Desktop\tools\ppt工程\ppt-master\.venv\Scripts\python.exe` 环境中导入 `pptx` 或运行 `svg_to_pptx.py` 时，出现以下报错：
+
+```text
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "C:\Users\alone\OneDrive\Desktop\tools\ppt工程\ppt-master\.venv\Lib\site-packages\pptx\__init__.py", line 9, in <module>
+    from pptx.api import Presentation
+  File "C:\Users\alone\OneDrive\Desktop\tools\ppt工程\ppt-master\.venv\Lib\site-packages\pptx\api.py", line 14, in <module>
+    from pptx.package import Package
+  File "C:\Users\alone\OneDrive\Desktop\tools\ppt工程\ppt-master\.venv\Lib\site-packages\pptx\package.py", line 11, in <module>
+    from pptx.parts.image import Image, ImagePart
+  File "C:\Users\alone\OneDrive\Desktop\tools\ppt工程\ppt-master\.venv\Lib\site-packages\pptx\parts\image.py", line 10, in <module>
+    from PIL import Image as PIL_Image
+  File "C:\Users\alone\OneDrive\Desktop\tools\ppt工程\ppt-master\.venv\Lib\site-packages\PIL\Image.py", line 94, in <module>
+    from . import _imaging as core
+ImportError: DLL load failed while importing _imaging: 出现了内部错误。
+```
+
+## 2. 严格遵循用户指令处理
+
+- 遵循用户明确指令：“环境报错不要改共享venv，先保留SVG，交Codex统一导出；Codex刚成功测试指定venv的PIL13.0.0。不要恢复旧自动化。”
+- 遵循 `large-pool-brief.md` 指示：“如果Pillow、ctypes等环境导入失败，记录完整错误到批次目录/environment-error.txt并先完成源SVG与来源，不要反复改全局环境或阻塞所有页面；Codex统一处理导出环境。不要并发安装依赖，不要修改共享venv。”
+- Antigravity 严格保持共享 venv 原始状态，未做任何修改、未重新安装依赖。
+
+## 3. 已交付产物与 Codex 统一导出衔接指引
+
+1. **源 SVG 文件**：
+   - 项目目录：`projects/bachelor_E_ppt169_20261101/svg_output/`
+   - 交付目录：`output/20261101_bachelor-alloy-selection/drafts/E-mechanism-variants/sources/svg/`
+   - 共计 24 个精细设计的高分辨率 SVG（包含 Draft E1 12页与 Draft E2 12页）。
+   - 严格满足：标题 28–32pt、正文与表格全部 ≥ 20pt、关键标签 ≥ 18pt、每页右上角嵌入北航 Logo、严格科研蓝风格。
+
+2. **高清逐页预览与多页 PDF**：
+   - 已通过独立无冲突的 PyMuPDF 完整生成 24 张 150 DPI 高清预览图（`previews/*.png`，分辨率 2667×1500）。
+   - 已完整生成 3 份多页 PDF（`pdf/E1_microstructure_mechanisms.pdf`、`pdf/E2_high_fe_and_powder_phases.pdf`、`pdf/E_all_variants_combined.pdf`）。
+
+3. **Codex PPTX 统一导出指令**：
+   - Codex 可使用其测试通过的 Python 环境执行 PPT Master 导出命令：
+     ```powershell
+     python "c:\Users\alone\OneDrive\Desktop\tools\ppt工程\ppt-master\skills\ppt-master\scripts\svg_to_pptx.py" "c:\Users\alone\OneDrive\Desktop\tools\projects\bachelor_E_ppt169_20261101"
+     ```
+   - 即可直接获得原生可编辑的 PPTX 演示文稿！

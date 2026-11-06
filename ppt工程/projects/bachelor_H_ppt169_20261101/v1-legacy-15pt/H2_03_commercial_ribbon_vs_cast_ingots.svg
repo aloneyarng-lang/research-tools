@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="1280" height="8" fill="#0352A4"/>
+  
+  <!-- Header & Logo -->
+  <text x="60" y="52" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4" letter-spacing="1">候选稿 H2-03 · 原料工程落地性</text>
+  <text x="60" y="90" font-size="28" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0F172A">商用连续非晶薄带 vs 实验室自铸电极：工程落地鸿沟</text>
+  <line x1="60" y1="108" x2="1220" y2="108" stroke="#CBD5E1" stroke-width="1.5"/>
+  <image href="../images/buaa_logo.png" x="1060" y="28" width="160" height="36" preserveAspectRatio="xMidYMid meet"/>
+
+  <!-- Left: Commercial Ribbon -->
+  <g transform="translate(60, 126)">
+    <rect width="565" height="510" rx="6" fill="#F8FAFC" stroke="#0352A4" stroke-width="2"/>
+    <rect width="565" height="42" rx="6" fill="#EBF3FB"/>
+    <text x="20" y="28" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4">推荐方案：商用 1K101 (Fe78Si9B13) 连续薄带</text>
+
+    <g transform="translate(24, 60)">
+      <text x="0" y="24" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#059669">1. 几何尺寸微米级精准控制</text>
+      <text x="0" y="56" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 标准卷材厚度 ~30 μm，公差±2 μm，宽 50 mm；</text>
+      <text x="0" y="84" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 薄带横截面极小，放电端面电流集中，电弧击穿点高度确定；</text>
+      <text x="0" y="112" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 送料机构步进平稳，极间间隙动态跟踪响应极快。</text>
+
+      <line x1="0" y1="135" x2="517" y2="135" stroke="#E2E8F0" stroke-width="1"/>
+
+      <text x="0" y="165" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#059669">2. 机械韧性与连续放电工艺鲁棒性</text>
+      <text x="0" y="196" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 单辊急冷非晶带韧性极好，耐反复弯折而不脆断；</text>
+      <text x="0" y="224" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 支持连续供料放电数小时，单次实验粉末产出达百克级；</text>
+      <text x="0" y="252" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 工业流水线品质，杜绝原材料成分宏观偏析与批次波动。</text>
+
+      <rect y="295" width="517" height="120" rx="4" fill="#FFFFFF" stroke="#0352A4" stroke-width="1.5"/>
+      <text x="16" y="32" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4">本科落地评级：【最高可行度 A+】</text>
+      <text x="16" y="62" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#0F172A">开箱即用，省去繁杂的前处理，将100%精力和机时投入放电制粉核心参数探索，确保论文准时交付。</text>
+    </g>
+  </g>
+
+  <!-- Right: Cast Ingots -->
+  <g transform="translate(655, 126)">
+    <rect width="565" height="510" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+    <rect width="565" height="42" rx="6" fill="#FEE2E2"/>
+    <text x="20" y="28" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#B91C1C">对照反思：实验室自配母合金熔炼铸锭</text>
+
+    <g transform="translate(24, 60)">
+      <text x="0" y="24" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#B91C1C">1. 铸造块体与电极加工缺陷严重</text>
+      <text x="0" y="56" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 高Fe/高P配方需高真空电弧炉自熔炼，P、B元素挥发大；</text>
+      <text x="0" y="84" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 铜模吸铸棒材（Φ10 mm）存在内部缩孔、气孔及成分偏析；</text>
+      <text x="0" y="112" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 线切割制备电极耗费漫长时间，且电极截面大、放电电弧游走漂移。</text>
+
+      <line x1="0" y1="135" x2="517" y2="135" stroke="#E2E8F0" stroke-width="1"/>
+
+      <text x="0" y="165" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#B91C1C">2. 机械脆性大，放电崩裂产生渣块</text>
+      <text x="0" y="196" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 铸态晶态电极在电火花热冲击下极易产生热应力微裂纹；</text>
+      <text x="0" y="224" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 放电时往往伴随不规则脆性大块脱落，严重污染微细粉末；</text>
+      <text x="0" y="252" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• JMST 2024指出煤油中铸态棒放电产物粒度跨度极大且难控。</text>
+
+      <rect y="295" width="517" height="120" rx="4" fill="#FFFFFF" stroke="#DC2626" stroke-width="1.5"/>
+      <text x="16" y="32" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#B91C1C">本科落地评级：【高风险警告 D】</text>
+      <text x="16" y="62" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#7F1D1D">前处理链条过长，一旦熔炼失败或崩碎，<tspan x="16" dy="24">本科课题将面临无法获得样品的灾难风险。</tspan></text>
+    </g>
+  </g>
+
+  <!-- Footer Info -->
+  <text x="60" y="680" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#64748B">北京航空航天大学 本科毕业设计材料选型论证 · 批次H候选稿</text>
+  <text x="1160" y="680" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4">第 14 页</text>
+</svg>

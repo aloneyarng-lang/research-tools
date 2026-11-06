@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="1280" height="8" fill="#0352A4"/>
+  
+  <!-- Header & Logo -->
+  <text x="60" y="52" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4" letter-spacing="1">候选稿 H2-02 · 微观物理机制解构</text>
+  <text x="60" y="90" font-size="28" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0F172A">条带电火花放电微观过程解构与合金相容性分析</text>
+  <line x1="60" y1="108" x2="1220" y2="108" stroke="#CBD5E1" stroke-width="1.5"/>
+  <image href="../images/buaa_logo.png" x="1060" y="28" width="160" height="36" preserveAspectRatio="xMidYMid meet"/>
+
+  <!-- 3 Physical Stages Cards -->
+  <!-- Stage 1 -->
+  <g transform="translate(60, 126)">
+    <rect width="365" height="510" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+    <rect width="365" height="42" rx="6" fill="#EBF3FB"/>
+    <text x="16" y="28" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4">阶段一：介质击穿与微熔池</text>
+
+    <g transform="translate(16, 60)">
+      <text x="0" y="24" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0F172A">等离子体通道纳秒级建立</text>
+      <text x="0" y="56" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 纯水极间电场达击穿阈值；</text>
+      <text x="0" y="84" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 等离子体通道温度达 4000~6000 K；</text>
+      <text x="0" y="112" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 条带尖端局域急剧熔化形成微熔池。</text>
+
+      <line x1="0" y1="135" x2="333" y2="135" stroke="#E2E8F0" stroke-width="1"/>
+
+      <text x="0" y="165" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#C00000">合金成分耐受性要求：</text>
+      <text x="0" y="196" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">1. 严禁含高蒸气压挥发组分 (如P、S)；</text>
+      <text x="0" y="224" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">2. 各元素熔沸点需良好匹配；</text>
+      <text x="0" y="252" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">3. Fe-Si-B组分蒸发量极低，最稳定。</text>
+
+      <rect y="310" width="333" height="110" rx="4" fill="#FFFFFF" stroke="#0352A4" stroke-width="1.5"/>
+      <text x="12" y="32" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4">机理启示：</text>
+      <text x="12" y="60" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#0F172A">Fe-Si-B三元配方熔体均一性好，能承受电火花局部极端热冲击而不变质。</text>
+    </g>
+  </g>
+
+  <!-- Stage 2 -->
+  <g transform="translate(457, 126)">
+    <rect width="365" height="510" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+    <rect width="365" height="42" rx="6" fill="#EBF3FB"/>
+    <text x="16" y="28" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4">阶段二：压力膨胀与熔滴喷射</text>
+
+    <g transform="translate(16, 60)">
+      <text x="0" y="24" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0F172A">流体动力学剪切使熔滴球化</text>
+      <text x="0" y="56" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 放电通道气泡剧烈脉动爆炸；</text>
+      <text x="0" y="84" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 高剪切流将熔池剥离成微米级飞沫；</text>
+      <text x="0" y="112" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 液滴在表面张力驱动下自动收缩为球。</text>
+
+      <line x1="0" y1="135" x2="333" y2="135" stroke="#E2E8F0" stroke-width="1"/>
+
+      <text x="0" y="165" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#C00000">合金流变性物理要求：</text>
+      <text x="0" y="196" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">1. 深共晶成分液相流动性极佳；</text>
+      <text x="0" y="224" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">2. 表面张力均匀，抑制撕裂卫星颗粒；</text>
+      <text x="0" y="252" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">3. 飞溅微滴形成 D50&lt;10μm 高圆度球粉。</text>
+
+      <rect y="310" width="333" height="110" rx="4" fill="#FFFFFF" stroke="#0352A4" stroke-width="1.5"/>
+      <text x="12" y="32" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4">机理启示：</text>
+      <text x="12" y="60" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#0F172A">Fe78Si9B13处于近共晶点，熔融粘度极低，球化驱动力充足且形状规整。</text>
+    </g>
+  </g>
+
+  <!-- Stage 3 -->
+  <g transform="translate(855, 126)">
+    <rect width="365" height="510" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+    <rect width="365" height="42" rx="6" fill="#EBF3FB"/>
+    <text x="16" y="28" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4">阶段三：超急冷与表面原位钝化</text>
+
+    <g transform="translate(16, 60)">
+      <text x="0" y="24" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0F172A">10⁶ K/s 激冷锁死非晶态</text>
+      <text x="0" y="56" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 水介质微熔滴瞬态淬火；</text>
+      <text x="0" y="84" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 避开热力学结晶C曲线“鼻尖”；</text>
+      <text x="0" y="112" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 表面与水接触原位生成富氧绝缘层。</text>
+
+      <line x1="0" y1="135" x2="333" y2="135" stroke="#E2E8F0" stroke-width="1"/>
+
+      <text x="0" y="165" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#C00000">非晶形成能力 (GFA) 判决：</text>
+      <text x="0" y="196" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">1. FeSiB非晶形成能力高，绝对非晶；</text>
+      <text x="0" y="224" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">2. 高Fe合金GFA极弱，易析晶粗化；</text>
+      <text x="0" y="252" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">3. 表面约40 nm绝缘层降低高频损耗。</text>
+
+      <rect y="310" width="333" height="110" rx="4" fill="#FFFFFF" stroke="#0352A4" stroke-width="1.5"/>
+      <text x="12" y="32" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4">机理启示：</text>
+      <text x="12" y="60" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#0F172A">Fe-Si-B是水放电淬冷下保证全非晶稳健体系。</text>
+    </g>
+  </g>
+
+  <!-- Footer Info -->
+  <text x="60" y="680" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#64748B">北京航空航天大学 本科毕业设计材料选型论证 · 批次H候选稿</text>
+  <text x="1160" y="680" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4">第 13 页</text>
+</svg>

@@ -1,0 +1,778 @@
+{
+  "max_tags": 15,
+  "categories": {
+    "期刊分区": {
+      "limit": 1,
+      "tags": [
+        {
+          "name": "中科院一区"
+        },
+        {
+          "name": "中科院二区"
+        },
+        {
+          "name": "中科院三区"
+        },
+        {
+          "name": "中科院四区"
+        }
+      ]
+    },
+    "材料体系": {
+      "limit": 6,
+      "tags": [
+        {
+          "name": "块体金属玻璃",
+          "match": "bulk.{0,26}(metallic glass|glassy|amorphous alloy)|块体.{0,10}(金属玻璃|非晶)",
+          "aliases": [
+            "Fe基块体玻璃"
+          ],
+          "covers": [
+            "非晶"
+          ]
+        },
+        {
+          "name": "非晶",
+          "match": "(?<![a-z])amorph(?:ous|ization|isation|ized)|metallic glass|glassy|nanoglass|非晶|金属玻璃",
+          "aliases": [
+            "金属玻璃"
+          ]
+        },
+        {
+          "name": "纳米晶",
+          "match": "nano[\\s-]*crystall|nanograin|nano[\\s-]*grain|纳米晶|纳米晶化"
+        },
+        {
+          "name": "软磁复合材料",
+          "match": "(?:(?:soft[\\s-]*magnetic|magnetic|magnetically[\\s-]*soft)[\\s-]*(?:nano[\\s-]*)?composites?|(?:compound|composite)[\\s-]*cores?|软磁复合)",
+          "aliases": [],
+          "covers": [
+            "软磁材料"
+          ]
+        },
+        {
+          "name": "FeSiBNbCu",
+          "match": "finemet|(?:fe[\\s\\d.\\-]*)si[\\s\\d.\\-]*b[\\s\\d.\\-]*(?:nb[\\s\\d.\\-]*cu|cu[\\s\\d.\\-]*nb)|fe[\\s\\d.\\-]*cu[\\s\\d.\\-]*nb[\\s\\d.\\-]*si[\\s\\d.\\-]*b|fe[\\s\\d.\\-]*nb[\\s\\d.\\-]*si[\\s\\d.\\-]*b[\\s\\d.\\-]*cu",
+          "covers": [
+            "FeSiB"
+          ],
+          "tier": "chemistry"
+        },
+        {
+          "name": "FeCo基",
+          "match": "fe[\\s\\d.\\-]*co(?:[\\s-]*(?:based|base)\\b|\\s+alloys?)|co[\\s\\d.\\-]*fe(?:[\\s-]*(?:based|base)\\b|\\s+alloys?)|hitperm|(?:铁钴|钴铁|FeCo)基",
+          "tier": "chemistry"
+        },
+        {
+          "name": "钛基合金",
+          "match": "ti[\\s-]*(?:based|base) alloy|titanium alloy|ti[\\s\\dx.\\-]*nb[\\s\\dx.\\-]*sn|钛基合金|钛合金",
+          "tier": "chemistry"
+        },
+        {
+          "name": "高温合金",
+          "match": "superalloy|高温合金",
+          "tier": "chemistry"
+        },
+        {
+          "name": "超硬金属陶瓷",
+          "match": "cemented carbides?|tungsten carbide|wc[\\s-]*co\\b|金属陶瓷|硬质合金",
+          "aliases": [
+            "WC-Co"
+          ],
+          "tier": "chemistry"
+        },
+        {
+          "name": "软磁材料",
+          "match": "\\bsoft[\\s-]*magnet|magnetically soft|软磁",
+          "fallback": true
+        },
+        {
+          "name": "Fe基合金",
+          "match": "\\b(?:fe|iron)[\\s-]*(?:based|base)\\b|铁基|fe基",
+          "aliases": [
+            "Fe基非晶合金",
+            "Fe基块体玻璃"
+          ],
+          "fallback": true,
+          "tier": "chemistry"
+        },
+        {
+          "name": "FeSiB",
+          "match": "\\bfe[\\s\\d.-]*si[\\s\\d.-]*b(?:[0-9]+(?:\\.[0-9]+)?)?(?![a-z\\d.]|[\\s-]*(?:nb|cu|cr|p(?=[0-9.-]|[\\s-]+(?:co|c))|c(?=[0-9.-]|u|r|[\\s-]+(?:co|cu))))\\b",
+          "tier": "chemistry"
+        },
+        {
+          "name": "FeSiBC",
+          "match": "\\bfe[\\s\\d.-]*si[\\s\\d.-]*b[\\s\\d.-]*c(?![ur])|\\bfe[\\s\\d.-]*si[\\s\\d.-]*cr[\\s\\d.-]*b[\\s\\d.-]*c",
+          "covers": [
+            "FeSiB"
+          ],
+          "tier": "chemistry"
+        },
+        {
+          "name": "FeSiBCu",
+          "match": "\\bfe[\\s\\d.-]*si[\\s\\d.-]*b[\\s\\d.-]*cu(?![\\s\\d.-]*nb)",
+          "covers": [
+            "FeSiB"
+          ],
+          "tier": "chemistry"
+        },
+        {
+          "name": "FeBC",
+          "match": "\\bfe[\\s\\d.-]*b[\\s\\d.-]*c(?![ur])",
+          "tier": "chemistry"
+        },
+        {
+          "name": "FeNbB",
+          "match": "\\bfe[\\s\\d.-]*(?:nb[\\s\\d.-]*b|b[\\s\\d.-]*nb)(?![\\s\\d.-]*(?:si|cu))",
+          "tier": "chemistry"
+        },
+        {
+          "name": "FeBPC系",
+          "match": "\\bfe[\\s\\d.-]*b[\\s\\d.-]*p[\\s\\d.-]*c|\\bfe[\\s\\d.-]*p[\\s\\d.-]*c[\\s\\d.-]*b",
+          "aliases": [
+            "FeBPCCu"
+          ],
+          "tier": "chemistry"
+        },
+        {
+          "name": "FeSiBP系",
+          "match": "\\bfe[\\s\\d.-]*si[\\s\\d.-]*(?:b[\\s\\d.-]*p|p[\\s\\d.-]*b)",
+          "covers": [
+            "FeSiB"
+          ],
+          "tier": "chemistry"
+        },
+        {
+          "name": "FeNi基",
+          "match": "\\b(?:fe[\\s\\d.-]*ni|ni[\\s\\d.-]*fe)(?:[\\s-]*(?:based|base|alloys?)\\b|[\\s\\d.-]*si[\\s\\d.-]*b)|permalloy|坡莫合金|铁镍基",
+          "tier": "chemistry"
+        },
+        {
+          "name": "FeSiAl",
+          "match": "\\bfe[\\s\\d.-]*si[\\s\\d.-]*al|sendust|铁硅铝",
+          "tier": "chemistry"
+        },
+        {
+          "name": "FeZrB系",
+          "match": "\\bfe[\\s\\d.-]*zr[\\s\\d.-]*b|nanoperm",
+          "tier": "chemistry"
+        },
+        {
+          "name": "Co基合金",
+          "match": "\\b(?:co|cobalt)[\\s-]*(?:based|base)\\b|钴基",
+          "tier": "chemistry"
+        },
+        {
+          "name": "高熵合金",
+          "match": "high[\\s-]*entropy alloys?|高熵合金",
+          "tier": "chemistry"
+        },
+        {
+          "name": "双相合金",
+          "match": "(?:nano[\\s-]*)?dual[\\s-]*phase alloy|glass[\\s-]*crystal|双相合金"
+        },
+        {
+          "name": "带材",
+          "match": "\\bribbons?\\b|带材|薄带",
+          "tier": "form"
+        },
+        {
+          "name": "粉末",
+          "match": "\\bpowders?\\b|粉末|粉体",
+          "tier": "form",
+          "fallback": true
+        },
+        {
+          "name": "球形粉末",
+          "match": "\\bspherical (?:alloy |metallic )?(?:powders?|particles?)|球形粉末|高球形度",
+          "covers": [
+            "粉末"
+          ],
+          "tier": "form"
+        },
+        {
+          "name": "片状粉末",
+          "match": "(?:flaky|flake[\\s-]*like|plate[\\s-]*like) (?:powders?|particles?)|flake powder|片状粉末|flake[\\s-]*shaped powders?",
+          "covers": [
+            "粉末"
+          ],
+          "tier": "form"
+        },
+        {
+          "name": "磁粉芯",
+          "match": "\\bpowder[\\s-]*(?:magnetic[\\s-]*)?cores?|磁粉芯|粉末磁芯|压粉磁芯",
+          "tier": "form",
+          "covers": [
+            "软磁材料"
+          ]
+        },
+        {
+          "name": "核壳结构",
+          "match": "core[\\s-]*shell|核壳结构",
+          "tier": "form"
+        },
+        {
+          "name": "金属基复合材料",
+          "match": "\\bmetal[\\s-]*matrix composites?|金属基复合材料"
+        },
+        {
+          "name": "铁氧体",
+          "match": "\\bferrites?\\b|铁氧体"
+        },
+        {
+          "name": "薄膜与涂层",
+          "match": "\\bthin[\\s-]*films?|amorphous coating|coating films?|热喷涂涂层|薄膜|oligomeric coatings?|oligoperoxide (?:films?|coatings?)",
+          "tier": "form"
+        },
+        {
+          "name": "FeSiMg系",
+          "match": "\\b(?:iron[\\s-]*silicon[\\s-]*magnesium|fe[\\s\\d.-]*si[\\s\\d.-]*mg|fe[\\s\\d.-]*mg[\\s\\d.-]*si)|железо-кремний-магний",
+          "tier": "chemistry"
+        },
+        {
+          "name": "FeSiCrB系",
+          "match": "\\bfe[\\s\\d.-]*(?:cu[\\s\\d.-]*)?cr[\\s\\d.-]*si[\\s\\d.-]*b|\\bfe[\\s\\d.-]*si[\\s\\d.-]*cr[\\s\\d.-]*b",
+          "tier": "chemistry"
+        },
+        {
+          "name": "硅钢",
+          "match": "\\bsilicon steel|electrical steel|electrotechnical steel|硅钢|电工钢",
+          "tier": "chemistry"
+        },
+        {
+          "name": "CoP系",
+          "match": "\\bco[\\s\\d.-]*p(?:[0-9]+(?:\\.[0-9]+)?)?\\b|cobalt[\\s-]*phosphorus",
+          "tier": "chemistry"
+        }
+      ]
+    },
+    "研究主题": {
+      "limit": 12,
+      "tags": [
+        {
+          "name": "火花放电制粉",
+          "match": "spark erosion|electro[\\s-]*discharge (?:erosion|atomiz\\w+|powder)|火花放电|脉冲放电.{0,8}(?:制备|制粉)",
+          "aliases": [
+            "脉冲放电制粉",
+            "带材电极"
+          ],
+          "covers": [
+            "粉末制备"
+          ]
+        },
+        {
+          "name": "粉末制备",
+          "match": "atomiz|atomis|ball[\\s-]*mill|mechanical (?:alloying|milling|grinding)|mechanosynthesis|mechano[\\s-]*synthesis|mechanochem|mechanically (?:alloyed|milled|ground)|milling (?:conditions|time)|spray forming|雾化|球磨|机械合金化|喷射成形",
+          "aliases": []
+        },
+        {
+          "name": "粉末成形",
+          "match": "consolidat|compact(?:ion|ed|ing)|rheomold|injection mold|hot press|spark plasma sinter|pulse current sinter|冷压|热压|烧结|模压|压制|粉末成形",
+          "aliases": []
+        },
+        {
+          "name": "增材制造",
+          "match": "additive (?:manufactur|process)|laser[\\s-]*sinter|laser.{0,20}melting|laser powder bed fusion|direct ink writing|3d print|增材制造|激光熔化|3[dD]打印",
+          "aliases": [
+            "选区激光熔化"
+          ]
+        },
+        {
+          "name": "绝缘包覆",
+          "match": "insulat(?:ion|ing|ed) (?:coating|layer|binder|nanolayer)|(?:electrically )?insulated (?:powders?|particles?)|coating agent|(?:polymer|oxide|sio2|tio2|fe3o4) coat|coat\\w+.{0,20}(?:sio2|tio2|fe3o4)|绝缘|包覆",
+          "aliases": [
+            "自适应绝缘",
+            "原位富氧绝缘层"
+          ]
+        },
+        {
+          "name": "退火外场调控",
+          "match": "anneal|thermal treatment|heat[\\s-]*treat|thermomagnetic treatment|pulse current training|退火|热处理|外场调控",
+          "aliases": [
+            "脉冲电流驯化"
+          ]
+        },
+        {
+          "name": "高频磁性能",
+          "match": "high[\\s-]*frequen|megahertz|kilohertz|gigahertz|\\b(?:[mkg]hz)\\b|(?<=\\d)[mkg]hz\\b|高频",
+          "aliases": [
+            "低损耗高频"
+          ]
+        },
+        {
+          "name": "高饱和磁感",
+          "match": "high[\\s-]*(?:saturation (?:magneti[sz]ation|polarization|induction|flux density)|magneti[sz]ation|bs\\b)|superior magneti[sz]ation|高饱和磁感|高饱和磁化",
+          "aliases": [],
+          "covers": [
+            "饱和磁化"
+          ]
+        },
+        {
+          "name": "磁学机理",
+          "match": "magnetic anisotrop|magnetostriction|magnetic (?:softening|microstructure|domain|order)|magneto[\\s-]*impedance|exchange interaction|magneti[sz]ation process|process of magneti[sz]ation|approach to (?:ferromagnetic )?saturation|magnetoelastic|magnetic hysteresis|hysteresis loop|random anisotropy|磁各向异性|磁致伸缩|磁畴|磁软化|磁阻抗|heisenberg model|exchange coupling|magnetic exchange",
+          "aliases": [
+            "磁性微结构",
+            "磁软化机理"
+          ]
+        },
+        {
+          "name": "成分设计",
+          "match": "composition (?:design|dependence)|changes in (?:the )?chemical composition|influence of.{0,30}content|alloy design|alloying (?:addition|effect)|effect of.{0,50}(?:addition|substitution|dop(?:ing|ed))|metalloid content|optimization of.{0,20}content|microalloy|成分设计|微合金化|元素替代|掺杂|concentration dependence|compositional dependence",
+          "aliases": [
+            "类金属互补",
+            "稀土微合金化",
+            "Cr微合金化",
+            "高Cu掺杂",
+            "贫合金化"
+          ]
+        },
+        {
+          "name": "显微组织",
+          "match": "microstructur|structural relaxat|grain[\\s-]*(?:size|growth|refinement)|phase (?:diagram|transformation)|precipitation kinetics|crystalli[sz]ation (?:kinetic|behavior|mechanism|condition)|nucleation|microstructure evolution|显微组织|结构弛豫|晶粒|形核|structural disorder|short[\\s-]*range order",
+          "aliases": [
+            "晶粒细化",
+            "异质形核",
+            "过渡态相变",
+            "预存纳米相",
+            "抗晶粒粗化",
+            "结构弛豫",
+            "平面缺陷"
+          ]
+        },
+        {
+          "name": "非晶形成能力",
+          "match": "glass[\\s-]*form(?:ing|ation)|amorphous[\\s-]*form(?:ing|ation)|非晶形成|玻璃形成"
+        },
+        {
+          "name": "力学性能",
+          "match": "mechanical propert|mechanical strength|ultra[\\s-]*high strength|ductility|hardness|fracture toughness|elastic modulus|弯曲强度|力学性能|强韧性|塑性|显微硬度|弹性模量",
+          "aliases": [
+            "超高机械强度",
+            "超高强度",
+            "抗弯强度",
+            "断裂韧性",
+            "显微硬度",
+            "弹性模量",
+            "原位拉伸",
+            "均匀塑性流动"
+          ]
+        },
+        {
+          "name": "氧化与腐蚀",
+          "match": "oxidation|oxide scales|corrosion|passivation|氧化|腐蚀|钝化",
+          "aliases": [
+            "抗高温氧化",
+            "耐腐蚀钝化",
+            "晶界氧化",
+            "耐候性"
+          ]
+        },
+        {
+          "name": "建模与优化",
+          "match": "genetic algorithm|model(?:s|ing|ling)?\\b|simulation|scaling (?:rules|in magnetic)|optimization design|数值模拟|建模"
+        },
+        {
+          "name": "磁应用",
+          "match": "microwave absorption|electric motor|motor (?:rotor|application)|inductors?|power electronics|power conversion|magnetic sensor|电机转子|电感|电力电子|磁传感|微波吸收",
+          "aliases": [
+            "高频磁芯",
+            "弱磁传感",
+            "电机转子",
+            "软磁应用"
+          ]
+        },
+        {
+          "name": "生物医用",
+          "match": "biomedical|cytotox|antibacterial|生物医用|细胞毒性|抗菌",
+          "aliases": [
+            "生物医用材料",
+            "细胞毒性",
+            "抗菌特性"
+          ]
+        },
+        {
+          "name": "综述",
+          "match": "review (?:paper|article|study)|\\ba review\\b|review of|research progress|recent advances|research progresses|研究进展|研究现状|综述",
+          "aliases": [
+            "权威综述"
+          ]
+        },
+        {
+          "name": "磁性能",
+          "match": "magnetic (?:propert|characteristics|measurements)|measurements of magnetic|磁性能",
+          "aliases": [],
+          "fallback": true
+        },
+        {
+          "name": "磁损耗",
+          "match": "\\b(?:core|magnetic|power|iron|eddy[\\s-]*current|hysteresis|energy)[\\s-]*loss|loss separation|磁损耗|铁损|涡流损耗|磁滞损耗",
+          "aliases": [
+            "铁损"
+          ]
+        },
+        {
+          "name": "饱和磁化",
+          "match": "saturation (?:magneti[sz]ation|magnetic flux density|polarization|induction|flux density)|specific saturation magneti[sz]ation|饱和磁感|饱和磁化",
+          "aliases": [
+            "饱和磁化强度"
+          ]
+        },
+        {
+          "name": "矫顽力",
+          "match": "\\bcoerciv\\w+|矫顽力"
+        },
+        {
+          "name": "磁导率",
+          "match": "\\bpermeabilit\\w+|磁导率"
+        },
+        {
+          "name": "直流偏置",
+          "match": "\\bdc[\\s-]*bias|direct[\\s-]*current bias|直流偏置|直流叠加"
+        },
+        {
+          "name": "磁滞行为",
+          "match": "hysteresis (?:loop|behavior|behaviour)|magnetic hysteresis|\\bm[\\s-]*h (?:loops?|curves?)|磁滞回线|磁滞行为"
+        },
+        {
+          "name": "磁各向异性",
+          "match": "(?:magnetic|induced|random|stress|uniaxial|effective) anisotrop|anisotropy field|磁各向异性",
+          "aliases": [
+            "随机各向异性",
+            "应力各向异性"
+          ],
+          "covers": [
+            "磁学机理"
+          ]
+        },
+        {
+          "name": "磁致伸缩",
+          "match": "\\bmagnetostriction|磁致伸缩",
+          "covers": [
+            "磁学机理"
+          ]
+        },
+        {
+          "name": "磁畴工程",
+          "match": "magnetic domain|domain engineering|domain wall|磁畴",
+          "covers": [
+            "磁学机理"
+          ]
+        },
+        {
+          "name": "巨磁阻抗",
+          "match": "\\bgiant magneto[\\s-]*impedance|\\bmagneto[\\s-]*impedance effect|巨磁阻抗",
+          "covers": [
+            "磁学机理"
+          ]
+        },
+        {
+          "name": "居里温度",
+          "match": "curie (?:temperature|point)|居里温度"
+        },
+        {
+          "name": "电阻率",
+          "match": "\\b(?:electrical|volume|specific) resistivity|\\bresistivity\\b|电阻率"
+        },
+        {
+          "name": "热稳定性",
+          "match": "thermal stabili|thermally stab|thermal (?:behavior|behaviour)|热稳定性"
+        },
+        {
+          "name": "晶化行为",
+          "match": "\\bcrystalli[sz]ation (?:kinetics?|behavior|behaviour|temperature|process|mechanism|peak|condition|of)|crystalli[sz]e upon anneal|晶化|结晶动力学|crystalli[sz]ation treatment|structural relaxation and crystalli[sz]ation",
+          "aliases": [
+            "过渡态相变"
+          ]
+        },
+        {
+          "name": "晶粒尺寸",
+          "match": "grain[\\s-]*(?:size|growth|refinement)|crystallite size|晶粒尺寸|晶粒细化|晶粒长大",
+          "aliases": [
+            "晶粒细化"
+          ]
+        },
+        {
+          "name": "粒度与形貌",
+          "match": "particle (?:size|morpholog|shape)|powder (?:morpholog|size distribution)|sphericity|粒径|粒度|粉末形貌|球形度"
+        },
+        {
+          "name": "雾化制粉",
+          "match": "\\b(?:gas|water|centrifugal|spinning[\\s-]*water)[\\s-]*atomiz|\\b(?:gas|water|centrifugal)[\\s-]*atomis|雾化制粉|气雾化|水雾化",
+          "covers": [
+            "粉末制备"
+          ]
+        },
+        {
+          "name": "气雾化",
+          "match": "\\bgas[\\s-]*atom[izs]|\\bgas[\\s-]*water[\\s-]*atom|气雾化",
+          "covers": [
+            "雾化制粉",
+            "粉末制备"
+          ]
+        },
+        {
+          "name": "水雾化",
+          "match": "\\bwater[\\s-]*atom[izs]|水雾化",
+          "covers": [
+            "雾化制粉",
+            "粉末制备"
+          ]
+        },
+        {
+          "name": "球磨",
+          "match": "\\bball[\\s-]*mill|planetary milling|high[\\s-]*energy mill|球磨",
+          "covers": [
+            "粉末制备"
+          ]
+        },
+        {
+          "name": "机械合金化",
+          "match": "\\bmechanical alloying|\\bmechanically alloyed|\\bmechanosynthesis|机械合金化",
+          "covers": [
+            "粉末制备"
+          ]
+        },
+        {
+          "name": "快淬工艺",
+          "match": "\\bmelt[\\s-]*(?:spin|spun)|rapid(?:ly)?[\\s-]*(?:solidif|quench)|熔体快淬|甩带|快淬|熔体旋淬"
+        },
+        {
+          "name": "压制成形",
+          "match": "\\b(?:cold|warm|uniaxial|isostatic) press|compaction pressure|\\bpressing pressure|冷压|温压|压制成形|成形压力|cold compact",
+          "covers": [
+            "粉末成形"
+          ]
+        },
+        {
+          "name": "热压烧结",
+          "match": "\\b(?:hot press|hot[\\s-]*press|spark plasma sinter|pulse current sinter|pulsed electric current sinter)|放电等离子烧结|热压|热压烧结|electric[\\s-]*pulse[\\s-]*sinter",
+          "covers": [
+            "粉末成形"
+          ]
+        },
+        {
+          "name": "注射与模压",
+          "match": "\\binjection mold|\\brheomold|\\bcompression mold|注射成形|注射成型|模压",
+          "aliases": [
+            "超声流变模压"
+          ],
+          "covers": [
+            "粉末成形"
+          ]
+        },
+        {
+          "name": "退火",
+          "match": "\\banneal(?:ed|ing|s)?\\b|退火",
+          "covers": [
+            "退火外场调控"
+          ]
+        },
+        {
+          "name": "应力退火",
+          "match": "\\b(?:stress|strain|tensile|tension)[\\s-]*anneal|张力退火|应力退火",
+          "aliases": [
+            "张力退火"
+          ],
+          "covers": [
+            "退火",
+            "退火外场调控"
+          ]
+        },
+        {
+          "name": "磁场退火",
+          "match": "\\bmagnetic[\\s-]*field[\\s-]*anneal|anneal\\w*.{0,38}magnetic field|磁场退火",
+          "covers": [
+            "退火",
+            "退火外场调控"
+          ]
+        },
+        {
+          "name": "闪速退火",
+          "match": "\\b(?:flash|ultrafast|rapid)[\\s-]*anneal|闪速退火",
+          "covers": [
+            "退火",
+            "退火外场调控"
+          ]
+        },
+        {
+          "name": "热喷涂",
+          "match": "\\bthermal[\\s-]*spray|high[\\s-]*velocity oxygen fuel|\\bhvof\\b|热喷涂"
+        },
+        {
+          "name": "界面工程",
+          "match": "\\binterfac(?:e|ial) (?:engineering|reaction|structure|magnetic|spin)|oxide interface|界面工程|界面反应"
+        },
+        {
+          "name": "磁芯设计",
+          "match": "\\b(?:inductor|transformer|reactor) (?:cores?|design)|inductor cores?|magnetic core design|电感磁芯|变压器磁芯|电抗器磁芯",
+          "covers": [
+            "磁应用"
+          ]
+        },
+        {
+          "name": "电机应用",
+          "match": "\\belectric motor|motor (?:rotor|application)|synchronous machine|电机|马达",
+          "aliases": [
+            "电机转子"
+          ],
+          "covers": [
+            "磁应用"
+          ]
+        },
+        {
+          "name": "微波吸收",
+          "match": "microwave (?:absorp|absorbing)|electromagnetic wave absorption|微波吸收|电磁波吸收",
+          "covers": [
+            "磁应用"
+          ]
+        },
+        {
+          "name": "电力电子",
+          "match": "power electronics|power conversion|power suppl\\w+ circuit|电力电子|电能变换",
+          "covers": [
+            "磁应用"
+          ]
+        },
+        {
+          "name": "机器学习",
+          "match": "\\bmachine[\\s-]*learning|\\bdeep[\\s-]*learning|\\bartificial intelligence|neural networks?|机器学习|深度学习|人工智能",
+          "covers": [
+            "建模与优化"
+          ]
+        },
+        {
+          "name": "X射线衍射",
+          "match": "x[\\s-]*ray diffraction|\\bxrd\\b|x射线衍射"
+        },
+        {
+          "name": "电子显微分析",
+          "match": "scanning electron microscop|transmission electron microscop|\\bhrtem\\b|(?-i:\\b(?:SEM|TEM)\\b)|电子显微|扫描电镜|透射电镜"
+        },
+        {
+          "name": "量热分析",
+          "match": "differential scanning calorimetr|differential thermal analysis|(?-i:\\b(?:DSC|DTA)\\b)|差示扫描量热|差热分析"
+        },
+        {
+          "name": "磁性测量",
+          "match": "vibrating[\\s-]*sample magnetomet|magnetic measurements|alternating gradient force magnetomet|squid magnetomet|(?-i:\\bVSM\\b)|振动样品磁强计|磁性测量|ferromagnetic antiresonance"
+        },
+        {
+          "name": "谱学表征",
+          "match": "m[oö]ssbauer|x[\\s-]*ray absorption|x[\\s-]*ray photoelectron spectroscopy|(?-i:\\b(?:XPS|EXAFS|XANES)\\b)|穆斯堡尔|光电子能谱"
+        },
+        {
+          "name": "小角散射",
+          "match": "small[\\s-]*angle (?:neutron|x[\\s-]*ray|scattering)|小角(?:中子|x射线|散射)",
+          "aliases": [
+            "小角中子散射"
+          ]
+        },
+        {
+          "name": "力学强度",
+          "match": "\\b(?:yield|tensile|compressive|bending|mechanical|ultra[\\s-]*high) strength|屈服强度|压缩强度|断裂强度|抗弯强度|高强度|super[\\s-]*high strength",
+          "aliases": [
+            "超高机械强度",
+            "超高强度"
+          ],
+          "covers": [
+            "力学性能"
+          ]
+        },
+        {
+          "name": "塑性与韧性",
+          "match": "\\bductility|fracture toughness|plastic (?:strain|deformation|flow)|塑性|韧性",
+          "covers": [
+            "力学性能"
+          ]
+        },
+        {
+          "name": "硬度与模量",
+          "match": "\\bhardness|elastic modulus|young.s modulus|硬度|弹性模量",
+          "covers": [
+            "力学性能"
+          ]
+        },
+        {
+          "name": "细胞相容性",
+          "match": "cytotox|biocompatib|cell viability|细胞毒性|细胞相容"
+        },
+        {
+          "name": "抗菌性能",
+          "match": "antibacterial|antimicrobial|抗菌"
+        },
+        {
+          "name": "高温氧化",
+          "match": "high[\\s-]*temperature oxidation|oxidation at \\d{3}|oxide scales|高温氧化",
+          "aliases": [
+            "抗高温氧化"
+          ],
+          "covers": [
+            "氧化与腐蚀"
+          ]
+        },
+        {
+          "name": "相变与相平衡",
+          "match": "phase (?:transformation|equilibria|equilibrium|diagram)|metastable phase|相图|相平衡|相变"
+        },
+        {
+          "name": "扩散动力学",
+          "match": "\\bdiffusion kinetics|diffusion coefficient|diffusivity|扩散动力学"
+        },
+        {
+          "name": "薄膜沉积",
+          "match": "\\b(?:physical|chemical) vapor deposition|\\bmagnetron sputter|薄膜沉积|磁控溅射"
+        },
+        {
+          "name": "相分离",
+          "match": "\\bphase separation|phase segregat|相分离"
+        },
+        {
+          "name": "弹塑性变形",
+          "match": "\\belastoplastic|elastic[\\s-]*plastic|弹塑性"
+        },
+        {
+          "name": "损耗分离",
+          "match": "(?:loss(?:es)?[’']?\\s+separation|separation of (?:the )?(?:core|energy|power|magnetic) losses|bertotti|损耗分离)",
+          "aliases": [
+            "损耗分离"
+          ]
+        },
+        {
+          "name": "非正弦励磁",
+          "match": "\\bnon[\\s-]*sinusoidal (?:flux|excitation|waveforms?)|非正弦励磁|非正弦磁通"
+        },
+        {
+          "name": "温度依赖",
+          "match": "\\btemperature dependence|temperature[\\s-]*dependent|temperature range|温度依赖"
+        },
+        {
+          "name": "铁磁共振",
+          "match": "\\bferromagnetic (?:anti[\\s-]*)?resonance|ferromagnetic microwave antiresonance|(?-i:\\bFMR\\b)|铁磁共振"
+        },
+        {
+          "name": "铜模铸造",
+          "match": "copper[\\s-]*mold cast|copper[\\s-]*mould cast|铜模铸造"
+        },
+        {
+          "name": "电化学表征",
+          "match": "potentiometr|electrochemical (?:parameters|analysis|measurement|corrosion|impedance)|电化学表征|电位法"
+        },
+        {
+          "name": "光脉冲处理",
+          "match": "\\bflashing optical radiation|flash[\\s-]*lamp|flash irradiation|脉冲光照|闪光辐照"
+        },
+        {
+          "name": "旋转磁化",
+          "match": "\\brotational (?:loss|magneti[sz]ation|magnetic)|\\brotating magnetic (?:fields?|flux)|旋转磁化|旋转损耗"
+        }
+      ]
+    }
+  },
+  "retired_aliases": [
+    "不知名神秘刊物",
+    "背景参考",
+    "粉末工艺候选"
+  ],
+  "min_tags": 8
+}

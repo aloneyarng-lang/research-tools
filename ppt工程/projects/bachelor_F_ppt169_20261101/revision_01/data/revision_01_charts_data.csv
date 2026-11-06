@@ -1,0 +1,19 @@
+Slide_ID,Chart_Name,Material,Parameter,Value,Unit,Test_Condition,Reference_Source
+Slide_01,Energy_vs_Particle_Size,FeSiB,Discharge_Energy_E,1.08,mJ,Single-pulse discharge spark erosion,Liu2024 JMPT Table 1 / Fig 2
+Slide_01,Energy_vs_Particle_Size,FeSiB,D50,3.9,um,Single-pulse discharge spark erosion,Liu2024 JMPT Table 1 / Fig 2
+Slide_01,Energy_vs_Particle_Size,FeSiB,D99,12.5,um,Single-pulse discharge spark erosion,Liu2024 JMPT Table 1 / Fig 2
+Slide_01,Energy_vs_Particle_Size,FeSiB,Discharge_Energy_E,1.56,mJ,Single-pulse discharge spark erosion,Liu2024 JMPT Table 1 / Fig 2
+Slide_01,Energy_vs_Particle_Size,FeSiB,D50,4.5,um,Single-pulse discharge spark erosion,Liu2024 JMPT Table 1 / Fig 2
+Slide_01,Energy_vs_Particle_Size,FeSiB,D99,14.3,um,Single-pulse discharge spark erosion,Liu2024 JMPT Table 1 / Fig 2
+Slide_01,Energy_vs_Particle_Size,FeSiB,Discharge_Energy_E,1.98,mJ,Single-pulse discharge spark erosion,Liu2024 JMPT Table 1 / Fig 2
+Slide_01,Energy_vs_Particle_Size,FeSiB,D50,5.0,um,Single-pulse discharge spark erosion,Liu2024 JMPT Table 1 / Fig 2
+Slide_01,Energy_vs_Particle_Size,FeSiB,D99,15.8,um,Single-pulse discharge spark erosion,Liu2024 JMPT Table 1 / Fig 2
+Slide_01,Energy_vs_Particle_Size,FeSiB,Discharge_Energy_E,2.52,mJ,Single-pulse discharge spark erosion,Liu2024 JMPT Table 1 / Fig 2
+Slide_01,Energy_vs_Particle_Size,FeSiB,D50,5.9,um,Single-pulse discharge spark erosion,Liu2024 JMPT Table 1 / Fig 2
+Slide_01,Energy_vs_Particle_Size,FeSiB,D99,17.7,um,Single-pulse discharge spark erosion,Liu2024 JMPT Table 1 / Fig 2
+Slide_02,SMC_Core_Loss,FeSiB-SS,Core_Loss_Pcv,59.1,mW/cm3,100 kHz 50 mT; 1wt% resin; 800MPa; 150C/1h+400C/1h,Liu2024 JMPT p8 Fig 5f
+Slide_02,SMC_Core_Loss,FeSiBCuNb-SS,Core_Loss_Pcv,70.1,mW/cm3,100 kHz 50 mT; 1wt% resin; 800MPa; 150C/1h+400C/1h,Liu2024 JMPT p8 Fig 5f
+Slide_02,SMC_Core_Loss,FeSi-SS,Core_Loss_Pcv,122.6,mW/cm3,100 kHz 50 mT; 1wt% resin; 800MPa; 150C/1h+400C/1h,Liu2024 JMPT p8 Fig 5f
+Slide_03,Raw_XRD_Evidence,FeSiB,Phase_State,Amorphous_diffuse_halo,-,2.52 mJ discharge spark erosion,Liu2024 JMPT p9 Fig 5a
+Slide_03,Raw_XRD_Evidence,FeSiBCuNb,Phase_State,Amorphous_diffuse_halo,-,2.52 mJ discharge spark erosion,Liu2024 JMPT p9 Fig 5a
+Slide_03,Raw_XRD_Evidence,FeSi,Phase_State,Crystalline_bcc_peaks,-,2.52 mJ discharge spark erosion,Liu2024 JMPT p9 Fig 5a

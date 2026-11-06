@@ -1,0 +1,11 @@
+source_id,sample_name,alloy_composition,sample_form,measured_condition,property_name,measured_value,unit,scientific_boundary
+Liu2024_JMPT,FeSiB-S,Fe78Si9B13,放电微粉,1.08 mJ单脉冲能量,D50粒径,3.9,um,四组能量梯度之一；XRD确认为完全非晶弥散相
+Liu2024_JMPT,FeSiB-S,Fe78Si9B13,放电微粉,1.56 mJ单脉冲能量,D50粒径,4.5,um,四组能量梯度之一；D99为14.3 um
+Liu2024_JMPT,FeSiB-S,Fe78Si9B13,放电微粉,1.98 mJ单脉冲能量,D50粒径,5.0,um,四组能量梯度之一；D99为15.8 um
+Liu2024_JMPT,FeSiB-S,Fe78Si9B13,放电微粉,2.52 mJ单脉冲能量,D50粒径,5.9,um,四组能量梯度之一；D99为17.7 um
+Liu2024_JMPT,FeSiB-SS,Fe78Si9B13,环形磁粉芯,100 kHz / 50 mT,磁芯体积损耗Pcv,59.1,mW/cm3,同工艺同粉芯方案；等价于59.1 kW/m3
+Liu2024_JMPT,FeSiBCuNb-SS,Fe73.5Si13.5B9Cu1Nb3,环形磁粉芯,100 kHz / 50 mT,磁芯体积损耗Pcv,70.1,mW/cm3,非晶前驱体粉末成型态，绝非退火纳米晶FINEMET
+Liu2024_JMPT,FeSi-SS,Fe94.2Si5.8,环形磁粉芯,100 kHz / 50 mT,磁芯体积损耗Pcv,122.6,mW/cm3,晶态对照组粉芯，损耗显著高于非晶粉芯
+Kubota2011,Fe85Si2B8P4Cu1,Fe85Si2B8P4Cu1,纳米晶退火条带,50 Hz / 1.5 T,铁芯重量损耗,0.25,W/kg,退火纳米晶带材；不可跨形态与高频粉芯直接排名
+Kubota2011,Fe85Si2B8P4Cu1,Fe85Si2B8P4Cu1,纳米晶退火条带,1 kHz / 0.4 A/m,有效磁导率ue,27000,,最佳退火窗口445-465℃/600s，DSC间隔不等于退火温区
+Li2021,Fe85.5B10Si2P2C0.5,Fe85.5B10Si2P2C0.5,快速退火带材,500℃ / 12s接触退火,矫顽力Hc,~12,A/m,无Cu/Nb快退火样品；晶粒~21nm，无放电制粉数据

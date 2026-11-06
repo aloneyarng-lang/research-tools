@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" lang="zh-CN" font-family="'Microsoft YaHei', Arial, sans-serif">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <!-- Header Section -->
+  <g id="Header">
+    <text x="60" y="46" font-size="18" font-weight="bold" fill="#0352A4" letter-spacing="1.5">03 / 直接实验对照 · DIRECT BENCHMARK 2</text>
+    <text x="60" y="82" font-size="30" font-weight="bold" fill="#0F172A">直接实验对照 2：放电冲击下的非晶态保持率与磁化强度</text>
+    <image href="../images/buaa_logo.png" x="1050" y="32" width="160" height="36" preserveAspectRatio="xMidYMid meet"/>
+    <line x1="60" y1="104" x2="1220" y2="104" stroke="#CBD5E1" stroke-width="1.5"/>
+  </g>
+
+  <!-- Two Analytical Cards -->
+  <!-- Left Card: XRD & Phase Stability -->
+  <g transform="translate(60 125)">
+    <rect width="560" height="450" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+    <rect width="560" height="48" rx="8" fill="#0352A4"/>
+    <rect y="36" width="560" height="12" fill="#0352A4"/>
+    <text x="20" y="32" font-size="22" font-weight="bold" fill="#FFFFFF">物相结构演化与非晶保持率 [F005]</text>
+
+    <g transform="translate(20 70)">
+      <text x="0" y="24" font-size="20" font-weight="bold" fill="#0352A4">1. 2.52 mJ 极限能量放电实测：</text>
+      <text x="0" y="54" font-size="20" fill="#0F172A">在文献所测最高的 2.52 mJ 单脉冲能量下，</text>
+      <text x="0" y="82" font-size="20" fill="#0F172A">FeSiB 与 FeSiBCuNb 两种粉末 XRD 图谱</text>
+      <text x="0" y="110" font-size="20" font-weight="bold" fill="#059669">均呈现完全光滑的弥散漫散峰，无晶化尖峰。</text>
+
+      <line x1="0" y1="130" x2="520" y2="130" stroke="#E2E8F0" stroke-width="1"/>
+
+      <text x="0" y="160" font-size="20" font-weight="bold" fill="#0352A4">2. 急冷凝固热力学保证：</text>
+      <text x="0" y="190" font-size="20" fill="#0F172A">实验证明水介质微间隙放电具备超高冷却速率</text>
+      <text x="0" y="218" font-size="20" fill="#0F172A">(达到 10^6 K/s 量级)，足以在熔滴飞行凝固中</text>
+      <text x="0" y="246" font-size="20" fill="#0F172A">彻底抑制 bcc-Fe(Si) 或金属间化合物的形核长大。</text>
+
+      <line x1="0" y1="266" x2="520" y2="266" stroke="#E2E8F0" stroke-width="1"/>
+
+      <text x="0" y="296" font-size="20" font-weight="bold" fill="#DC2626">3. 重要概念严正辨析：</text>
+      <text x="0" y="324" font-size="20" fill="#0F172A">放电微粉态的 Fe73.5Si13.5B9Cu1Nb3 是非晶前驱体，</text>
+      <text x="0" y="352" font-size="20" font-weight="bold" fill="#DC2626">绝不能宣称为退火纳米晶 FINEMET！</text>
+    </g>
+
+    <rect x="20" y="415" width="520" height="26" rx="4" fill="#EFF6FF"/>
+    <text x="30" y="434" font-size="18" fill="#1D4ED8">来源：Liu et al., JMPT 333 (2024) 118610, PDF p8 正文及 Fig.5a</text>
+  </g>
+
+  <!-- Right Card: VSM Room-temperature Magnetization -->
+  <g transform="translate(660 125)">
+    <rect width="560" height="450" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+    <rect width="560" height="48" rx="8" fill="#1E293B"/>
+    <rect y="36" width="560" height="12" fill="#1E293B"/>
+    <text x="20" y="32" font-size="22" font-weight="bold" fill="#FFFFFF">室温软磁性与饱和磁化强度保持 [F005]</text>
+
+    <g transform="translate(20 70)">
+      <text x="0" y="24" font-size="20" font-weight="bold" fill="#0F172A">1. VSM 磁滞回线实测事实：</text>
+      <text x="0" y="54" font-size="20" fill="#0F172A">在室温 ±20 kOe 外加磁场下测试磁滞回线，</text>
+      <text x="0" y="82" font-size="20" fill="#0352A4">放电粉末与原始商业薄带的 Ms 基本完全相同；</text>
+      <text x="0" y="110" font-size="20" fill="#0F172A">证实放电过程未发生有效磁性成分的烧损分解。</text>
+
+      <line x1="0" y1="130" x2="520" y2="130" stroke="#E2E8F0" stroke-width="1"/>
+
+      <text x="0" y="160" font-size="20" font-weight="bold" fill="#0F172A">2. 颗粒表面钝化层对磁性的影响：</text>
+      <text x="0" y="190" font-size="20" fill="#0F172A">微球表面生成的约 40 nm 富氧钝化层仅占颗粒</text>
+      <text x="0" y="218" font-size="20" fill="#0F172A">总体积分数极小比例，对饱和磁化强度削弱微乎其微，</text>
+      <text x="0" y="246" font-size="20" fill="#059669">兼具优良软磁响应与极高颗粒间电阻率。</text>
+
+      <line x1="0" y1="266" x2="520" y2="266" stroke="#E2E8F0" stroke-width="1"/>
+
+      <text x="0" y="296" font-size="20" font-weight="bold" fill="#0F172A">3. 严禁数据篡改声明：</text>
+      <text x="0" y="324" font-size="20" fill="#0F172A">原文以回线重合定性表征，未列出具绝对数字；</text>
+      <text x="0" y="352" font-size="20" fill="#0F172A">本报告如实陈述“Ms 基本相同”，绝不主观估读。</text>
+    </g>
+
+    <rect x="20" y="415" width="520" height="26" rx="4" fill="#FEF2F2"/>
+    <text x="30" y="434" font-size="18" fill="#B91C1C">事实对应：F005；未从曲线主观估读具体 Ms 数字，严守证据标准</text>
+  </g>
+
+  <!-- Bottom Takeaway -->
+  <g transform="translate(60 595)">
+    <rect width="1160" height="75" rx="6" fill="#EFF6FF" stroke="#3B82F6" stroke-width="1.5"/>
+    <text x="24" y="32" font-size="20" font-weight="bold" fill="#1E40AF">对照结论 2：</text>
+    <text x="170" y="32" font-size="20" fill="#1E3A8A">水介质放电能完美兼顾“完全非晶态保持”与“饱和磁化强度无损”；</text>
+    <text x="24" y="58" font-size="18" fill="#1E3A8A">FeSiB 与 FeSiBCuNb 均具备优异的非晶相稳定性，为后续粉芯制备与退火探索奠定了可靠材料基底。</text>
+  </g>
+</svg>

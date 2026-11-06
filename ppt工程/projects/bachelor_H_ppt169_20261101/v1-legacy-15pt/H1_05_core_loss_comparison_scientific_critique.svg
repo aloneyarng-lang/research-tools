@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="1280" height="8" fill="#0352A4"/>
+  
+  <!-- Header & Logo -->
+  <text x="60" y="52" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4" letter-spacing="1">候选稿 H1-05 · 核心数据科学辨析</text>
+  <text x="60" y="90" font-size="28" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0F172A">同流程粉芯损耗对比辨析：非晶实测优势与纳米晶概念纠偏</text>
+  <line x1="60" y1="108" x2="1220" y2="108" stroke="#CBD5E1" stroke-width="1.5"/>
+  <image href="../images/buaa_logo.png" x="1060" y="28" width="160" height="36" preserveAspectRatio="xMidYMid meet"/>
+
+  <!-- Top: The Verified Data Display -->
+  <g transform="translate(60, 126)">
+    <rect width="1160" height="135" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+    <text x="24" y="32" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4">同工艺粉芯实测体积损耗 Pcv 对照 (测试条件：100 kHz, 50 mT · JMPT 2024 Fig.5f) [F008]</text>
+
+    <!-- 3 Data Blocks -->
+    <g transform="translate(24, 46)">
+      <!-- Block 1: FeSiB -->
+      <rect x="0" y="0" width="350" height="72" rx="4" fill="#FFFFFF" stroke="#0352A4" stroke-width="2"/>
+      <text x="16" y="30" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4">FeSiB-SS (非晶粉芯)</text>
+      <text x="16" y="58" font-size="24" font-family="Arial, sans-serif" font-weight="bold" fill="#0352A4">59.1 <tspan font-size="18" font-weight="normal">mW/cm³ (kW/m³)</tspan></text>
+      <text x="240" y="44" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#059669">▼ 损耗最优</text>
+
+      <!-- Block 2: FeSiBCuNb -->
+      <rect x="380" y="0" width="350" height="72" rx="4" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+      <text x="396" y="30" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0F172A">FeSiBCuNb-SS (非晶粉芯)</text>
+      <text x="396" y="58" font-size="24" font-family="Arial, sans-serif" font-weight="bold" fill="#0F172A">70.1 <tspan font-size="18" font-weight="normal">mW/cm³ (kW/m³)</tspan></text>
+      <text x="630" y="44" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#64748B">+18.6%</text>
+
+      <!-- Block 3: FeSi -->
+      <rect x="760" y="0" width="350" height="72" rx="4" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+      <text x="776" y="30" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#64748B">FeSi-SS (晶态对照粉芯)</text>
+      <text x="776" y="58" font-size="24" font-family="Arial, sans-serif" font-weight="bold" fill="#64748B">122.6 <tspan font-size="18" font-weight="normal">mW/cm³</tspan></text>
+      <text x="990" y="44" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#DC2626">基线对照</text>
+    </g>
+  </g>
+
+  <!-- Left Column: What It Proves -->
+  <g transform="translate(60, 280)">
+    <rect width="565" height="355" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+    <rect width="565" height="42" rx="6" fill="#EBF3FB"/>
+    <text x="20" y="28" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4">该数据在科学上证实了什么？</text>
+
+    <text x="24" y="80" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0F172A">1. 水介质放电非晶粉芯具有显著软磁实用价值</text>
+    <text x="24" y="112" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 压制粉芯在 100 kHz/50 mT 下仅 59.1 mW/cm³ 损耗，比晶态硅钢粉芯损耗降低超过 50%；</text>
+    <text x="24" y="142" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 证明水放电微粉与酚醛树脂绝缘层具备极佳高频涡流阻隔效果。</text>
+
+    <text x="24" y="196" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0F172A">2. 未退火态下，Cu/Nb元素未展现优势</text>
+    <text x="24" y="228" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 在未经晶化退火的相同粉芯制备方案中，添加Cu/Nb导致微观应力增加，使体积损耗增至 70.1 mW/cm³；</text>
+    <text x="24" y="258" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 论证结论：若无退火析晶条件，选用CuNb体系并无性能收益！</text>
+    
+    <text x="24" y="315" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#64748B">工艺绑定：1 wt.%树脂，800 MPa冷压，423 K×1h + 673 K×1h退火 [F006]</text>
+  </g>
+
+  <!-- Right Column: What It Does NOT Prove -->
+  <g transform="translate(655, 280)">
+    <rect width="565" height="355" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+    <rect width="565" height="42" rx="6" fill="#FEE2E2"/>
+    <text x="20" y="28" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#B91C1C">该数据绝对不能曲解或夸大推断什么？</text>
+
+    <text x="24" y="80" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#B91C1C">1. 严禁断言“FeSiB全频段超越FINEMET”</text>
+    <text x="24" y="112" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 文中 FeSiBCuNb-SS 为纯非晶粉末，绝非纳米晶化的FINEMET；</text>
+    <text x="24" y="142" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• FINEMET 的极致超低损耗依赖 ~550℃ 析出 10 nm α-Fe 细晶；</text>
+    <text x="24" y="172" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 不能用未充分发挥潜力的非晶前驱体去否定纳米晶体系本身。</text>
+
+    <text x="24" y="226" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#B91C1C">2. 严禁跨物理状态拼接与直接比对</text>
+    <text x="24" y="258" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 压制粉芯含 1 wt.% 树脂，磁导率约 28；</text>
+    <text x="24" y="288" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 绝不可与纳米晶带材(μe>20000)混排排名；</text>
+    <text x="24" y="318" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" fill="#B91C1C">• 粉芯损耗(mW/cm³)不可与带材(W/kg)混用。</text>
+  </g>
+
+  <!-- Footer Info -->
+  <text x="60" y="680" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#64748B">北京航空航天大学 本科毕业设计材料选型论证 · 批次H候选稿</text>
+  <text x="1170" y="680" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4">第 5 页</text>
+</svg>

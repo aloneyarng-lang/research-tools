@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="1280" height="8" fill="#0352A4"/>
+  
+  <!-- Header & Logo -->
+  <text x="60" y="52" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4" letter-spacing="1">候选稿 H2-12 · 研判收官与学术防陷阱</text>
+  <text x="60" y="90" font-size="28" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0F172A">毕设选型终审结语：学术规范恪守与防陷阱清单</text>
+  <line x1="60" y1="108" x2="1220" y2="108" stroke="#CBD5E1" stroke-width="1.5"/>
+  <image href="../images/buaa_logo.png" x="1060" y="28" width="160" height="36" preserveAspectRatio="xMidYMid meet"/>
+
+  <!-- Left: Six Red-line Traps to Avoid -->
+  <g transform="translate(60, 126)">
+    <rect width="565" height="510" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+    <rect width="565" height="42" rx="6" fill="#FEE2E2"/>
+    <text x="20" y="28" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#B91C1C">毕设学术诚信与规范：防陷阱清单 (六大红线)</text>
+
+    <g transform="translate(24, 55)">
+      <text x="0" y="20" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#7F1D1D"><tspan font-weight="bold">① 严禁跨文献拼接最优值：</tspan>不拼凑A文磁感与B文损耗；</text>
+      <text x="0" y="52" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#7F1D1D"><tspan font-weight="bold">② 严禁混淆物理形态：</tspan>致密薄带超高导磁绝不等于压制粉芯；</text>
+      <text x="0" y="84" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#7F1D1D"><tspan font-weight="bold">③ 严禁相态李代桃僵：</tspan>未退火的CuNb粉末绝不能叫纳米晶；</text>
+      <text x="0" y="116" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#7F1D1D"><tspan font-weight="bold">④ 严禁误判退火窗口：</tspan>DSC双峰温差 ΔTx 不等于磁性退火窗口；</text>
+      <text x="0" y="148" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#7F1D1D"><tspan font-weight="bold">⑤ 严禁直接套用电压：</tspan>现有 70V 电源峰值不等同于放电维持电压；</text>
+      <text x="0" y="180" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#7F1D1D"><tspan font-weight="bold">⑥ 严禁虚报实验就绪：</tspan>未验证配方标“拟定”，不编造采购进度。</text>
+
+      <rect y="215" width="517" height="205" rx="4" fill="#FFFFFF" stroke="#DC2626" stroke-width="1.5"/>
+      <text x="16" y="32" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#B91C1C">首要原则重申 (底层风格约束)：</text>
+      <text x="16" y="65" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#0F172A">“数据真实、来源透明，优先于美观、篇幅和内容完整。”</text>
+      <text x="16" y="100" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 每一个定量数据均已核验到文献具体图表与事实库编号；</text>
+      <text x="16" y="130" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 宁可诚实标明未知与局限，绝不为填满版面而虚构半个数字；</text>
+      <text x="16" y="160" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 以最高学术道德标准经受北航学位答辩委员会的苛刻审查。</text>
+    </g>
+  </g>
+
+  <!-- Right: Final Synthesis & Thesis Victory Strategy -->
+  <g transform="translate(655, 126)">
+    <rect width="565" height="510" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+    <rect width="565" height="42" rx="6" fill="#EBF3FB"/>
+    <text x="20" y="28" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4">毕业论文决胜策略与学术主张</text>
+
+    <g transform="translate(24, 60)">
+      <rect width="517" height="110" rx="4" fill="#FFFFFF" stroke="#0352A4" stroke-width="1.5"/>
+      <text x="16" y="32" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4">主张 1：立足 Fe78Si9B13 构筑确定性支点</text>
+      <text x="16" y="65" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 将宝贵时间集中于放电能量、极间距、微球球化率机制；</text>
+      <text x="16" y="92" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 用成熟材料做出有深度的物理规律，远胜盲目换材料的浅尝辄止。</text>
+
+      <rect y="125" width="517" height="110" rx="4" fill="#FFFFFF" stroke="#0352A4" stroke-width="1.5"/>
+      <text x="16" y="32" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4">主张 2：以严谨的升级树彰显学术视野</text>
+      <text x="16" y="65" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 清晰论述 CuNb 纳米晶化退火与高Fe秒级快热的装备门槛；</text>
+      <text x="16" y="92" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 向答辩评委展现“知其然更知其所以然”的工程理性与理论高度。</text>
+
+      <rect y="250" width="517" height="150" rx="4" fill="#EBF3FB" stroke="#0352A4" stroke-width="1"/>
+      <text x="16" y="32" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4">结语收束：</text>
+      <text x="16" y="65" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#0F172A">材料选型不是追逐虚高指标的竞标，<tspan x="16" dy="24">而是尊重客观规律与条件的科学决断！</tspan></text>
+    </g>
+  </g>
+
+  <!-- Footer Info -->
+  <text x="60" y="680" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#64748B">北京航空航天大学 本科毕业设计材料选型论证 · 批次H候选稿</text>
+  <text x="1160" y="680" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4">第 23 页</text>
+</svg>

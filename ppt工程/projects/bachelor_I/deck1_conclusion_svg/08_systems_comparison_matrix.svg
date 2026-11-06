@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" lang="zh-CN" font-family="'Microsoft YaHei', Arial, sans-serif">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <!-- Header Section -->
+  <g id="Header">
+    <text x="60" y="46" font-size="18" font-weight="bold" fill="#0352A4" letter-spacing="1.5">03 / 体系对比 · ALLOY COMPARISON MATRIX</text>
+    <text x="60" y="82" font-size="30" font-weight="bold" fill="#0F172A">三大候选软磁合金体系多维度科学对比 (基于核验事实)</text>
+    <image href="../images/buaa_logo.png" x="1050" y="32" width="160" height="36" preserveAspectRatio="xMidYMid meet"/>
+    <line x1="60" y1="104" x2="1220" y2="104" stroke="#CBD5E1" stroke-width="1.5"/>
+  </g>
+
+  <!-- Comparison Matrix: all text >= 20pt -->
+  <g transform="translate(60 125)">
+    <rect width="1160" height="450" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+    <rect width="1160" height="50" rx="8" fill="#0352A4"/>
+    <rect y="38" width="1160" height="12" fill="#0352A4"/>
+
+    <!-- Table Header (20pt bold white) -->
+    <text x="30" y="32" font-size="20" font-weight="bold" fill="#FFFFFF">对比考量维度</text>
+    <text x="220" y="32" font-size="20" font-weight="bold" fill="#FFFFFF">Fe-Si-B (1K101基准)</text>
+    <text x="520" y="32" font-size="20" font-weight="bold" fill="#FFFFFF">Fe-Si-B-Cu-Nb (1K107对照)</text>
+    <text x="850" y="32" font-size="20" font-weight="bold" fill="#FFFFFF">高 Fe 纳米晶 (Fe-B-Si-P-Cu/C)</text>
+
+    <!-- Row 1: Composition -->
+    <rect x="0" y="50" width="1160" height="50" fill="#FFFFFF"/>
+    <text x="30" y="82" font-size="20" font-weight="bold" fill="#0F172A">名义化学成分</text>
+    <text x="220" y="82" font-size="20" font-weight="bold" fill="#0352A4">Fe78Si9B13 (at.%)</text>
+    <text x="520" y="82" font-size="20" fill="#334155">Fe73.5Si13.5B9Cu1Nb3 (at.%)</text>
+    <text x="850" y="82" font-size="20" fill="#334155">Fe85Si2B8P4Cu1 / Fe85.5...</text>
+    <line x1="20" y1="100" x2="1140" y2="100" stroke="#E2E8F0" stroke-width="1"/>
+
+    <!-- Row 2: Direct Water Discharge Proof -->
+    <rect x="0" y="100" width="1160" height="50" fill="#F8FAFC"/>
+    <text x="30" y="132" font-size="20" font-weight="bold" fill="#0F172A">水下制粉直接证据</text>
+    <text x="220" y="132" font-size="20" font-weight="bold" fill="#059669">完全实证 (D50 3.9~5.9 μm)</text>
+    <text x="520" y="132" font-size="20" font-weight="bold" fill="#059669">完全实证 (非晶微粉保持)</text>
+    <text x="850" y="132" font-size="20" font-weight="bold" fill="#DC2626">无直接水介质放电先验</text>
+    <line x1="20" y1="150" x2="1140" y2="150" stroke="#E2E8F0" stroke-width="1"/>
+
+    <!-- Row 3: Powder Core Loss -->
+    <rect x="0" y="150" width="1160" height="50" fill="#FFFFFF"/>
+    <text x="30" y="182" font-size="20" font-weight="bold" fill="#0F172A">同粉芯实测损耗</text>
+    <text x="220" y="182" font-size="20" font-weight="bold" fill="#0352A4">59.1 mW/cm³ (非晶最优)</text>
+    <text x="520" y="182" font-size="20" font-weight="bold" fill="#DC2626">70.1 mW/cm³ (非晶次选)</text>
+    <text x="850" y="182" font-size="20" fill="#475569">未取得同流程粉芯对比</text>
+    <line x1="20" y1="200" x2="1140" y2="200" stroke="#E2E8F0" stroke-width="1"/>
+
+    <!-- Row 4: Ribbon Properties -->
+    <rect x="0" y="200" width="1160" height="50" fill="#F8FAFC"/>
+    <text x="30" y="232" font-size="20" font-weight="bold" fill="#0F172A">带材软磁性能基准</text>
+    <text x="220" y="232" font-size="20" fill="#334155">Bs ≈ 1.56 T, Hc ≈ 2.4 A/m</text>
+    <text x="520" y="232" font-size="20" fill="#334155">Bs ≈ 1.25 T, 纳米晶Hc&lt;1 A/m</text>
+    <text x="850" y="232" font-size="20" fill="#059669">Bs ≈ 1.85~1.87 T (极高)</text>
+    <line x1="20" y1="250" x2="1140" y2="250" stroke="#E2E8F0" stroke-width="1"/>
+
+    <!-- Row 5: Process Sensitivity -->
+    <rect x="0" y="250" width="1160" height="50" fill="#FFFFFF"/>
+    <text x="30" y="282" font-size="20" font-weight="bold" fill="#0F172A">热处理工艺敏感度</text>
+    <text x="220" y="282" font-size="20" font-weight="bold" fill="#059669">宽广应力消除窗口，容错高</text>
+    <text x="520" y="282" font-size="20" fill="#334155">需两段退火诱发均匀形核</text>
+    <text x="850" y="282" font-size="20" fill="#DC2626">温区仅20℃，或需秒级快退火</text>
+    <line x1="20" y1="300" x2="1140" y2="300" stroke="#E2E8F0" stroke-width="1"/>
+
+    <!-- Row 6: Commercial Availability -->
+    <rect x="0" y="300" width="1160" height="50" fill="#F8FAFC"/>
+    <text x="30" y="332" font-size="20" font-weight="bold" fill="#0F172A">工业原料可得性</text>
+    <text x="220" y="332" font-size="20" font-weight="bold" fill="#059669">工业成熟，批次现货充足</text>
+    <text x="520" y="332" font-size="20" font-weight="bold" fill="#059669">工业成熟，批次现货充足</text>
+    <text x="850" y="332" font-size="20" fill="#DC2626">非标定制，实验室甩带依赖</text>
+    <line x1="20" y1="350" x2="1140" y2="350" stroke="#E2E8F0" stroke-width="1"/>
+
+    <!-- Row 7: Bachelor Thesis Recommendation -->
+    <rect x="0" y="350" width="1160" height="50" fill="#FFFFFF"/>
+    <text x="30" y="382" font-size="20" font-weight="bold" fill="#0F172A">本科毕设选型结论</text>
+    <text x="220" y="382" font-size="20" font-weight="bold" fill="#0352A4">【推荐基准主线】</text>
+    <text x="520" y="382" font-size="20" font-weight="bold" fill="#1E293B">【可选对照分支】</text>
+    <text x="850" y="382" font-size="20" font-weight="bold" fill="#DC2626">【暂缓进阶方向】</text>
+    <line x1="20" y1="400" x2="1140" y2="400" stroke="#E2E8F0" stroke-width="1"/>
+
+    <!-- Row 8: Provenance Fact IDs -->
+    <rect x="0" y="400" width="1160" height="48" fill="#F1F5F9"/>
+    <text x="30" y="430" font-size="18" font-weight="bold" fill="#475569">事实核验索引</text>
+    <text x="220" y="430" font-size="18" fill="#0352A4">F001, F002, F003, F008</text>
+    <text x="520" y="430" font-size="18" fill="#1E293B">F001, F005, F007, F008, F011</text>
+    <text x="850" y="430" font-size="18" fill="#DC2626">F012, F013, F014, F015</text>
+  </g>
+
+  <!-- Bottom Scientific Rule -->
+  <g transform="translate(60 595)">
+    <rect width="1160" height="75" rx="6" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.5"/>
+    <text x="24" y="32" font-size="20" font-weight="bold" fill="#0F172A">事实原则声明：</text>
+    <text x="170" y="32" font-size="20" fill="#334155">本对比矩阵严格摒弃主观虚构加权评分、虚构价格与无依据雷达图，全部指标均严格对应已核实文献；</text>
+    <text x="24" y="58" font-size="18" fill="#64748B">选型判断针对本科“在有限时间内形成高可靠制粉-表征闭环”的工程目标作出，非普适材料终极优劣。</text>
+  </g>
+</svg>

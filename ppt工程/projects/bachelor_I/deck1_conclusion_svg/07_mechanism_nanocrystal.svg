@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" lang="zh-CN" font-family="'Microsoft YaHei', Arial, sans-serif">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <!-- Header Section -->
+  <g id="Header">
+    <text x="60" y="46" font-size="18" font-weight="bold" fill="#0352A4" letter-spacing="1.5">03 / 体系对比 · MECHANISM DEEP DIVE</text>
+    <text x="60" y="82" font-size="30" font-weight="bold" fill="#0F172A">组织机制深入：为什么未晶化态添加 Cu/Nb 反而无性能增益？</text>
+    <image href="../images/buaa_logo.png" x="1050" y="32" width="160" height="36" preserveAspectRatio="xMidYMid meet"/>
+    <line x1="60" y1="104" x2="1220" y2="104" stroke="#CBD5E1" stroke-width="1.5"/>
+  </g>
+
+  <!-- Two Mechanism Comparison Cards -->
+  <!-- Left Card: FINEMET Nanocrystallization Mechanism -->
+  <g transform="translate(60 125)">
+    <rect width="560" height="450" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+    <rect width="560" height="48" rx="8" fill="#0352A4"/>
+    <rect y="36" width="560" height="12" fill="#0352A4"/>
+    <text x="20" y="32" font-size="22" font-weight="bold" fill="#FFFFFF">经典 FINEMET 纳米晶磁软化机制 [F011]</text>
+
+    <g transform="translate(20 70)">
+      <text x="0" y="24" font-size="20" font-weight="bold" fill="#0352A4">1. 严苛前提：晶化温度以上退火</text>
+      <text x="0" y="54" font-size="20" fill="#0F172A">Yoshizawa 与 Yamauchi (1990) 指出：纳米晶的</text>
+      <text x="0" y="82" font-size="20" fill="#0F172A">优良软磁性必须在高于 Tx1 (~550 ℃) 退火后获得。</text>
+
+      <line x1="0" y1="104" x2="520" y2="104" stroke="#E2E8F0" stroke-width="1"/>
+
+      <text x="0" y="134" font-size="20" font-weight="bold" fill="#0352A4">2. 元素分工与晶粒细化原理：</text>
+      <text x="0" y="164" font-size="20" fill="#0F172A">Cu 原子团簇化诱发超高密度 bcc-Fe(Si) 形核；</text>
+      <text x="0" y="192" font-size="20" fill="#0F172A">Nb 难熔原子偏聚于晶界，强烈抑制晶粒长大；</text>
+      <text x="0" y="220" font-size="20" fill="#0F172A">最终形成晶粒尺寸约 10 nm 的超细弥散纳米晶。</text>
+
+      <line x1="0" y1="242" x2="520" y2="242" stroke="#E2E8F0" stroke-width="1"/>
+
+      <text x="0" y="272" font-size="20" font-weight="bold" fill="#0352A4">3. Herzer 随机各向异性理论：</text>
+      <text x="0" y="302" font-size="20" fill="#0F172A">当晶粒尺寸远小于铁磁交换长度时，晶体磁各向</text>
+      <text x="0" y="330" font-size="20" fill="#059669">异性被交换耦合相互平均化，导致矫顽力骤降。</text>
+    </g>
+
+    <rect x="20" y="415" width="520" height="26" rx="4" fill="#EFF6FF"/>
+    <text x="30" y="434" font-size="18" fill="#1D4ED8">来源：Yoshizawa &amp; Yamauchi, Mater. Trans. JIM 31 (1990) 307-314</text>
+  </g>
+
+  <!-- Right Card: Why As-discharged Powder Fails to Benefit -->
+  <g transform="translate(660 125)">
+    <rect width="560" height="450" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+    <rect width="560" height="48" rx="8" fill="#1E293B"/>
+    <rect y="36" width="560" height="12" fill="#1E293B"/>
+    <text x="20" y="32" font-size="22" font-weight="bold" fill="#FFFFFF">放电态非晶微粉物理状态辨析 [F005, F008]</text>
+
+    <g transform="translate(20 70)">
+      <text x="0" y="24" font-size="20" font-weight="bold" fill="#DC2626">1. 放电微粉实际状态：纯非晶前驱体</text>
+      <text x="0" y="54" font-size="20" fill="#0F172A">水介质电火花放电微球经受极快水冷急冷，微粉</text>
+      <text x="0" y="82" font-size="20" fill="#DC2626">XRD 只有漫散峰，微观组织完全未析出纳米晶！</text>
+
+      <line x1="0" y1="104" x2="520" y2="104" stroke="#E2E8F0" stroke-width="1"/>
+
+      <text x="0" y="134" font-size="20" font-weight="bold" fill="#0F172A">2. 673 K (400 ℃) 粉芯退火的作用：</text>
+      <text x="0" y="164" font-size="20" fill="#0F172A">文献中 673 K 仅用于树脂固化与轻度应力松弛，</text>
+      <text x="0" y="192" font-size="20" fill="#0F172A">远低于 FINEMET 晶化起始温度 (~510~530 ℃)；</text>
+      <text x="0" y="220" font-size="20" fill="#0F172A">纳米晶未形成，交换各向异性抵消机制无法触发。</text>
+
+      <line x1="0" y1="242" x2="520" y2="242" stroke="#E2E8F0" stroke-width="1"/>
+
+      <text x="0" y="272" font-size="20" font-weight="bold" fill="#DC2626">3. 溶质原子反而带来负面效应：</text>
+      <text x="0" y="302" font-size="20" fill="#0F172A">在完全非晶基体中，大原子半径的 Nb 仅作为溶质</text>
+      <text x="0" y="330" font-size="20" fill="#DC2626">异质点，增加晶格应变与畴壁钉扎，损耗反增 18.6%。</text>
+    </g>
+
+    <rect x="20" y="415" width="520" height="26" rx="4" fill="#FEF2F2"/>
+    <text x="30" y="434" font-size="18" fill="#B91C1C">事实辨析：非晶态 FeSiBCuNb 绝不能与退火纳米晶 FINEMET 混淆</text>
+  </g>
+
+  <!-- Bottom Takeaway -->
+  <g transform="translate(60 595)">
+    <rect width="1160" height="75" rx="6" fill="#EFF6FF" stroke="#3B82F6" stroke-width="1.5"/>
+    <text x="24" y="32" font-size="20" font-weight="bold" fill="#1E40AF">选型指导结论：</text>
+    <text x="170" y="32" font-size="20" fill="#1E3A8A">若后续实验不开展 &gt;540 ℃ 高温受控保护退火，则 FeSiBCuNb 无法展现纳米晶优势；</text>
+    <text x="24" y="58" font-size="18" fill="#1E3A8A">在常规非晶态制粉与中温粉芯应用中，Fe78Si9B13 具有更干净的单相非晶网络，是最优基准选择。</text>
+  </g>
+</svg>

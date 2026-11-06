@@ -1,0 +1,702 @@
+{
+  "schema": "ppt-master.svg-quality-report.v1",
+  "stage": "final",
+  "target": "C:\\Users\\alone\\OneDrive\\Desktop\\tools\\projects\\bachelor_C_ppt169_20261101",
+  "source_fingerprint": {
+    "algorithm": "sha256",
+    "digest": "00450fbaa6b1a140b626f708db867a7f171b037d7093be264fb8b96cfb439c69",
+    "file_count": 6,
+    "files": [
+      {
+        "file": "01_cover.svg",
+        "sha256": "27078c878fe53e870fd7d9a85c3cdf116f1f8de59df2edaa64fdee82c0780ccc"
+      },
+      {
+        "file": "02_baseline.svg",
+        "sha256": "2f5ea1e44735c6f80eab9ac0111ecf54758796b04b3d6e2f160bba74ee39f3b8"
+      },
+      {
+        "file": "03_matrix.svg",
+        "sha256": "77184c23da99f8e4aca3705c5893f110eeb837413ee3c46356ad3d4e87c70c6e"
+      },
+      {
+        "file": "04_characterization.svg",
+        "sha256": "1f783a10fbb6fa6be7a5b146dfafde897c8a0943798542cf1b4319d26ec7a737"
+      },
+      {
+        "file": "05_stop_criteria.svg",
+        "sha256": "2d165ceb26f428c99fe5344e20c5f66dd254556942c133f3afeecddf2f7e601d"
+      },
+      {
+        "file": "06_roadmap.svg",
+        "sha256": "fe6490350707625605fce0955729ca019f40853c22d23d990a035b77b4826cd0"
+      }
+    ]
+  },
+  "summary": {
+    "total": 6,
+    "passed": 5,
+    "warnings": 1,
+    "errors": 0
+  },
+  "issue_types": {},
+  "categories": {
+    "blocking": {
+      "count": 0,
+      "issues": []
+    },
+    "introduced": {
+      "count": 1,
+      "issues": [
+        {
+          "file": "03_matrix.svg",
+          "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (7 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): g[15]:font-size None -> '20'; text[16]:font-size '20' -> None; text[17]:font-size '20' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+        }
+      ]
+    },
+    "inherited": {
+      "count": 0,
+      "issues": []
+    },
+    "source-import": {
+      "count": 0,
+      "summary": {
+        "warning_count": 0,
+        "by_code": {}
+      }
+    }
+  },
+  "drift": {
+    "colors": {
+      "#166534": [
+        "02_baseline.svg",
+        "05_stop_criteria.svg"
+      ],
+      "#16A34A": [
+        "02_baseline.svg",
+        "05_stop_criteria.svg",
+        "06_roadmap.svg"
+      ],
+      "#334155": [
+        "02_baseline.svg",
+        "04_characterization.svg"
+      ],
+      "#475569": [
+        "01_cover.svg",
+        "02_baseline.svg",
+        "03_matrix.svg",
+        "04_characterization.svg",
+        "05_stop_criteria.svg",
+        "06_roadmap.svg"
+      ],
+      "#64748B": [
+        "02_baseline.svg",
+        "05_stop_criteria.svg"
+      ],
+      "#86EFAC": [
+        "02_baseline.svg",
+        "05_stop_criteria.svg"
+      ],
+      "#BDD0E6": [
+        "01_cover.svg"
+      ],
+      "#BFDBFE": [
+        "02_baseline.svg",
+        "03_matrix.svg",
+        "04_characterization.svg",
+        "05_stop_criteria.svg",
+        "06_roadmap.svg"
+      ],
+      "#CBD5E1": [
+        "01_cover.svg",
+        "02_baseline.svg",
+        "03_matrix.svg",
+        "04_characterization.svg",
+        "05_stop_criteria.svg",
+        "06_roadmap.svg"
+      ],
+      "#E2E8F0": [
+        "01_cover.svg",
+        "02_baseline.svg",
+        "03_matrix.svg",
+        "04_characterization.svg",
+        "05_stop_criteria.svg",
+        "06_roadmap.svg"
+      ],
+      "#EBF2FA": [
+        "01_cover.svg"
+      ],
+      "#EFF6FF": [
+        "02_baseline.svg",
+        "03_matrix.svg",
+        "04_characterization.svg",
+        "05_stop_criteria.svg",
+        "06_roadmap.svg"
+      ],
+      "#F0FDF4": [
+        "02_baseline.svg",
+        "05_stop_criteria.svg"
+      ],
+      "#F1F5F9": [
+        "01_cover.svg",
+        "02_baseline.svg",
+        "03_matrix.svg",
+        "04_characterization.svg",
+        "06_roadmap.svg"
+      ],
+      "#F8FAFC": [
+        "01_cover.svg",
+        "02_baseline.svg",
+        "03_matrix.svg",
+        "04_characterization.svg",
+        "05_stop_criteria.svg",
+        "06_roadmap.svg"
+      ],
+      "#FCA5A5": [
+        "02_baseline.svg",
+        "04_characterization.svg",
+        "05_stop_criteria.svg"
+      ],
+      "#FEF2F2": [
+        "02_baseline.svg",
+        "04_characterization.svg",
+        "05_stop_criteria.svg"
+      ]
+    },
+    "fonts": {
+      "'Microsoft YaHei', Arial, sans-serif": [
+        "01_cover.svg",
+        "02_baseline.svg",
+        "03_matrix.svg",
+        "04_characterization.svg",
+        "05_stop_criteria.svg",
+        "06_roadmap.svg"
+      ]
+    },
+    "sizes": {}
+  },
+  "carrier_receipt": {
+    "scope": "informational-not-a-quota",
+    "pages": 6,
+    "totals": {
+      "text_elements": 252,
+      "image_placements": 6,
+      "icons": 0,
+      "svg_geometry_elements": 125,
+      "preset_shapes": 0,
+      "page_frame_elements": 14,
+      "marker_uses": 0,
+      "inline_emphasis_runs": 7,
+      "gradient_uses": 0,
+      "filter_uses": 0,
+      "text_effects": 0
+    },
+    "pages_with": {
+      "images": 6,
+      "icons": 0,
+      "presets": 0,
+      "charts": 0,
+      "tables": 0,
+      "formulas": 0,
+      "inline_emphasis_runs": 3,
+      "gradient_uses": 0,
+      "filter_uses": 0,
+      "text_effects": 0
+    },
+    "relationship_pages": 3,
+    "geometry_elements": {
+      "circle": 0,
+      "ellipse": 0,
+      "line": 10,
+      "path": 0,
+      "polygon": 0,
+      "polyline": 0,
+      "rect": 115
+    },
+    "preset_names": {},
+    "native_objects": {
+      "chart": 0,
+      "formula_block": 0,
+      "formula_inline": 0,
+      "other": 0,
+      "table": 0
+    },
+    "image_page_max_frame_share_range": [
+      0.0063,
+      0.0063
+    ]
+  },
+  "project_issues": {
+    "template": [],
+    "animation": [],
+    "illustration": [],
+    "communication_trace": [],
+    "pptx_structure": []
+  },
+  "files": [
+    {
+      "file": "01_cover.svg",
+      "path": "projects\\bachelor_C_ppt169_20261101\\svg_output\\01_cover.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 28,
+          "images": {
+            "placements": 1,
+            "files": [
+              "buaa_logo.png"
+            ],
+            "max_frame_share": 0.0063
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 2,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 13,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 1,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 4,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "'Microsoft YaHei', Arial, sans-serif"
+        ],
+        "text_elements": 28,
+        "tspan_elements": 2,
+        "contextual_values": {
+          "colors": [
+            "#475569",
+            "#BDD0E6",
+            "#CBD5E1",
+            "#E2E8F0",
+            "#EBF2FA",
+            "#F1F5F9",
+            "#F8FAFC"
+          ],
+          "font_families": [
+            "'Microsoft YaHei', Arial, sans-serif"
+          ]
+        }
+      },
+      "passed": true,
+      "source_sha256": "27078c878fe53e870fd7d9a85c3cdf116f1f8de59df2edaa64fdee82c0780ccc"
+    },
+    {
+      "file": "02_baseline.svg",
+      "path": "projects\\bachelor_C_ppt169_20261101\\svg_output\\02_baseline.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 49,
+          "images": {
+            "placements": 1,
+            "files": [
+              "buaa_logo.png"
+            ],
+            "max_frame_share": 0.0063
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 1,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 21,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 1,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 2,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "'Microsoft YaHei', Arial, sans-serif"
+        ],
+        "text_elements": 49,
+        "tspan_elements": 1,
+        "contextual_values": {
+          "colors": [
+            "#166534",
+            "#16A34A",
+            "#334155",
+            "#475569",
+            "#64748B",
+            "#86EFAC",
+            "#BFDBFE",
+            "#CBD5E1",
+            "#E2E8F0",
+            "#EFF6FF",
+            "#F0FDF4",
+            "#F1F5F9",
+            "#F8FAFC",
+            "#FCA5A5",
+            "#FEF2F2"
+          ],
+          "font_families": [
+            "'Microsoft YaHei', Arial, sans-serif"
+          ]
+        }
+      },
+      "passed": true,
+      "source_sha256": "2f5ea1e44735c6f80eab9ac0111ecf54758796b04b3d6e2f160bba74ee39f3b8"
+    },
+    {
+      "file": "03_matrix.svg",
+      "path": "projects\\bachelor_C_ppt169_20261101\\svg_output\\03_matrix.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (7 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): g[15]:font-size None -> '20'; text[16]:font-size '20' -> None; text[17]:font-size '20' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 44,
+          "images": {
+            "placements": 1,
+            "files": [
+              "buaa_logo.png"
+            ],
+            "max_frame_share": 0.0063
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 14,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 1,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 2,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "'Microsoft YaHei', Arial, sans-serif"
+        ],
+        "text_elements": 44,
+        "tspan_elements": 0,
+        "contextual_values": {
+          "colors": [
+            "#475569",
+            "#BFDBFE",
+            "#CBD5E1",
+            "#E2E8F0",
+            "#EFF6FF",
+            "#F1F5F9",
+            "#F8FAFC"
+          ],
+          "font_families": [
+            "'Microsoft YaHei', Arial, sans-serif"
+          ]
+        }
+      },
+      "passed": true,
+      "source_sha256": "77184c23da99f8e4aca3705c5893f110eeb837413ee3c46356ad3d4e87c70c6e"
+    },
+    {
+      "file": "04_characterization.svg",
+      "path": "projects\\bachelor_C_ppt169_20261101\\svg_output\\04_characterization.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 54,
+          "images": {
+            "placements": 1,
+            "files": [
+              "buaa_logo.png"
+            ],
+            "max_frame_share": 0.0063
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 4,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 23,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 5,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 2,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "'Microsoft YaHei', Arial, sans-serif"
+        ],
+        "text_elements": 54,
+        "tspan_elements": 4,
+        "contextual_values": {
+          "colors": [
+            "#334155",
+            "#475569",
+            "#BFDBFE",
+            "#CBD5E1",
+            "#E2E8F0",
+            "#EFF6FF",
+            "#F1F5F9",
+            "#F8FAFC",
+            "#FCA5A5",
+            "#FEF2F2"
+          ],
+          "font_families": [
+            "'Microsoft YaHei', Arial, sans-serif"
+          ]
+        }
+      },
+      "passed": true,
+      "source_sha256": "1f783a10fbb6fa6be7a5b146dfafde897c8a0943798542cf1b4319d26ec7a737"
+    },
+    {
+      "file": "05_stop_criteria.svg",
+      "path": "projects\\bachelor_C_ppt169_20261101\\svg_output\\05_stop_criteria.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 33,
+          "images": {
+            "placements": 1,
+            "files": [
+              "buaa_logo.png"
+            ],
+            "max_frame_share": 0.0063
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 20,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 1,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 2,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "'Microsoft YaHei', Arial, sans-serif"
+        ],
+        "text_elements": 33,
+        "tspan_elements": 0,
+        "contextual_values": {
+          "colors": [
+            "#166534",
+            "#16A34A",
+            "#475569",
+            "#64748B",
+            "#86EFAC",
+            "#BFDBFE",
+            "#CBD5E1",
+            "#E2E8F0",
+            "#EFF6FF",
+            "#F0FDF4",
+            "#F8FAFC",
+            "#FCA5A5",
+            "#FEF2F2"
+          ],
+          "font_families": [
+            "'Microsoft YaHei', Arial, sans-serif"
+          ]
+        }
+      },
+      "passed": true,
+      "source_sha256": "2d165ceb26f428c99fe5344e20c5f66dd254556942c133f3afeecddf2f7e601d"
+    },
+    {
+      "file": "06_roadmap.svg",
+      "path": "projects\\bachelor_C_ppt169_20261101\\svg_output\\06_roadmap.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 44,
+          "images": {
+            "placements": 1,
+            "files": [
+              "buaa_logo.png"
+            ],
+            "max_frame_share": 0.0063
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 24,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 1,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 2,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "'Microsoft YaHei', Arial, sans-serif"
+        ],
+        "text_elements": 44,
+        "tspan_elements": 0,
+        "contextual_values": {
+          "colors": [
+            "#16A34A",
+            "#475569",
+            "#BFDBFE",
+            "#CBD5E1",
+            "#E2E8F0",
+            "#EFF6FF",
+            "#F1F5F9",
+            "#F8FAFC"
+          ],
+          "font_families": [
+            "'Microsoft YaHei', Arial, sans-serif"
+          ]
+        }
+      },
+      "passed": true,
+      "source_sha256": "fe6490350707625605fce0955729ca019f40853c22d23d990a035b77b4826cd0"
+    }
+  ]
+}

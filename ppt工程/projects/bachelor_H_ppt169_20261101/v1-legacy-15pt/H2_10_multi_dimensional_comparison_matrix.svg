@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="1280" height="8" fill="#0352A4"/>
+  
+  <!-- Header & Logo -->
+  <text x="60" y="52" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4" letter-spacing="1">候选稿 H2-10 · 指标与约束全息矩阵</text>
+  <text x="60" y="90" font-size="28" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0F172A">三种候选体系在水放电制粉场景下的指标与约束全息矩阵</text>
+  <line x1="60" y1="108" x2="1220" y2="108" stroke="#CBD5E1" stroke-width="1.5"/>
+  <image href="../images/buaa_logo.png" x="1060" y="28" width="160" height="36" preserveAspectRatio="xMidYMid meet"/>
+
+  <!-- Large Multi-dimension Table -->
+  <g transform="translate(60, 126)">
+    <rect width="1160" height="500" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+
+    <!-- Header Row -->
+    <rect width="1160" height="48" fill="#0352A4" rx="6"/>
+    <rect y="38" width="1160" height="10" fill="#0352A4"/>
+    <text x="24" y="32" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#FFFFFF">技术与工程指标</text>
+    <text x="230" y="32" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#FFFFFF">Fe78Si9B13 (1K101基线)</text>
+    <text x="560" y="32" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#FFFFFF">Fe73.5Si13.5B9Cu1Nb3 (1K107)</text>
+    <text x="880" y="32" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#FFFFFF">高Fe系 (Kubota / Li配方)</text>
+
+    <!-- Row 1: Bs -->
+    <rect y="48" width="1160" height="75" fill="#FFFFFF"/>
+    <text x="24" y="82" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0F172A">饱和磁感应强度</text>
+    <text x="24" y="108" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#64748B">Bs 指标定位</text>
+    <text x="230" y="82" font-size="20" font-family="Arial, Microsoft YaHei, sans-serif" font-weight="bold" fill="#0352A4">Bs ~ 1.56 T</text>
+    <text x="230" y="108" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">经典非晶标准，完全满足中频需求</text>
+    <text x="560" y="82" font-size="20" font-family="Arial, Microsoft YaHei, sans-serif" fill="#334155">Bs ~ 1.24 T</text>
+    <text x="560" y="108" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">因含大量Si/Nb，磁感偏低</text>
+    <text x="880" y="82" font-size="20" font-family="Arial, Microsoft YaHei, sans-serif" font-weight="bold" fill="#059669">Bs ~ 1.85 ~ 1.87 T</text>
+    <text x="880" y="108" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">超高饱和磁感 (带材实测数据)</text>
+    <line x1="0" y1="123" x2="1160" y2="123" stroke="#E2E8F0" stroke-width="1"/>
+
+    <!-- Row 2: As-discharged phase -->
+    <rect y="124" width="1160" height="75" fill="#F8FAFC"/>
+    <text x="24" y="158" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0F172A">放电粉末实测相态</text>
+    <text x="24" y="184" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#64748B">XRD 结构确认</text>
+    <text x="230" y="158" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#059669">100% 完全非晶态</text>
+    <text x="230" y="184" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">XRD仅见44°弥散峰 (JMPT Fig.5a)</text>
+    <text x="560" y="158" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" fill="#0352A4">纯非晶前驱体态</text>
+    <text x="560" y="184" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">同为非晶弥散包，绝非纳米晶</text>
+    <text x="880" y="158" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" fill="#DC2626">无直接条带水放电证据</text>
+    <text x="880" y="184" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">非晶形成力弱，极易析出粗晶杂相</text>
+    <line x1="0" y1="199" x2="1160" y2="199" stroke="#E2E8F0" stroke-width="1"/>
+
+    <!-- Row 3: Powder core loss -->
+    <rect y="200" width="1160" height="75" fill="#FFFFFF"/>
+    <text x="24" y="234" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0F172A">同工艺粉芯体积损耗</text>
+    <text x="24" y="260" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#64748B">100kHz, 50mT实测</text>
+    <text x="230" y="234" font-size="20" font-family="Arial, Microsoft YaHei, sans-serif" font-weight="bold" fill="#059669">59.1 mW/cm³ (优)</text>
+    <text x="230" y="260" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">经423K+673K退火，微粉损耗最低</text>
+    <text x="560" y="234" font-size="20" font-family="Arial, Microsoft YaHei, sans-serif" fill="#334155">70.1 mW/cm³ (略高)</text>
+    <text x="560" y="260" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">未晶化前驱体，内部应力略大</text>
+    <text x="880" y="234" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" fill="#DC2626">暂缺同工况粉芯数据</text>
+    <text x="880" y="260" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">文献带材50Hz损耗0.25W/kg不可混比</text>
+    <line x1="0" y1="275" x2="1160" y2="275" stroke="#E2E8F0" stroke-width="1"/>
+
+    <!-- Row 4: Heat Treatment Gate -->
+    <rect y="276" width="1160" height="85" fill="#F8FAFC"/>
+    <text x="24" y="310" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0F172A">热处理工艺门槛</text>
+    <text x="24" y="336" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#64748B">设备依赖度</text>
+    <text x="230" y="310" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#059669">门槛极低 (非晶即用)</text>
+    <text x="230" y="336" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">无需高温晶化，普通去应力烘箱即满足</text>
+    <text x="560" y="310" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" fill="#0F172A">门槛较高 (精细气氛退火)</text>
+    <text x="560" y="336" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">需550℃纯气氛炉防微粉严重氧化烧结</text>
+    <text x="880" y="310" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" fill="#DC2626">门槛极高 (秒级特种接触快热)</text>
+    <text x="880" y="336" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">需自制12秒快速加热装置，普通炉报废</text>
+    <line x1="0" y1="361" x2="1160" y2="361" stroke="#E2E8F0" stroke-width="1"/>
+
+    <!-- Row 5: Feasibility -->
+    <rect y="362" width="1160" height="128" fill="#FFFFFF"/>
+    <text x="24" y="405" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4">本科课题闭环可行性</text>
+    <text x="24" y="435" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#64748B">风险与对策评估</text>
+    <text x="230" y="405" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#059669">【零风险 · 100% 可行】</text>
+    <text x="230" y="435" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">变量清晰解耦，直接复现文献证据，确保论文高质量按期完成</text>
+    <text x="560" y="405" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4">【中风险 · 可选平行对照】</text>
+    <text x="560" y="435" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">仅在基线完全跑通后，作为非晶对比样测试，严禁作为唯一主线</text>
+    <text x="880" y="405" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#DC2626">【不可承受风险 · 坚决不做】</text>
+    <text x="880" y="435" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">无工业现货且无快热设备，严禁立项</text>
+  </g>
+
+  <!-- Footer Info -->
+  <text x="60" y="680" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#64748B">北京航空航天大学 本科毕业设计材料选型论证 · 批次H候选稿</text>
+  <text x="1160" y="680" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4">第 21 页</text>
+</svg>

@@ -1,0 +1,5 @@
+alloy_formula,cu_presence,nb_presence,crystallization_gap_Tx2_minus_Tx1_degC,anneal_method,anneal_time_s,optimal_window_degC,optimal_window_span_degC,Bs_T,Hc_A_per_m,source
+Fe85Si2B8P4Cu1,With Cu (1 at.%),None,>130,Isothermal furnace,600,445-465,20,1.85,6.1,Kubota2011 JAC Table1 & Fig3
+Fe85.5B10Si2P2C0.5,Cu-free,None,~143,Contact rapid thermal,12,470-520,50,1.87,~12.0,Li2021 MaterToday Fig2-3
+Fe73.5Si13.5B9Cu1Nb3 (FINEMET),With Cu (1 at.%),With Nb (3 at.%),~100-120,Isothermal furnace,3600,530-560,30,1.24,~0.5-2.0,Yoshizawa1990 JIM & Standard
+Fe78Si9B13 (1K101),None,None,Single_Peak_Narrow,Isothermal furnace,3600,360-390 (Stress-relief),30,1.56,2.4,GB/T 15019-2017 & Handbook

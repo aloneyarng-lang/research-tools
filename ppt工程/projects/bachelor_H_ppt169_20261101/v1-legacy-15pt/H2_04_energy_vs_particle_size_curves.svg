@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="1280" height="8" fill="#0352A4"/>
+  
+  <!-- Header & Logo -->
+  <text x="60" y="52" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4" letter-spacing="1">候选稿 H2-04 · 粒径调控物理规律</text>
+  <text x="60" y="90" font-size="28" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0F172A">单脉冲放电能量与非晶微球粒度分布的定量调控机制</text>
+  <line x1="60" y1="108" x2="1220" y2="108" stroke="#CBD5E1" stroke-width="1.5"/>
+  <image href="../images/buaa_logo.png" x="1060" y="28" width="160" height="36" preserveAspectRatio="xMidYMid meet"/>
+
+  <!-- Left: Visual Bar / Quantitative Chart -->
+  <g transform="translate(60, 126)">
+    <rect width="565" height="510" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+    <rect width="565" height="42" rx="6" fill="#EBF3FB"/>
+    <text x="20" y="28" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4">单脉冲能量 vs D50 / D99 实测分布 (Liu 2024 JMPT) [F003]</text>
+
+    <!-- Visual Chart Representation -->
+    <g transform="translate(24, 60)">
+      <!-- Item 1: 1.08 mJ -->
+      <text x="0" y="26" font-size="20" font-family="Arial, sans-serif" font-weight="bold" fill="#0352A4">1.08 mJ</text>
+      <text x="90" y="26" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">(9 A, 6 μs)</text>
+      <!-- D50 Bar -->
+      <rect x="0" y="34" width="156" height="26" rx="3" fill="#0352A4"/>
+      <text x="165" y="54" font-size="18" font-family="Arial, sans-serif" font-weight="bold" fill="#0352A4">D50 = 3.9 μm</text>
+      <!-- D99 Bar -->
+      <rect x="0" y="64" width="375" height="18" rx="2" fill="#CBD5E1"/>
+      <text x="385" y="79" font-size="16" font-family="Arial, sans-serif" fill="#64748B">D99 = 12.5 μm</text>
+
+      <line x1="0" y1="94" x2="517" y2="94" stroke="#E2E8F0" stroke-width="1"/>
+
+      <!-- Item 2: 1.56 mJ -->
+      <text x="0" y="120" font-size="20" font-family="Arial, sans-serif" font-weight="bold" fill="#0352A4">1.56 mJ</text>
+      <text x="90" y="120" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">(13 A, 6 μs)</text>
+      <rect x="0" y="128" width="180" height="26" rx="3" fill="#0352A4"/>
+      <text x="190" y="148" font-size="18" font-family="Arial, sans-serif" font-weight="bold" fill="#0352A4">D50 = 4.5 μm</text>
+      <rect x="0" y="158" width="429" height="18" rx="2" fill="#CBD5E1"/>
+      <text x="440" y="173" font-size="16" font-family="Arial, sans-serif" fill="#64748B">D99 = 14.3 μm</text>
+
+      <line x1="0" y1="188" x2="517" y2="188" stroke="#E2E8F0" stroke-width="1"/>
+
+      <!-- Item 3: 1.98 mJ -->
+      <text x="0" y="214" font-size="20" font-family="Arial, sans-serif" font-weight="bold" fill="#0352A4">1.98 mJ</text>
+      <text x="90" y="214" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">(16.5 A, 6 μs)</text>
+      <rect x="0" y="222" width="200" height="26" rx="3" fill="#0352A4"/>
+      <text x="210" y="242" font-size="18" font-family="Arial, sans-serif" font-weight="bold" fill="#0352A4">D50 = 5.0 μm</text>
+      <rect x="0" y="252" width="474" height="18" rx="2" fill="#CBD5E1"/>
+      <text x="480" y="267" font-size="16" font-family="Arial, sans-serif" fill="#64748B">D99 = 15.8 μm</text>
+
+      <line x1="0" y1="282" x2="517" y2="282" stroke="#E2E8F0" stroke-width="1"/>
+
+      <!-- Item 4: 2.52 mJ -->
+      <text x="0" y="308" font-size="20" font-family="Arial, sans-serif" font-weight="bold" fill="#0352A4">2.52 mJ</text>
+      <text x="90" y="308" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">(21 A, 6 μs)</text>
+      <rect x="0" y="316" width="236" height="26" rx="3" fill="#0352A4"/>
+      <text x="246" y="336" font-size="18" font-family="Arial, sans-serif" font-weight="bold" fill="#0352A4">D50 = 5.9 μm</text>
+      <rect x="0" y="346" width="510" height="18" rx="2" fill="#CBD5E1"/>
+      <text x="440" y="380" font-size="16" font-family="Arial, sans-serif" fill="#64748B">D99 = 17.7 μm</text>
+    </g>
+
+    <text x="24" y="480" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#64748B">数据注记：D99定义为累计体积99%名义上限，全部试样XRD均呈非晶态。</text>
+  </g>
+
+  <!-- Right: Physical Rules & Guidance -->
+  <g transform="translate(655, 126)">
+    <rect width="565" height="510" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+    <rect width="565" height="42" rx="6" fill="#EBF3FB"/>
+    <text x="20" y="28" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4">实验设计指导与调控物理准则</text>
+
+    <g transform="translate(24, 60)">
+      <text x="0" y="24" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0F172A">1. 单调可控性验证</text>
+      <text x="0" y="56" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 单脉冲能量与 D50 呈现极佳单调线性关系；</text>
+      <text x="0" y="84" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 这证明利用放电回路储能参数调控粉体几何是切实可行的；</text>
+      <text x="0" y="112" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 避免了化学还原法或雾化法无法精细微调小粒径的弊端。</text>
+
+      <line x1="0" y1="135" x2="517" y2="135" stroke="#E2E8F0" stroke-width="1"/>
+
+      <text x="0" y="165" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0F172A">2. 推荐本科放电实验优化窗口</text>
+      <text x="0" y="196" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 优选 <tspan font-weight="bold" fill="#0352A4">1.0~1.8 mJ</tspan> 微能量放电区间；</text>
+      <text x="0" y="224" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 获得 D50&lt;5 μm 的超细球粉，提升后续压实粉芯的颗粒填充度；</text>
+      <text x="0" y="252" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 超细颗粒比大颗粒具有更高的冷却速度，非晶相更加纯粹。</text>
+
+      <rect y="295" width="517" height="120" rx="4" fill="#FFFFFF" stroke="#0352A4" stroke-width="1.5"/>
+      <text x="16" y="32" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4">操作建议与设备匹配：</text>
+      <text x="16" y="62" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#0F172A">针对用户 70V 电源，通过匹配小电容微秒脉冲，<tspan x="16" dy="24">实现文献对应的毫焦耳级微放电。</tspan></text>
+    </g>
+  </g>
+
+  <!-- Footer Info -->
+  <text x="60" y="680" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#64748B">北京航空航天大学 本科毕业设计材料选型论证 · 批次H候选稿</text>
+  <text x="1160" y="680" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4">第 15 页</text>
+</svg>

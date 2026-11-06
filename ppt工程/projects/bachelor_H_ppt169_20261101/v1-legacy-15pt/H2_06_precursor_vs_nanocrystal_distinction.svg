@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="1280" height="8" fill="#0352A4"/>
+  
+  <!-- Header & Logo -->
+  <text x="60" y="52" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4" letter-spacing="1">候选稿 H2-06 · 相态归属学术纠偏</text>
+  <text x="60" y="90" font-size="28" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0F172A">相态归属严格纠偏：非晶前驱体粉末 vs 纳米晶软磁合金</text>
+  <line x1="60" y1="108" x2="1220" y2="108" stroke="#CBD5E1" stroke-width="1.5"/>
+  <image href="../images/buaa_logo.png" x="1060" y="28" width="160" height="36" preserveAspectRatio="xMidYMid meet"/>
+
+  <!-- Left: Nanocrystalline Mechanism -->
+  <g transform="translate(60, 126)">
+    <rect width="565" height="510" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+    <rect width="565" height="42" rx="6" fill="#EBF3FB"/>
+    <text x="20" y="28" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4">Yoshizawa 1990 经典 FINEMET 机制 [S3/F011]</text>
+
+    <g transform="translate(24, 60)">
+      <text x="0" y="24" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0F172A">纳米晶必须经历两阶段热处理：</text>
+      <text x="0" y="56" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• <tspan font-weight="bold" fill="#0352A4">阶段 1：先制成非晶带</tspan>（过饱和均匀固溶体）；</text>
+      <text x="0" y="84" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• <tspan font-weight="bold" fill="#0352A4">阶段 2：在晶化温度以上(~550℃)精确退火</tspan>；</text>
+      <text x="0" y="112" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• Cu 促进 bcc 铁相超高密度形核；</text>
+      <text x="0" y="140" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• Nb 富集在晶界强烈钉扎晶粒生长，锁定在 ~10 nm。</text>
+
+      <line x1="0" y1="165" x2="517" y2="165" stroke="#E2E8F0" stroke-width="1"/>
+
+      <text x="0" y="195" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#059669">软磁优异性的微观物理根源：</text>
+      <text x="0" y="226" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 依据 Herzer 随机磁各向异性理论：</text>
+      <text x="0" y="254" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 晶粒尺寸 D (~10 nm) 远小于铁磁交换长度 (Lex ~35 nm)；</text>
+      <text x="0" y="282" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 磁晶各向异性在微观交换耦合中被统计平均抵消为零；</text>
+      <text x="0" y="310" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 这才获得 μe>50000、近零磁致伸缩与极低铁损。</text>
+
+      <rect y="335" width="517" height="80" rx="4" fill="#FFFFFF" stroke="#0352A4" stroke-width="1.5"/>
+      <text x="16" y="30" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4">核心结论：</text>
+      <text x="16" y="58" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#0F172A">FINEMET的卓越软磁性能是“热处理”出来的，不是“合金名”自带的！</text>
+    </g>
+  </g>
+
+  <!-- Right: Critical Misconception Correction -->
+  <g transform="translate(655, 126)">
+    <rect width="565" height="510" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+    <rect width="565" height="42" rx="6" fill="#FEE2E2"/>
+    <text x="20" y="28" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#B91C1C">对放电制粉实际状态的纠偏辨正</text>
+
+    <g transform="translate(24, 60)">
+      <rect width="517" height="110" rx="4" fill="#FFFFFF" stroke="#DC2626" stroke-width="1.5"/>
+      <text x="16" y="32" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#DC2626">致命学术错误 1：称放电态FeSiBCuNb为纳米晶粉末</text>
+      <text x="16" y="65" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• JMPT 2024 Fig.5a 明确证实其XRD呈现纯非晶弥散包；</text>
+      <text x="16" y="92" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 此时微球内根本未析出 10 nm 的 α-Fe 晶粒！</text>
+
+      <line x1="0" y1="130" x2="517" y2="130" stroke="#E2E8F0" stroke-width="1"/>
+
+      <text x="0" y="160" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#B91C1C">致命学术错误 2：用非晶前驱体去期待纳米晶性能</text>
+      <text x="0" y="192" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 未经 550℃ 析晶退火的 FeSiBCuNb 只是普通非晶；</text>
+      <text x="0" y="220" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 因加入大原子半径 Nb，产生局部畸变应力；</text>
+      <text x="0" y="248" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 其非晶粉芯损耗反而比 FeSiB 高出 18.6% (70.1 vs 59.1 mW/cm³)。</text>
+
+      <line x1="0" y1="270" x2="517" y2="270" stroke="#E2E8F0" stroke-width="1"/>
+
+      <rect y="285" width="517" height="130" rx="4" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1"/>
+      <text x="16" y="32" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#B91C1C">毕设学术规范指令：</text>
+      <text x="16" y="62" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#7F1D1D">严禁将未经退火的CuNb粉末冠以“纳米晶”；<tspan x="16" dy="24">必须称为“非晶前驱体”，恪守学术底线！</tspan></text>
+    </g>
+  </g>
+
+  <!-- Footer Info -->
+  <text x="60" y="680" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#64748B">北京航空航天大学 本科毕业设计材料选型论证 · 批次H候选稿</text>
+  <text x="1160" y="680" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4">第 17 页</text>
+</svg>

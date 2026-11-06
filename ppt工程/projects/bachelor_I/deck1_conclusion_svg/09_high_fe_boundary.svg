@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" lang="zh-CN" font-family="'Microsoft YaHei', Arial, sans-serif">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <!-- Header Section -->
+  <g id="Header">
+    <text x="60" y="46" font-size="18" font-weight="bold" fill="#0352A4" letter-spacing="1.5">03 / 体系对比 · HIGH-FE ROUTE BOUNDARY</text>
+    <text x="60" y="82" font-size="30" font-weight="bold" fill="#0F172A">高 Fe 纳米晶路线的现实边界：晶化温差与快速退火门槛</text>
+    <image href="../images/buaa_logo.png" x="1050" y="32" width="160" height="36" preserveAspectRatio="xMidYMid meet"/>
+    <line x1="60" y1="104" x2="1220" y2="104" stroke="#CBD5E1" stroke-width="1.5"/>
+  </g>
+
+  <!-- Two Critical Deep Dive Cards -->
+  <!-- Left Card: Kubota 2011 -->
+  <g transform="translate(60 125)">
+    <rect width="560" height="450" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+    <rect width="560" height="48" rx="8" fill="#B45309"/>
+    <rect y="36" width="560" height="12" fill="#B45309"/>
+    <text x="20" y="32" font-size="22" font-weight="bold" fill="#FFFFFF">晶化温差 ≠ 最佳磁性退火窗口 [F012, F013]</text>
+
+    <g transform="translate(20 70)">
+      <text x="0" y="24" font-size="20" font-weight="bold" fill="#B45309">1. 高磁感优势：Fe85Si2B8P4Cu1</text>
+      <text x="0" y="54" font-size="20" fill="#0F172A">Kubota 等 (2011) 纳米晶带材在退火态获得：</text>
+      <text x="0" y="82" font-size="20" font-weight="bold" fill="#0F172A">Bs = 1.85 T，Hc = 6.1 A/m，50Hz/1.5T损耗 0.25 W/kg。</text>
+
+      <line x1="0" y1="104" x2="520" y2="104" stroke="#E2E8F0" stroke-width="1"/>
+
+      <text x="0" y="134" font-size="20" font-weight="bold" fill="#B45309">2. DSC 两次晶化间隔事实：</text>
+      <text x="0" y="164" font-size="20" fill="#0F172A">DSC 升温曲线显示两次晶化事件间隔 ΔTx &gt; 130 ℃；</text>
+      <text x="0" y="192" font-size="20" fill="#DC2626">常被误读为“具有极其宽广的工艺操作窗口”。</text>
+
+      <line x1="0" y1="214" x2="520" y2="214" stroke="#E2E8F0" stroke-width="1"/>
+
+      <text x="0" y="244" font-size="20" font-weight="bold" fill="#DC2626">3. 严酷物理现实：磁性窗口仅 20 ℃</text>
+      <text x="0" y="274" font-size="20" fill="#0F172A">在 600 s 定时退火下，实现 Hc &lt; 10 A/m 的安全</text>
+      <text x="0" y="302" font-size="20" font-weight="bold" fill="#DC2626">退火温区仅为 445~465 ℃ (狭窄窗口 20 ℃)！</text>
+      <text x="0" y="330" font-size="20" fill="#475569">温度稍高即发生晶粒粗化，导致软磁性能急剧劣化。</text>
+    </g>
+
+    <rect x="20" y="415" width="520" height="26" rx="4" fill="#FEF3C7"/>
+    <text x="30" y="434" font-size="18" fill="#92400E">来源：Kubota et al., J. Alloys Compd. 509S (2011) S416-S419 [F012, F013]</text>
+  </g>
+
+  <!-- Right Card: Li 2021 -->
+  <g transform="translate(660 125)">
+    <rect width="560" height="450" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+    <rect width="560" height="48" rx="8" fill="#1E293B"/>
+    <rect y="36" width="560" height="12" fill="#1E293B"/>
+    <text x="20" y="32" font-size="22" font-weight="bold" fill="#FFFFFF">宽窗口反例与快速接触退火依赖 [F014, F015]</text>
+
+    <g transform="translate(20 70)">
+      <text x="0" y="24" font-size="20" font-weight="bold" fill="#0352A4">1. 宽窗口成分反例：Fe85.5B10Si2P2C0.5</text>
+      <text x="0" y="54" font-size="20" fill="#0F172A">Li 等 (2021) 证明：无 Cu/Nb 高 Fe 体系也可实现</text>
+      <text x="0" y="82" font-size="20" fill="#0F172A">ΔTx ≈ 143 ℃，并在 470~520 ℃ 保持 Hc ≈ 12 A/m。</text>
+      <text x="0" y="110" font-size="18" fill="#059669">科学意义：打破“所有高 Fe 体系退火窗口都窄”的定论。</text>
+
+      <line x1="0" y1="130" x2="520" y2="130" stroke="#E2E8F0" stroke-width="1"/>
+
+      <text x="0" y="160" font-size="20" font-weight="bold" fill="#DC2626">2. 致命限制：依赖自制秒级快速退火设备</text>
+      <text x="0" y="190" font-size="20" fill="#0F172A">该优异性能必须在自制接触式加热装置下，以秒级</text>
+      <text x="0" y="218" font-size="20" font-weight="bold" fill="#DC2626">(12 s) 超快时间精准控制完成退火 (获得 ~21 nm 细晶)；</text>
+      <text x="0" y="246" font-size="20" fill="#0F172A">若采用常规炉退火，晶粒粗大，磁软性严重劣化。</text>
+
+      <line x1="0" y1="266" x2="520" y2="266" stroke="#E2E8F0" stroke-width="1"/>
+
+      <text x="0" y="296" font-size="20" font-weight="bold" fill="#DC2626">3. 本科落地不可行：</text>
+      <text x="0" y="324" font-size="20" fill="#0F172A">本科常规实验室缺乏此类专用秒级控温装备，且无</text>
+      <text x="0" y="352" font-size="20" fill="#0F172A">水下制粉先验，盲目上马将面临极高失败风险。</text>
+    </g>
+
+    <rect x="20" y="415" width="520" height="26" rx="4" fill="#FEF2F2"/>
+    <text x="30" y="434" font-size="18" fill="#B91C1C">来源：Li et al., Materials Today 42 (2021) 49-56 [F014, F015]</text>
+  </g>
+
+  <!-- Bottom Takeaway -->
+  <g transform="translate(60 595)">
+    <rect width="1160" height="75" rx="6" fill="#EFF6FF" stroke="#3B82F6" stroke-width="1.5"/>
+    <text x="24" y="32" font-size="20" font-weight="bold" fill="#1E40AF">客观认知收束：</text>
+    <text x="170" y="32" font-size="20" fill="#1E3A8A">高 Fe 路线虽有高 Bs 诱惑，但退火工艺要求苛刻，目前缺乏水下薄带放电成球的任何文献证据；</text>
+    <text x="24" y="58" font-size="18" fill="#1E3A8A">本科毕设必须牢守工程可达性边界，将其作为后续研究生阶段有设备保障后的延伸课题。</text>
+  </g>
+</svg>

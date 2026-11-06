@@ -1,0 +1,7 @@
+# Facts F012-F015: Kubota 2011 (JAC) & Li 2021 (Materials Today)
+# Critical distinction between DSC crystallization interval (Delta Tx) and optimal magnetic annealing window
+alloy_composition,literature_source,form,annealing_method,Bs_T,Hc_A_m,Delta_Tx_DSC_degC,optimal_annealing_window_degC,grain_size_nm,notes
+Fe85Si2B8P4Cu1,Kubota2011 Table1 Fig3,Ribbon,Conventional isothermal 465C 600s,1.85,6.1,>130,445-465 (20C window),~10-15,含有Cu/P; DSC间隔>130C不等于磁性退火窗口
+Fe85.5B10Si2P2C0.5,Li2021 Fig2-3,Ribbon,Contact rapid annealing 12s,1.87,12,~143,470-520 (50C window),~21,无Cu/Nb; 宽窗口反例依赖自制秒级快退火装备
+Fe73.5Si13.5B9Cu1Nb3,Yoshizawa1990/Liu2024,Ribbon/Powder,Conventional 540C 1h (带材) / 水中放电未退火 (粉末),~1.24-1.30 (带材),<1.0 (纳米晶带) / 保持非晶 (放电粉),~120-150,530-560 (带材典型),~10 (带材退火态),放电粉末保持非晶态(F005)
+Fe78Si9B13,Liu2024 JMPT,Ribbon/Powder,1K101常规非晶退火/放电制粉,~1.56,2.4 (带材) / 保持非晶 (放电粉),N/A,N/A,Amorphous,原料充足成熟度极高

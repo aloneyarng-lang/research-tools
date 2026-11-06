@@ -1,0 +1,1075 @@
+{
+  "schema": "ppt-master.svg-quality-report.v1",
+  "stage": "final",
+  "target": "C:\\Users\\alone\\OneDrive\\Desktop\\tools\\projects\\fe-soft-magnetic-master-report_ppt169_20261030",
+  "source_fingerprint": {
+    "algorithm": "sha256",
+    "digest": "b747af274050f3436b83944c31003fe2e522c9b79405967e2867a9ab0cdeeb7a",
+    "file_count": 15,
+    "files": [
+      {
+        "file": "P01.svg",
+        "sha256": "724f64b14c95b029c9cad0064b4086ef0fcaa1e0fb0d2010f86edb363c28ee12"
+      },
+      {
+        "file": "P02.svg",
+        "sha256": "f433dfd9c6afcf399b426bbb0fb4df5fbdc769b2e4165bd8000886b5ac014042"
+      },
+      {
+        "file": "P03.svg",
+        "sha256": "2d3789180b84efe762f3ff4dfed618354b8d5cd5fb1ad3eca64eb1e30cabfff1"
+      },
+      {
+        "file": "P04.svg",
+        "sha256": "6a39fea7571ca77c3b909a2feea6604bedbb9e26429d262768e551cae9cd4902"
+      },
+      {
+        "file": "P05.svg",
+        "sha256": "4380e95065a5d86a740428474938b0fa4471e7719ff74f035a6332de587250cf"
+      },
+      {
+        "file": "P06.svg",
+        "sha256": "2ce4a828f491c035150de8897738eae11e1c24fd214edf3081f1207874741262"
+      },
+      {
+        "file": "P07.svg",
+        "sha256": "04320f5163221a7287c8a6ffd9c2a05f1ff53d979d4f5d336985ce559201aeb4"
+      },
+      {
+        "file": "P08.svg",
+        "sha256": "bbae005ad3b995fa23df36c4cce4a030cea2a6f876a010299780bf93069b49ed"
+      },
+      {
+        "file": "P09.svg",
+        "sha256": "0ffcfbc342b5a63776ff8e178ca4f816b75771544ddd0ee1b353f23247b0fe4e"
+      },
+      {
+        "file": "P10.svg",
+        "sha256": "f240e6c2065b544a7c1d113db9ced20f3b1a9014d5b868a60112274c1dd5d0fe"
+      },
+      {
+        "file": "P11.svg",
+        "sha256": "e4bacb6f22d5d97a79b18080419efea120fba2e5e3eedec7e78352b6eeccb8e2"
+      },
+      {
+        "file": "P12.svg",
+        "sha256": "a0d33402021e84f4d23c019c526a404143d486fb6e6ac4dd8ba396a868fc955a"
+      },
+      {
+        "file": "P13.svg",
+        "sha256": "e6fba7568813671679b4faaa33ed8b075c927c13ea1aaf747c1b36a8776aaf70"
+      },
+      {
+        "file": "P14.svg",
+        "sha256": "6be7f77954562513cb4c16462ba13a15c9a933126b7e3589c1befd163f47792d"
+      },
+      {
+        "file": "P15.svg",
+        "sha256": "2e1f29f8012a129a74d88a3cdb9b8340157139f33729c8df79e58758d149c96e"
+      }
+    ]
+  },
+  "summary": {
+    "total": 15,
+    "passed": 15,
+    "warnings": 0,
+    "errors": 0
+  },
+  "issue_types": {},
+  "categories": {
+    "blocking": {
+      "count": 0,
+      "issues": []
+    },
+    "introduced": {
+      "count": 0,
+      "issues": []
+    },
+    "inherited": {
+      "count": 0,
+      "issues": []
+    },
+    "source-import": {
+      "count": 0,
+      "summary": {
+        "warning_count": 0,
+        "by_code": {}
+      }
+    }
+  },
+  "drift": {
+    "colors": {},
+    "fonts": {},
+    "sizes": {}
+  },
+  "carrier_receipt": {
+    "scope": "informational-not-a-quota",
+    "pages": 15,
+    "totals": {
+      "text_elements": 216,
+      "image_placements": 25,
+      "icons": 0,
+      "svg_geometry_elements": 78,
+      "preset_shapes": 0,
+      "page_frame_elements": 1,
+      "marker_uses": 0,
+      "inline_emphasis_runs": 20,
+      "gradient_uses": 0,
+      "filter_uses": 0,
+      "text_effects": 0
+    },
+    "pages_with": {
+      "images": 15,
+      "icons": 0,
+      "presets": 0,
+      "charts": 0,
+      "tables": 0,
+      "formulas": 0,
+      "inline_emphasis_runs": 10,
+      "gradient_uses": 0,
+      "filter_uses": 0,
+      "text_effects": 0
+    },
+    "relationship_pages": null,
+    "geometry_elements": {
+      "circle": 2,
+      "ellipse": 0,
+      "line": 29,
+      "path": 0,
+      "polygon": 0,
+      "polyline": 0,
+      "rect": 47
+    },
+    "preset_names": {},
+    "native_objects": {
+      "chart": 0,
+      "formula_block": 0,
+      "formula_inline": 0,
+      "other": 0,
+      "table": 0
+    },
+    "image_page_max_frame_share_range": [
+      0.0063,
+      0.2053
+    ]
+  },
+  "project_issues": {
+    "template": [],
+    "animation": [],
+    "illustration": [],
+    "communication_trace": [],
+    "pptx_structure": []
+  },
+  "files": [
+    {
+      "file": "P01.svg",
+      "path": "projects\\fe-soft-magnetic-master-report_ppt169_20261030\\svg_output\\P01.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 4,
+          "images": {
+            "placements": 2,
+            "files": [
+              "buaa_logo.png",
+              "f01_app.png"
+            ],
+            "max_frame_share": 0.1286
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 4,
+              "circle": 2,
+              "ellipse": 0,
+              "line": 1,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 1,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "'Microsoft YaHei', Arial, sans-serif"
+        ],
+        "text_elements": 4,
+        "tspan_elements": 3
+      },
+      "passed": true,
+      "source_sha256": "724f64b14c95b029c9cad0064b4086ef0fcaa1e0fb0d2010f86edb363c28ee12"
+    },
+    {
+      "file": "P02.svg",
+      "path": "projects\\fe-soft-magnetic-master-report_ppt169_20261030\\svg_output\\P02.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 10,
+          "images": {
+            "placements": 1,
+            "files": [
+              "buaa_logo.png"
+            ],
+            "max_frame_share": 0.0063
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 1,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 1,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 0,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "'Microsoft YaHei', Arial, sans-serif"
+        ],
+        "text_elements": 10,
+        "tspan_elements": 4
+      },
+      "passed": true,
+      "source_sha256": "f433dfd9c6afcf399b426bbb0fb4df5fbdc769b2e4165bd8000886b5ac014042"
+    },
+    {
+      "file": "P03.svg",
+      "path": "projects\\fe-soft-magnetic-master-report_ppt169_20261030\\svg_output\\P03.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 16,
+          "images": {
+            "placements": 1,
+            "files": [
+              "buaa_logo.png"
+            ],
+            "max_frame_share": 0.0063
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 8,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 5,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 3,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 0,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "'Microsoft YaHei', Arial, sans-serif"
+        ],
+        "text_elements": 16,
+        "tspan_elements": 8
+      },
+      "passed": true,
+      "source_sha256": "2d3789180b84efe762f3ff4dfed618354b8d5cd5fb1ad3eca64eb1e30cabfff1"
+    },
+    {
+      "file": "P04.svg",
+      "path": "projects\\fe-soft-magnetic-master-report_ppt169_20261030\\svg_output\\P04.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 21,
+          "images": {
+            "placements": 1,
+            "files": [
+              "buaa_logo.png"
+            ],
+            "max_frame_share": 0.0063
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 5,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 1,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 0,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "'Microsoft YaHei', Arial, sans-serif"
+        ],
+        "text_elements": 21,
+        "tspan_elements": 4
+      },
+      "passed": true,
+      "source_sha256": "6a39fea7571ca77c3b909a2feea6604bedbb9e26429d262768e551cae9cd4902"
+    },
+    {
+      "file": "P05.svg",
+      "path": "projects\\fe-soft-magnetic-master-report_ppt169_20261030\\svg_output\\P05.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 12,
+          "images": {
+            "placements": 2,
+            "files": [
+              "buaa_logo.png",
+              "f12_product.png"
+            ],
+            "max_frame_share": 0.1957
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 1,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 2,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 3,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 0,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "'Microsoft YaHei', Arial, sans-serif"
+        ],
+        "text_elements": 12,
+        "tspan_elements": 1
+      },
+      "passed": true,
+      "source_sha256": "4380e95065a5d86a740428474938b0fa4471e7719ff74f035a6332de587250cf"
+    },
+    {
+      "file": "P06.svg",
+      "path": "projects\\fe-soft-magnetic-master-report_ppt169_20261030\\svg_output\\P06.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 12,
+          "images": {
+            "placements": 2,
+            "files": [
+              "buaa_logo.png",
+              "f05_cr.png"
+            ],
+            "max_frame_share": 0.1957
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 1,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 2,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 3,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 0,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "'Microsoft YaHei', Arial, sans-serif"
+        ],
+        "text_elements": 12,
+        "tspan_elements": 1
+      },
+      "passed": true,
+      "source_sha256": "2ce4a828f491c035150de8897738eae11e1c24fd214edf3081f1207874741262"
+    },
+    {
+      "file": "P07.svg",
+      "path": "projects\\fe-soft-magnetic-master-report_ppt169_20261030\\svg_output\\P07.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 12,
+          "images": {
+            "placements": 2,
+            "files": [
+              "buaa_logo.png",
+              "f04_nano.png"
+            ],
+            "max_frame_share": 0.1957
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 1,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 2,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 1,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 0,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "'Microsoft YaHei', Arial, sans-serif"
+        ],
+        "text_elements": 12,
+        "tspan_elements": 1
+      },
+      "passed": true,
+      "source_sha256": "04320f5163221a7287c8a6ffd9c2a05f1ff53d979d4f5d336985ce559201aeb4"
+    },
+    {
+      "file": "P08.svg",
+      "path": "projects\\fe-soft-magnetic-master-report_ppt169_20261030\\svg_output\\P08.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 13,
+          "images": {
+            "placements": 2,
+            "files": [
+              "buaa_logo.png",
+              "f15_comparison.png"
+            ],
+            "max_frame_share": 0.1814
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 1,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 3,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 1,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 0,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "'Microsoft YaHei', Arial, sans-serif"
+        ],
+        "text_elements": 13,
+        "tspan_elements": 1
+      },
+      "passed": true,
+      "source_sha256": "bbae005ad3b995fa23df36c4cce4a030cea2a6f876a010299780bf93069b49ed"
+    },
+    {
+      "file": "P09.svg",
+      "path": "projects\\fe-soft-magnetic-master-report_ppt169_20261030\\svg_output\\P09.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 33,
+          "images": {
+            "placements": 1,
+            "files": [
+              "buaa_logo.png"
+            ],
+            "max_frame_share": 0.0063
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 7,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 1,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 0,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "'Microsoft YaHei', Arial, sans-serif"
+        ],
+        "text_elements": 33,
+        "tspan_elements": 0
+      },
+      "passed": true,
+      "source_sha256": "0ffcfbc342b5a63776ff8e178ca4f816b75771544ddd0ee1b353f23247b0fe4e"
+    },
+    {
+      "file": "P10.svg",
+      "path": "projects\\fe-soft-magnetic-master-report_ppt169_20261030\\svg_output\\P10.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 12,
+          "images": {
+            "placements": 2,
+            "files": [
+              "buaa_logo.png",
+              "f11_process.png"
+            ],
+            "max_frame_share": 0.1957
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 2,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 2,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 3,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 0,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "'Microsoft YaHei', Arial, sans-serif"
+        ],
+        "text_elements": 12,
+        "tspan_elements": 2
+      },
+      "passed": true,
+      "source_sha256": "f240e6c2065b544a7c1d113db9ced20f3b1a9014d5b868a60112274c1dd5d0fe"
+    },
+    {
+      "file": "P11.svg",
+      "path": "projects\\fe-soft-magnetic-master-report_ppt169_20261030\\svg_output\\P11.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 14,
+          "images": {
+            "placements": 2,
+            "files": [
+              "buaa_logo.png",
+              "ribbon_to_powder_flowchart.png"
+            ],
+            "max_frame_share": 0.2053
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 1,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 2,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 1,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 0,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "'Microsoft YaHei', Arial, sans-serif"
+        ],
+        "text_elements": 14,
+        "tspan_elements": 1
+      },
+      "passed": true,
+      "source_sha256": "e4bacb6f22d5d97a79b18080419efea120fba2e5e3eedec7e78352b6eeccb8e2"
+    },
+    {
+      "file": "P12.svg",
+      "path": "projects\\fe-soft-magnetic-master-report_ppt169_20261030\\svg_output\\P12.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 12,
+          "images": {
+            "placements": 2,
+            "files": [
+              "buaa_logo.png",
+              "f08_powder.png"
+            ],
+            "max_frame_share": 0.1957
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 3,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 2,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 3,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 0,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "'Microsoft YaHei', Arial, sans-serif"
+        ],
+        "text_elements": 12,
+        "tspan_elements": 3
+      },
+      "passed": true,
+      "source_sha256": "a0d33402021e84f4d23c019c526a404143d486fb6e6ac4dd8ba396a868fc955a"
+    },
+    {
+      "file": "P13.svg",
+      "path": "projects\\fe-soft-magnetic-master-report_ppt169_20261030\\svg_output\\P13.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 12,
+          "images": {
+            "placements": 2,
+            "files": [
+              "buaa_logo.png",
+              "f03_alloy.png"
+            ],
+            "max_frame_share": 0.1957
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 1,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 2,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 3,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 0,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "'Microsoft YaHei', Arial, sans-serif"
+        ],
+        "text_elements": 12,
+        "tspan_elements": 1
+      },
+      "passed": true,
+      "source_sha256": "e6fba7568813671679b4faaa33ed8b075c927c13ea1aaf747c1b36a8776aaf70"
+    },
+    {
+      "file": "P14.svg",
+      "path": "projects\\fe-soft-magnetic-master-report_ppt169_20261030\\svg_output\\P14.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 12,
+          "images": {
+            "placements": 2,
+            "files": [
+              "buaa_logo.png",
+              "f02_loop.png"
+            ],
+            "max_frame_share": 0.1957
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 1,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 2,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 3,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 0,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "'Microsoft YaHei', Arial, sans-serif"
+        ],
+        "text_elements": 12,
+        "tspan_elements": 1
+      },
+      "passed": true,
+      "source_sha256": "6be7f77954562513cb4c16462ba13a15c9a933126b7e3589c1befd163f47792d"
+    },
+    {
+      "file": "P15.svg",
+      "path": "projects\\fe-soft-magnetic-master-report_ppt169_20261030\\svg_output\\P15.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 21,
+          "images": {
+            "placements": 1,
+            "files": [
+              "buaa_logo.png"
+            ],
+            "max_frame_share": 0.0063
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 6,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 1,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 0,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "'Microsoft YaHei', Arial, sans-serif"
+        ],
+        "text_elements": 21,
+        "tspan_elements": 0
+      },
+      "passed": true,
+      "source_sha256": "2e1f29f8012a129a74d88a3cdb9b8340157139f33729c8df79e58758d149c96e"
+    }
+  ]
+}

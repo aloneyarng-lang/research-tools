@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="1280" height="8" fill="#0352A4"/>
+  
+  <!-- Header & Logo -->
+  <text x="60" y="52" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4" letter-spacing="1">候选稿 H1-10 · 本科实验闭环方案</text>
+  <text x="60" y="90" font-size="28" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0F172A">推荐方案收束：基于Fe78Si9B13基线的单成分参数解耦闭环</text>
+  <line x1="60" y1="108" x2="1220" y2="108" stroke="#CBD5E1" stroke-width="1.5"/>
+  <image href="../images/buaa_logo.png" x="1060" y="28" width="160" height="36" preserveAspectRatio="xMidYMid meet"/>
+
+  <!-- 3 Flow Stage Cards -->
+  <!-- Stage 1: Input Control -->
+  <g transform="translate(60, 126)">
+    <rect width="365" height="510" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+    <rect width="365" height="42" rx="6" fill="#EBF3FB"/>
+    <text x="16" y="28" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4">第一阶段：输入参量严格解耦</text>
+
+    <g transform="translate(16, 60)">
+      <text x="0" y="24" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0F172A">【固定恒量】：基线材质</text>
+      <text x="0" y="56" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 原料：商用1K101 (Fe78Si9B13) 薄带；</text>
+      <text x="0" y="84" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 规格：固定厚度 30 μm，宽度 50 mm；</text>
+      <text x="0" y="112" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 介质：去离子水；旋转石墨圆柱负极。</text>
+
+      <line x1="0" y1="135" x2="333" y2="135" stroke="#E2E8F0" stroke-width="1"/>
+
+      <text x="0" y="165" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#C00000">【单因素调节变量】：</text>
+      <text x="0" y="198" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">1. 放电回路电容值与储能电压；</text>
+      <text x="0" y="226" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">2. 放电间隙控制与机械进给送料速率；</text>
+      <text x="0" y="254" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">3. 介质循环流速与局域冷却场。</text>
+
+      <rect y="310" width="333" height="110" rx="4" fill="#FFFFFF" stroke="#0352A4" stroke-width="1.5"/>
+      <text x="12" y="32" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4">科学目标：</text>
+      <text x="12" y="60" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#0F172A">彻底排除材料成分杂散波动，专注建立电弧能量与熔滴尺寸的物理规律。</text>
+    </g>
+  </g>
+
+  <!-- Stage 2: Process & Collection -->
+  <g transform="translate(457, 126)">
+    <rect width="365" height="510" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+    <rect width="365" height="42" rx="6" fill="#EBF3FB"/>
+    <text x="16" y="28" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4">第二阶段：过程监测与粉体收集</text>
+
+    <g transform="translate(16, 60)">
+      <text x="0" y="24" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0F172A">【原位实时监测】</text>
+      <text x="0" y="56" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 数字示波器采集单脉冲电压电流；</text>
+      <text x="0" y="84" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 精确积分放电能量 E = ∫u·i dt；</text>
+      <text x="0" y="112" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 统计火花放电击穿稳定性与有效率。</text>
+
+      <line x1="0" y1="135" x2="333" y2="135" stroke="#E2E8F0" stroke-width="1"/>
+
+      <text x="0" y="165" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0F172A">【后处理与防氧化】</text>
+      <text x="0" y="198" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 去离子水收集桶重力沉降与磁选；</text>
+      <text x="0" y="226" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 无水乙醇多次超声置换脱水；</text>
+      <text x="0" y="254" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 低温真空干燥箱干燥防钝化锈蚀。</text>
+
+      <rect y="310" width="333" height="110" rx="4" fill="#FFFFFF" stroke="#0352A4" stroke-width="1.5"/>
+      <text x="12" y="32" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4">操作规范：</text>
+      <text x="12" y="60" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#0F172A">严格规范清洗烘干流程，确保粉体测试样品的表面真实性与可比性。</text>
+    </g>
+  </g>
+
+  <!-- Stage 3: Characterization Loop -->
+  <g transform="translate(855, 126)">
+    <rect width="365" height="510" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+    <rect width="365" height="42" rx="6" fill="#EBF3FB"/>
+    <text x="16" y="28" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4">第三阶段：多维表征闭环验证</text>
+
+    <g transform="translate(16, 60)">
+      <text x="0" y="24" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0F172A">【粉体物性四维联检】</text>
+      <text x="0" y="56" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• <tspan font-weight="bold" fill="#0352A4">形貌/粒度：</tspan>SEM测球化率，粒度仪测D50；</text>
+      <text x="0" y="112" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• <tspan font-weight="bold" fill="#0352A4">相结构：</tspan>XRD确认非晶包，DSC测定Tx；</text>
+      <text x="0" y="168" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• <tspan font-weight="bold" fill="#0352A4">表面氧化层：</tspan>确认原位绝缘富氧层纳米级特征；</text>
+      <text x="0" y="224" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• <tspan font-weight="bold" fill="#0352A4">静态磁性：</tspan>VSM测试室温饱和磁化强度与矫顽力。</text>
+
+      <rect y="310" width="333" height="110" rx="4" fill="#FFFFFF" stroke="#0352A4" stroke-width="1.5"/>
+      <text x="12" y="32" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4">毕业论文创新：</text>
+      <text x="12" y="60" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#0F172A">建立放电“能量-粒径-软磁”完整链条。</text>
+    </g>
+  </g>
+
+  <!-- Footer Info -->
+  <text x="60" y="680" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#64748B">北京航空航天大学 本科毕业设计材料选型论证 · 批次H候选稿</text>
+  <text x="1160" y="680" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4">第 10 页</text>
+</svg>

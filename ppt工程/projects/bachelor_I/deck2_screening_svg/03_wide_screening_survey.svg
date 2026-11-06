@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" lang="zh-CN" font-family="'Microsoft YaHei', Arial, sans-serif">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <!-- Header Section -->
+  <g id="Header">
+    <text x="60" y="46" font-size="18" font-weight="bold" fill="#0352A4" letter-spacing="1.5">02 / 体系初筛 · SYSTEM SCREENING</text>
+    <text x="60" y="82" font-size="30" font-weight="bold" fill="#0F172A">候选软磁合金体系全景初筛：四大类别多维考量</text>
+    <image href="../images/buaa_logo.png" x="1050" y="32" width="160" height="36" preserveAspectRatio="xMidYMid meet"/>
+    <line x1="60" y1="104" x2="1220" y2="104" stroke="#CBD5E1" stroke-width="1.5"/>
+  </g>
+
+  <!-- 4 Categories Grid -->
+  <!-- Cat 1: Classic Fe-Si-B -->
+  <g transform="translate(60 125)">
+    <rect width="560" height="215" rx="8" fill="#F8FAFC" stroke="#0352A4" stroke-width="2"/>
+    <rect width="560" height="42" rx="8" fill="#0352A4"/>
+    <rect y="30" width="560" height="12" fill="#0352A4"/>
+    <text x="20" y="28" font-size="20" font-weight="bold" fill="#FFFFFF">类别 1：经典工业铁基非晶 (1K101 体系) ——【初筛首选】</text>
+
+    <g transform="translate(20 58)">
+      <text x="0" y="24" font-size="20" font-weight="bold" fill="#0352A4">代表配方：Fe78Si9B13 (at.%)</text>
+      <text x="0" y="52" font-size="20" fill="#0F172A">特性：工业成熟度最高，非晶形成能力强，电网变压器铁芯主力；</text>
+      <text x="0" y="80" font-size="20" fill="#059669">筛选判定：商业薄带易得，水下放电直接证据充分，列为必选基准主线。</text>
+    </g>
+  </g>
+
+  <!-- Cat 2: Modified Amorphous (C / Cr) -->
+  <g transform="translate(660 125)">
+    <rect width="560" height="215" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+    <rect width="560" height="42" rx="8" fill="#1E293B"/>
+    <rect y="30" width="560" height="12" fill="#1E293B"/>
+    <text x="20" y="28" font-size="20" font-weight="bold" fill="#FFFFFF">类别 2：成分改性铁基非晶 (1K102 / 1K103) ——【暂不首选】</text>
+
+    <g transform="translate(20 58)">
+      <text x="0" y="24" font-size="20" font-weight="bold" fill="#1E293B">代表配方：Fe-Si-B-C / Fe-Si-B-Cr</text>
+      <text x="0" y="52" font-size="20" fill="#0F172A">特性：添 C 虽略提 Bs 但退火窗口窄且易老化；添 Cr 显著降磁感 (Bs 1.40 T)；</text>
+      <text x="0" y="80" font-size="20" fill="#DC2626">筛选判定：附加元素增加水介质反应不确定性，暂不作为开题首选。</text>
+    </g>
+  </g>
+
+  <!-- Cat 3: FINEMET Precursor -->
+  <g transform="translate(60 360)">
+    <rect width="560" height="215" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+    <rect width="560" height="42" rx="8" fill="#1E293B"/>
+    <rect y="30" width="560" height="12" fill="#1E293B"/>
+    <text x="20" y="28" font-size="20" font-weight="bold" fill="#FFFFFF">类别 3：纳米晶前驱体体系 (1K107 体系) ——【对照入选】</text>
+
+    <g transform="translate(20 58)">
+      <text x="0" y="24" font-size="20" font-weight="bold" fill="#1E293B">代表配方：Fe73.5Si13.5B9Cu1Nb3 (at.%)</text>
+      <text x="0" y="52" font-size="20" fill="#0F172A">特性：工业商业非晶薄带，经纳米晶化退火后磁导率高、矫顽力低；</text>
+      <text x="0" y="80" font-size="20" fill="#0352A4">筛选判定：具备直接水下放电实验证据，入选作为非晶前驱体对照组。</text>
+    </g>
+  </g>
+
+  <!-- Cat 4: High-Fe Nanocrystalline -->
+  <g transform="translate(660 360)">
+    <rect width="560" height="215" rx="8" fill="#FFFBEB" stroke="#F59E0B" stroke-width="1.5"/>
+    <rect width="560" height="42" rx="8" fill="#B45309"/>
+    <rect y="30" width="560" height="12" fill="#B45309"/>
+    <text x="20" y="28" font-size="20" font-weight="bold" fill="#FFFFFF">类别 4：高饱和磁感高 Fe 体系 ——【条件评估后暂缓】</text>
+
+    <g transform="translate(20 58)">
+      <text x="0" y="24" font-size="20" font-weight="bold" fill="#B45309">代表配方：Fe85Si2B8P4Cu1 / Fe85.5B10Si2P2C0.5</text>
+      <text x="0" y="52" font-size="20" fill="#0F172A">特性：Bs 达 1.85~1.87 T；但磁性退火窗口仅 20 ℃ 或依赖秒级快速退火；</text>
+      <text x="0" y="80" font-size="20" fill="#DC2626">筛选判定：无水介质放电直接先验，设备门槛高，暂缓作为本科主线。</text>
+    </g>
+  </g>
+
+  <!-- Bottom Takeaway -->
+  <g transform="translate(60 595)">
+    <rect width="1160" height="75" rx="6" fill="#EFF6FF" stroke="#3B82F6" stroke-width="1.5"/>
+    <text x="24" y="32" font-size="20" font-weight="bold" fill="#1E40AF">初筛收束结果：</text>
+    <text x="170" y="32" font-size="20" fill="#1E3A8A">全景广筛排除难熔特种元素与成分脆弱合金，保留 Fe-Si-B、Fe-Si-B-Cu-Nb 与高 Fe 体系；</text>
+    <text x="24" y="58" font-size="18" fill="#1E3A8A">下一阶段通过直接实验文献数据开展严密对标，重点考察水介质放电下的成球性与软磁损耗实测。</text>
+  </g>
+</svg>

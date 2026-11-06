@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" lang="zh-CN" font-family="'Microsoft YaHei', Arial, sans-serif">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <!-- Header Section -->
+  <g id="Header">
+    <text x="60" y="46" font-size="18" font-weight="bold" fill="#0352A4" letter-spacing="1.5">02 / 体系初筛 · PROCESS BOUNDARY BENCHMARK</text>
+    <text x="60" y="82" font-size="30" font-weight="bold" fill="#0F172A">放电介质与电极形态边界辨析：水下薄带 vs 煤油块体</text>
+    <image href="../images/buaa_logo.png" x="1050" y="32" width="160" height="36" preserveAspectRatio="xMidYMid meet"/>
+    <line x1="60" y1="104" x2="1220" y2="104" stroke="#CBD5E1" stroke-width="1.5"/>
+  </g>
+
+  <!-- Two Large Side-by-Side Comparison Blocks -->
+  <!-- Block A: Water Ribbon Discharge (JMPT 2024) -->
+  <g transform="translate(60 125)">
+    <rect width="560" height="450" rx="8" fill="#F8FAFC" stroke="#0352A4" stroke-width="2"/>
+    <rect width="560" height="48" rx="8" fill="#0352A4"/>
+    <rect y="36" width="560" height="12" fill="#0352A4"/>
+    <text x="20" y="32" font-size="22" font-weight="bold" fill="#FFFFFF">本课题直接对应路线：水介质薄带放电</text>
+
+    <g transform="translate(20 70)">
+      <text x="0" y="24" font-size="20" font-weight="bold" fill="#0352A4">1. 核心原始文献：</text>
+      <text x="0" y="52" font-size="20" fill="#0F172A">Liu et al., JMPT 333 (2024) 118610 [F001-F008]</text>
+
+      <line x1="0" y1="74" x2="520" y2="74" stroke="#E2E8F0" stroke-width="1"/>
+
+      <text x="0" y="104" font-size="20" font-weight="bold" fill="#0352A4">2. 原料形态与介质环境：</text>
+      <text x="0" y="132" font-size="20" fill="#0F172A">原料：Fe78Si9B13 / FeSiBCuNb 商业薄带 (厚 30 μm)</text>
+      <text x="0" y="160" font-size="20" fill="#059669">介质：去离子水（无碳氢热解，环境安全无毒）</text>
+
+      <line x1="0" y1="182" x2="520" y2="182" stroke="#E2E8F0" stroke-width="1"/>
+
+      <text x="0" y="212" font-size="20" font-weight="bold" fill="#0352A4">3. 界面物理与化学状态：</text>
+      <text x="0" y="240" font-size="20" fill="#0F172A">典型颗粒表面形成约 40 nm 富氧原位绝缘层；</text>
+      <text x="0" y="268" font-size="20" fill="#059669">内部与表面均为非晶，无有机裂解杂质污染。</text>
+
+      <line x1="0" y1="290" x2="520" y2="290" stroke="#E2E8F0" stroke-width="1"/>
+
+      <text x="0" y="320" font-size="20" font-weight="bold" fill="#059669">4. 课题相关度评价：</text>
+      <text x="0" y="348" font-size="20" font-weight="bold" fill="#059669">100% 吻合本课题装备原型与研究目标</text>
+    </g>
+
+    <rect x="20" y="415" width="520" height="26" rx="4" fill="#EFF6FF"/>
+    <text x="30" y="434" font-size="18" fill="#1D4ED8">直接基准：实验参数与粉末性能可直接作为本课题设计参照</text>
+  </g>
+
+  <!-- Block B: Kerosene Bulk Discharge (JMST 2024) -->
+  <g transform="translate(660 125)">
+    <rect width="560" height="450" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+    <rect width="560" height="48" rx="8" fill="#1E293B"/>
+    <rect y="36" width="560" height="12" fill="#1E293B"/>
+    <text x="20" y="32" font-size="22" font-weight="bold" fill="#FFFFFF">不可混淆的机制参考：煤油块体放电</text>
+
+    <g transform="translate(20 70)">
+      <text x="0" y="24" font-size="20" font-weight="bold" fill="#1E293B">1. 核心原始文献：</text>
+      <text x="0" y="52" font-size="20" fill="#0F172A">Liu et al., JMST 170 (2024) 33-46 [F009, F010]</text>
+
+      <line x1="0" y1="74" x2="520" y2="74" stroke="#E2E8F0" stroke-width="1"/>
+
+      <text x="0" y="104" font-size="20" font-weight="bold" fill="#1E293B">2. 原料形态与介质环境：</text>
+      <text x="0" y="132" font-size="20" fill="#0F172A">原料：Fe85P9C2B2Si2 晶态铸造板/棒电极</text>
+      <text x="0" y="160" font-size="20" fill="#DC2626">介质：煤油有机溶剂（存在易燃爆安全隐患）</text>
+
+      <line x1="0" y1="182" x2="520" y2="182" stroke="#E2E8F0" stroke-width="1"/>
+
+      <text x="0" y="212" font-size="20" font-weight="bold" fill="#1E293B">3. 界面物理与化学状态：</text>
+      <text x="0" y="240" font-size="20" fill="#DC2626">煤油在高温电弧下热解，产生大量 C/H 渗入；</text>
+      <text x="0" y="268" font-size="20" fill="#DC2626">微粉颗粒严重富碳，需专用碳硫/氧氮氢分析仪。</text>
+
+      <line x1="0" y1="290" x2="520" y2="290" stroke="#E2E8F0" stroke-width="1"/>
+
+      <text x="0" y="320" font-size="20" font-weight="bold" fill="#DC2626">4. 课题相关度评价：</text>
+      <text x="0" y="348" font-size="20" font-weight="bold" fill="#DC2626">仅作微球形成物理机制参考，不可套用参数</text>
+    </g>
+
+    <rect x="20" y="415" width="520" height="26" rx="4" fill="#FEF2F2"/>
+    <text x="30" y="434" font-size="18" fill="#B91C1C">事实警示：不可把煤油 C/H 渗入模型与参数套给水介质薄带放电</text>
+  </g>
+
+  <!-- Bottom Takeaway -->
+  <g transform="translate(60 595)">
+    <rect width="1160" height="75" rx="6" fill="#EFF6FF" stroke="#3B82F6" stroke-width="1.5"/>
+    <text x="24" y="32" font-size="20" font-weight="bold" fill="#1E40AF">科学边界澄清：</text>
+    <text x="170" y="32" font-size="20" fill="#1E3A8A">历史部分报告将两篇论文数据混为一谈，造成介质与电极模型混乱；</text>
+    <text x="24" y="58" font-size="18" fill="#1E3A8A">本论证严格以 JMPT 2024 水介质薄带放电为唯一直接事实来源，确保实验设计与文献基础严密对应。</text>
+  </g>
+</svg>

@@ -1,0 +1,26 @@
+# ==============================================================================
+# 本科毕设实验方案（候选稿C）关键数据与拟定矩阵清单
+# 课题名称：脉冲放电条带制粉工艺与性能闭环实验方案（拟定）
+# 交付日期：2026-11-01
+# 数据规范：区分“直接文献实测值”与“拟定实验方案参数”，保留精确工况与来源图表定位
+# ==============================================================================
+
+# 表1：文献Fe78Si9B13放电能量与粒径实测基线数据（Liu et al. 2024 JMPT）
+dataset_type,condition_id,alloy_composition,raw_form,medium,discharge_voltage_V,pulse_width_us,current_A,single_pulse_energy_mJ,D50_um,D99_um,XRD_phase,Ms_relative_to_ribbon,source_publication,source_locator
+literature_baseline,Cond-1,Fe78Si9B13,commercial_amorphous_ribbon_50mmx30um,deionized_water,20,6,9,1.08,3.9,12.5,amorphous,equal,JMPT_333_2024_118610,PDF_p4-5_Table1_Fig2
+literature_baseline,Cond-2,Fe78Si9B13,commercial_amorphous_ribbon_50mmx30um,deionized_water,20,6,13,1.56,4.5,14.3,amorphous,equal,JMPT_333_2024_118610,PDF_p4-5_Table1_Fig2
+literature_baseline,Cond-3,Fe78Si9B13,commercial_amorphous_ribbon_50mmx30um,deionized_water,20,6,16.5,1.98,5.0,15.8,amorphous,equal,JMPT_333_2024_118610,PDF_p4-5_Table1_Fig2
+literature_baseline,Cond-4,Fe78Si9B13,commercial_amorphous_ribbon_50mmx30um,deionized_water,20,6,21,2.52,5.9,17.7,amorphous,equal,JMPT_333_2024_118610,PDF_p4-5_Table1_Fig2
+
+# 表2：第一阶段本科毕设最小实验矩阵（单变量能量拟定调谐方案）
+dataset_type,sample_id,energy_tier,voltage_setting,pulse_width_setting,repetitions,target_characterization,material_input,medium_input,scheme_status
+proposed_matrix,Exp-E1,Low_Energy,Tuning_Gear_1,4_to_6_us,3_independent_runs,D50_small_fine_powder_and_XRD_amorphous,Fe78Si9B13_commercial_batch,deionized_water_conductivity_lt_2uS,planned_matrix_unconfirmed
+proposed_matrix,Exp-E2,Mid_Low_Energy,Tuning_Gear_2,4_to_6_us,3_independent_runs,D50_median_and_yield_transition,Fe78Si9B13_commercial_batch,deionized_water_conductivity_lt_2uS,planned_matrix_unconfirmed
+proposed_matrix,Exp-E3,Mid_High_Energy,Tuning_Gear_3,4_to_6_us,3_independent_runs,Sphericity_and_satellite_spheres,Fe78Si9B13_commercial_batch,deionized_water_conductivity_lt_2uS,planned_matrix_unconfirmed
+proposed_matrix,Exp-E4,High_Energy,Tuning_Gear_4,4_to_6_us,3_independent_runs,Critical_cooling_rate_and_crystallization_limit,Fe78Si9B13_commercial_batch,deionized_water_conductivity_lt_2uS,planned_matrix_unconfirmed
+
+# 表3：文献同流程粉芯损耗对照基准（Liu et al. 2024 JMPT Fig 5f，仅限同工况横向参照）
+dataset_type,sample_name,alloy_formula,ribbon_state,powder_processing,frequency_kHz,magnetic_flux_mT,core_loss_Pcv,unit,evidence_limitations
+literature_core_loss,FeSiB-SS,Fe78Si9B13,commercial_amorphous,1wt_percent_phenolic_resin_800MPa_423K_1h_673K_1h,100,50,59.1,mW_per_cm3,literature_sample_comparison_not_bachelor_actual_test
+literature_core_loss,FeSiBCuNb-SS,Fe73.5Si13.5B9Cu1Nb3,commercial_amorphous_precursor,1wt_percent_phenolic_resin_800MPa_423K_1h_673K_1h,100,50,70.1,mW_per_cm3,amorphous_powder_core_not_annealed_nanocrystalline
+literature_core_loss,FeSi-SS,Fe94.2Si5.8,crystalline_ribbon,1wt_percent_phenolic_resin_800MPa_423K_1h_673K_1h,100,50,122.6,mW_per_cm3,crystalline_comparison_baseline

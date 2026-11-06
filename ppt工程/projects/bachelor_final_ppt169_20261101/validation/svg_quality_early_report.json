@@ -1,0 +1,471 @@
+{
+  "schema": "ppt-master.svg-quality-report.v1",
+  "stage": "early",
+  "target": "C:\\Users\\alone\\OneDrive\\Desktop\\tools\\projects\\bachelor_final_ppt169_20261101",
+  "source_fingerprint": {
+    "algorithm": "sha256",
+    "digest": "365a9ccbbb97f1fea1632a02532997edc777f3e7014ec1e7b6ccbda7af6e5cbe",
+    "file_count": 5,
+    "files": [
+      {
+        "file": "01_selection.svg",
+        "sha256": "bf4b5f2509ea0c0528491189c07717f82e601322c927c377a84d094d6154c3f9"
+      },
+      {
+        "file": "02_state.svg",
+        "sha256": "9e8314001346dbaef4e500dd82a3bb09a2161f7f8e571e48711f4db7e2cbda8b"
+      },
+      {
+        "file": "03_scope.svg",
+        "sha256": "4b6ec1e6935c54e14fc7bb181f5494892f8af25a1415db1d3f413f6deb58aa04"
+      },
+      {
+        "file": "04_energy.svg",
+        "sha256": "63c4b2a87485f4b3be548491aa22b990f06cf591a813183db725667d966abd35"
+      },
+      {
+        "file": "05_xrd.svg",
+        "sha256": "0fb69e280e513fc8d6679e1e5587ff35ca81a401d2fb060ff68c4890daf20e4c"
+      }
+    ]
+  },
+  "summary": {
+    "total": 5,
+    "passed": 2,
+    "warnings": 3,
+    "errors": 0
+  },
+  "issue_types": {},
+  "categories": {
+    "blocking": {
+      "count": 0,
+      "issues": []
+    },
+    "introduced": {
+      "count": 4,
+      "issues": [
+        {
+          "file": "01_selection.svg",
+          "message": "<text> (x=60, y=481; text='Fe73.5Si13.5B9Cu1Nb3…') exceeds <g id=\"comparison-option\"> data-pptx-bounds on the vertical axis: content (60.0, 457.2)-(500.1, 621.8), container (60.0, 395.0)-(615.0, 620.0), overflow horizontal 0.0%, vertical 0.8% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text"
+        },
+        {
+          "file": "01_selection.svg",
+          "message": "<text> (x=665, y=481; text='已有高饱和磁感带材研究。本次未取得同工况…') exceeds <g id=\"extension-option\"> data-pptx-bounds on the vertical axis: content (665.0, 457.2)-(1050.8, 621.8), container (665.0, 395.0)-(1220.0, 620.0), overflow horizontal 0.0%, vertical 0.8% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text"
+        },
+        {
+          "file": "03_scope.svg",
+          "message": "<text> (x=60, y=614; text='原料采购、装置状态与测试机时尚需落实，不…') exceeds <g id=\"task-boundary\"> data-pptx-bounds on the vertical axis: content (60.0, 593.6)-(925.0, 622.4), container (60.0, 375.0)-(1220.0, 620.0), overflow horizontal 0.0%, vertical 1.0% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text"
+        },
+        {
+          "file": "04_energy.svg",
+          "message": "<text> (x=455, y=644; text='单脉冲能量 (mJ)') exceeds <g id=\"energy-size\"> data-pptx-bounds on the vertical axis: content (356.1, 623.6)-(553.9, 652.4), container (60.0, 140.0)-(830.0, 640.0), overflow horizontal 0.0%, vertical 2.5% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text"
+        }
+      ]
+    },
+    "inherited": {
+      "count": 0,
+      "issues": []
+    },
+    "source-import": {
+      "count": 0,
+      "summary": {
+        "warning_count": 0,
+        "by_code": {}
+      }
+    }
+  },
+  "drift": {
+    "colors": {
+      "#EDF4FB": [
+        "01_selection.svg",
+        "02_state.svg",
+        "03_scope.svg"
+      ]
+    },
+    "fonts": {},
+    "sizes": {}
+  },
+  "carrier_receipt": {
+    "scope": "informational-not-a-quota",
+    "pages": 5,
+    "totals": {
+      "text_elements": 58,
+      "image_placements": 6,
+      "icons": 0,
+      "svg_geometry_elements": 34,
+      "preset_shapes": 0,
+      "page_frame_elements": 5,
+      "marker_uses": 2,
+      "inline_emphasis_runs": 1,
+      "gradient_uses": 0,
+      "filter_uses": 0,
+      "text_effects": 0
+    },
+    "pages_with": {
+      "images": 5,
+      "icons": 0,
+      "presets": 0,
+      "charts": 1,
+      "tables": 0,
+      "formulas": 0,
+      "inline_emphasis_runs": 1,
+      "gradient_uses": 0,
+      "filter_uses": 0,
+      "text_effects": 0
+    },
+    "relationship_pages": 2,
+    "geometry_elements": {
+      "circle": 8,
+      "ellipse": 0,
+      "line": 8,
+      "path": 0,
+      "polygon": 0,
+      "polyline": 2,
+      "rect": 16
+    },
+    "preset_names": {},
+    "native_objects": {
+      "chart": 1,
+      "formula_block": 0,
+      "formula_inline": 0,
+      "other": 0,
+      "table": 0
+    },
+    "image_page_max_frame_share_range": [
+      0.007,
+      0.3442
+    ]
+  },
+  "project_issues": {
+    "template": [],
+    "animation": [],
+    "illustration": [],
+    "communication_trace": [],
+    "pptx_structure": []
+  },
+  "files": [
+    {
+      "file": "01_selection.svg",
+      "path": "projects\\bachelor_final_ppt169_20261101\\svg_output\\01_selection.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "<text> (x=60, y=481; text='Fe73.5Si13.5B9Cu1Nb3…') exceeds <g id=\"comparison-option\"> data-pptx-bounds on the vertical axis: content (60.0, 457.2)-(500.1, 621.8), container (60.0, 395.0)-(615.0, 620.0), overflow horizontal 0.0%, vertical 0.8% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text",
+        "<text> (x=665, y=481; text='已有高饱和磁感带材研究。本次未取得同工况…') exceeds <g id=\"extension-option\"> data-pptx-bounds on the vertical axis: content (665.0, 457.2)-(1050.8, 621.8), container (665.0, 395.0)-(1220.0, 620.0), overflow horizontal 0.0%, vertical 0.8% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text"
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 8,
+          "images": {
+            "placements": 1,
+            "files": [
+              "buaa_logo.png"
+            ],
+            "max_frame_share": 0.007
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 1,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 2,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 0,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 1,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Microsoft YaHei, Arial"
+        ],
+        "text_elements": 8,
+        "tspan_elements": 12,
+        "contextual_values": {
+          "colors": [
+            "#EDF4FB"
+          ]
+        }
+      },
+      "passed": true,
+      "source_sha256": "bf4b5f2509ea0c0528491189c07717f82e601322c927c377a84d094d6154c3f9"
+    },
+    {
+      "file": "02_state.svg",
+      "path": "projects\\bachelor_final_ppt169_20261101\\svg_output\\02_state.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 9,
+          "images": {
+            "placements": 1,
+            "files": [
+              "buaa_logo.png"
+            ],
+            "max_frame_share": 0.007
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 3,
+              "circle": 3,
+              "ellipse": 0,
+              "line": 0,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 1,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Microsoft YaHei, Arial"
+        ],
+        "text_elements": 9,
+        "tspan_elements": 11,
+        "contextual_values": {
+          "colors": [
+            "#EDF4FB"
+          ]
+        }
+      },
+      "passed": true,
+      "source_sha256": "9e8314001346dbaef4e500dd82a3bb09a2161f7f8e571e48711f4db7e2cbda8b"
+    },
+    {
+      "file": "03_scope.svg",
+      "path": "projects\\bachelor_final_ppt169_20261101\\svg_output\\03_scope.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "<text> (x=60, y=614; text='原料采购、装置状态与测试机时尚需落实，不…') exceeds <g id=\"task-boundary\"> data-pptx-bounds on the vertical axis: content (60.0, 593.6)-(925.0, 622.4), container (60.0, 375.0)-(1220.0, 620.0), overflow horizontal 0.0%, vertical 1.0% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text"
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 11,
+          "images": {
+            "placements": 1,
+            "files": [
+              "buaa_logo.png"
+            ],
+            "max_frame_share": 0.007
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 4,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 2,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 1,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 2
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Microsoft YaHei, Arial"
+        ],
+        "text_elements": 11,
+        "tspan_elements": 9,
+        "contextual_values": {
+          "colors": [
+            "#EDF4FB"
+          ]
+        }
+      },
+      "passed": true,
+      "source_sha256": "4b6ec1e6935c54e14fc7bb181f5494892f8af25a1415db1d3f413f6deb58aa04"
+    },
+    {
+      "file": "04_energy.svg",
+      "path": "projects\\bachelor_final_ppt169_20261101\\svg_output\\04_energy.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "<text> (x=455, y=644; text='单脉冲能量 (mJ)') exceeds <g id=\"energy-size\"> data-pptx-bounds on the vertical axis: content (356.1, 623.6)-(553.9, 652.4), container (60.0, 140.0)-(830.0, 640.0), overflow horizontal 0.0%, vertical 2.5% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text"
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 25,
+          "images": {
+            "placements": 1,
+            "files": [
+              "buaa_logo.png"
+            ],
+            "max_frame_share": 0.007
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 6,
+              "circle": 5,
+              "ellipse": 0,
+              "line": 6,
+              "polyline": 2,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 1,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 1,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Microsoft YaHei, Arial"
+        ],
+        "text_elements": 25,
+        "tspan_elements": 7
+      },
+      "passed": true,
+      "source_sha256": "63c4b2a87485f4b3be548491aa22b990f06cf591a813183db725667d966abd35"
+    },
+    {
+      "file": "05_xrd.svg",
+      "path": "projects\\bachelor_final_ppt169_20261101\\svg_output\\05_xrd.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 5,
+          "images": {
+            "placements": 2,
+            "files": [
+              "buaa_logo.png",
+              "liu2024_fig5a_xrd.png"
+            ],
+            "max_frame_share": 0.3442
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 1,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 0,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 1,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Microsoft YaHei, Arial"
+        ],
+        "text_elements": 5,
+        "tspan_elements": 7
+      },
+      "passed": true,
+      "source_sha256": "0fb69e280e513fc8d6679e1e5587ff35ca81a401d2fb060ff68c4890daf20e4c"
+    }
+  ]
+}

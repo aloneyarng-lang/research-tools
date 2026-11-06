@@ -1,0 +1,254 @@
+{
+  "schema": "ppt-master.pptx-postflight-report.v1",
+  "status": "passed",
+  "output": {
+    "path": "C:\\Users\\alone\\OneDrive\\Desktop\\tools\\ppt工程\\output\\铁基软磁合金体系与制粉全流程汇报_融合终版\\铁基软磁合金体系对比与条带制粉表征汇报_融合终版.pptx",
+    "bytes": 3184293
+  },
+  "source": {
+    "svg_slide_count": 15,
+    "layout_definition_count": 0,
+    "fingerprint": {
+      "algorithm": "sha256",
+      "digest": "b747af274050f3436b83944c31003fe2e522c9b79405967e2867a9ab0cdeeb7a",
+      "file_count": 15,
+      "files": [
+        {
+          "file": "P01.svg",
+          "sha256": "724f64b14c95b029c9cad0064b4086ef0fcaa1e0fb0d2010f86edb363c28ee12"
+        },
+        {
+          "file": "P02.svg",
+          "sha256": "f433dfd9c6afcf399b426bbb0fb4df5fbdc769b2e4165bd8000886b5ac014042"
+        },
+        {
+          "file": "P03.svg",
+          "sha256": "2d3789180b84efe762f3ff4dfed618354b8d5cd5fb1ad3eca64eb1e30cabfff1"
+        },
+        {
+          "file": "P04.svg",
+          "sha256": "6a39fea7571ca77c3b909a2feea6604bedbb9e26429d262768e551cae9cd4902"
+        },
+        {
+          "file": "P05.svg",
+          "sha256": "4380e95065a5d86a740428474938b0fa4471e7719ff74f035a6332de587250cf"
+        },
+        {
+          "file": "P06.svg",
+          "sha256": "2ce4a828f491c035150de8897738eae11e1c24fd214edf3081f1207874741262"
+        },
+        {
+          "file": "P07.svg",
+          "sha256": "04320f5163221a7287c8a6ffd9c2a05f1ff53d979d4f5d336985ce559201aeb4"
+        },
+        {
+          "file": "P08.svg",
+          "sha256": "bbae005ad3b995fa23df36c4cce4a030cea2a6f876a010299780bf93069b49ed"
+        },
+        {
+          "file": "P09.svg",
+          "sha256": "0ffcfbc342b5a63776ff8e178ca4f816b75771544ddd0ee1b353f23247b0fe4e"
+        },
+        {
+          "file": "P10.svg",
+          "sha256": "f240e6c2065b544a7c1d113db9ced20f3b1a9014d5b868a60112274c1dd5d0fe"
+        },
+        {
+          "file": "P11.svg",
+          "sha256": "e4bacb6f22d5d97a79b18080419efea120fba2e5e3eedec7e78352b6eeccb8e2"
+        },
+        {
+          "file": "P12.svg",
+          "sha256": "a0d33402021e84f4d23c019c526a404143d486fb6e6ac4dd8ba396a868fc955a"
+        },
+        {
+          "file": "P13.svg",
+          "sha256": "e6fba7568813671679b4faaa33ed8b075c927c13ea1aaf747c1b36a8776aaf70"
+        },
+        {
+          "file": "P14.svg",
+          "sha256": "6be7f77954562513cb4c16462ba13a15c9a933126b7e3589c1befd163f47792d"
+        },
+        {
+          "file": "P15.svg",
+          "sha256": "2e1f29f8012a129a74d88a3cdb9b8340157139f33729c8df79e58758d149c96e"
+        }
+      ]
+    },
+    "authoring_roundtrip": null
+  },
+  "package": {
+    "zip_integrity": "passed",
+    "corrupt_member": null,
+    "slides": 15,
+    "notes": 0,
+    "masters": 1,
+    "layouts": 1
+  },
+  "checks": {
+    "zip_integrity": "passed",
+    "slide_count": "passed",
+    "internal_relationships": "enforced-at-build",
+    "structured_package": "not-applicable",
+    "transitions": "enforced-at-build",
+    "animations": "enforced-at-build",
+    "project_svg_contract": "enforced-at-build",
+    "compatibility_normalization": "not-applicable",
+    "authoring_roundtrip": "not-applicable",
+    "quality_gate": "passed",
+    "quality_warnings": "passed",
+    "template_tokens": "passed",
+    "external_images": "passed",
+    "font_portability": "passed"
+  },
+  "quality": {
+    "status": "loaded",
+    "path": "projects\\fe-soft-magnetic-master-report_ppt169_20261030\\validation\\svg_quality_report.json",
+    "schema": "ppt-master.svg-quality-report.v1",
+    "stage": "final",
+    "source_match": "passed",
+    "source_fingerprint": {
+      "algorithm": "sha256",
+      "digest": "b747af274050f3436b83944c31003fe2e522c9b79405967e2867a9ab0cdeeb7a",
+      "file_count": 15,
+      "files": [
+        {
+          "file": "P01.svg",
+          "sha256": "724f64b14c95b029c9cad0064b4086ef0fcaa1e0fb0d2010f86edb363c28ee12"
+        },
+        {
+          "file": "P02.svg",
+          "sha256": "f433dfd9c6afcf399b426bbb0fb4df5fbdc769b2e4165bd8000886b5ac014042"
+        },
+        {
+          "file": "P03.svg",
+          "sha256": "2d3789180b84efe762f3ff4dfed618354b8d5cd5fb1ad3eca64eb1e30cabfff1"
+        },
+        {
+          "file": "P04.svg",
+          "sha256": "6a39fea7571ca77c3b909a2feea6604bedbb9e26429d262768e551cae9cd4902"
+        },
+        {
+          "file": "P05.svg",
+          "sha256": "4380e95065a5d86a740428474938b0fa4471e7719ff74f035a6332de587250cf"
+        },
+        {
+          "file": "P06.svg",
+          "sha256": "2ce4a828f491c035150de8897738eae11e1c24fd214edf3081f1207874741262"
+        },
+        {
+          "file": "P07.svg",
+          "sha256": "04320f5163221a7287c8a6ffd9c2a05f1ff53d979d4f5d336985ce559201aeb4"
+        },
+        {
+          "file": "P08.svg",
+          "sha256": "bbae005ad3b995fa23df36c4cce4a030cea2a6f876a010299780bf93069b49ed"
+        },
+        {
+          "file": "P09.svg",
+          "sha256": "0ffcfbc342b5a63776ff8e178ca4f816b75771544ddd0ee1b353f23247b0fe4e"
+        },
+        {
+          "file": "P10.svg",
+          "sha256": "f240e6c2065b544a7c1d113db9ced20f3b1a9014d5b868a60112274c1dd5d0fe"
+        },
+        {
+          "file": "P11.svg",
+          "sha256": "e4bacb6f22d5d97a79b18080419efea120fba2e5e3eedec7e78352b6eeccb8e2"
+        },
+        {
+          "file": "P12.svg",
+          "sha256": "a0d33402021e84f4d23c019c526a404143d486fb6e6ac4dd8ba396a868fc955a"
+        },
+        {
+          "file": "P13.svg",
+          "sha256": "e6fba7568813671679b4faaa33ed8b075c927c13ea1aaf747c1b36a8776aaf70"
+        },
+        {
+          "file": "P14.svg",
+          "sha256": "6be7f77954562513cb4c16462ba13a15c9a933126b7e3589c1befd163f47792d"
+        },
+        {
+          "file": "P15.svg",
+          "sha256": "2e1f29f8012a129a74d88a3cdb9b8340157139f33729c8df79e58758d149c96e"
+        }
+      ]
+    },
+    "summary": {
+      "total": 15,
+      "passed": 15,
+      "warnings": 0,
+      "errors": 0
+    },
+    "categories": {
+      "blocking": {
+        "count": 0,
+        "issues": []
+      },
+      "introduced": {
+        "count": 0,
+        "issues": []
+      },
+      "inherited": {
+        "count": 0,
+        "issues": []
+      },
+      "source-import": {
+        "count": 0,
+        "summary": {
+          "warning_count": 0,
+          "by_code": {}
+        }
+      }
+    }
+  },
+  "resources": {
+    "unresolved_template_tokens": [],
+    "fonts": {
+      "stacks": [
+        "'Microsoft YaHei', Arial, sans-serif"
+      ],
+      "generic_only_stacks": [],
+      "unsafe_exported_faces": []
+    },
+    "images": {
+      "data_uri": 0,
+      "local": 25,
+      "external": 0,
+      "external_references": []
+    }
+  },
+  "export_policy": {
+    "project_svg_contract": "strict",
+    "dangerous_normalization_count": 0
+  },
+  "deck_motion": {
+    "transition": {
+      "effect": "fade",
+      "effect_options": {},
+      "duration": 0.4,
+      "auto_advance": null,
+      "sound": null
+    },
+    "animation": {
+      "effect": "none",
+      "effect_request": null,
+      "duration": 0.4,
+      "stagger": 0.5,
+      "trigger": "after-previous"
+    },
+    "cli_overrides": {
+      "transition": false,
+      "transition_duration": false,
+      "auto_advance": false,
+      "transition_sound": false,
+      "animation": false,
+      "animation_duration": false,
+      "animation_stagger": false,
+      "animation_trigger": false
+    },
+    "narration_timings": false
+  },
+  "backup_path": null,
+  "conversion_trace_path": null
+}

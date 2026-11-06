@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" lang="zh-CN" font-family="'Microsoft YaHei', Arial, sans-serif">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <!-- Header Section -->
+  <g id="Header">
+    <text x="60" y="46" font-size="18" font-weight="bold" fill="#0352A4" letter-spacing="1.5">04 / 落地方案 · PROPOSED EXPERIMENTAL PLAN</text>
+    <text x="60" y="82" font-size="30" font-weight="bold" fill="#0F172A">本科毕设拟定实验方案：单变量放电参数调控矩阵</text>
+    <image href="../images/buaa_logo.png" x="1050" y="32" width="160" height="36" preserveAspectRatio="xMidYMid meet"/>
+    <line x1="60" y1="104" x2="1220" y2="104" stroke="#CBD5E1" stroke-width="1.5"/>
+  </g>
+
+  <!-- Core Strategy Banner -->
+  <g transform="translate(60 125)">
+    <rect width="1160" height="50" rx="6" fill="#EFF6FF" stroke="#3B82F6" stroke-width="1.5"/>
+    <text x="20" y="32" font-size="20" font-weight="bold" fill="#1E40AF">方案设计核心准则：</text>
+    <text x="220" y="32" font-size="20" fill="#1E3A8A">单变量驱动策略 —— 固定 Fe78Si9B13 商业条带与水介质，避免材料/介质/能量同时变化陷入多参数混乱</text>
+  </g>
+
+  <!-- 3 Stage Structured Horizontal Cards -->
+  <!-- Stage 1 -->
+  <g transform="translate(60 190)">
+    <rect width="360" height="385" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+    <rect width="360" height="46" rx="8" fill="#0352A4"/>
+    <rect y="34" width="360" height="12" fill="#0352A4"/>
+    <text x="16" y="30" font-size="20" font-weight="bold" fill="#FFFFFF">第一阶段：装置标定与原料准备</text>
+
+    <g transform="translate(16 64)">
+      <text x="0" y="24" font-size="20" font-weight="bold" fill="#0352A4">1. 原料准备：</text>
+      <text x="0" y="52" font-size="20" fill="#0F172A">采购商业 Fe78Si9B13 薄带</text>
+      <text x="0" y="80" font-size="20" fill="#475569">(确认条带厚度 30 μm，无严重折痕)</text>
+
+      <line x1="0" y1="102" x2="328" y2="102" stroke="#E2E8F0" stroke-width="1"/>
+
+      <text x="0" y="132" font-size="20" font-weight="bold" fill="#0352A4">2. 电气波形实测标定：</text>
+      <text x="0" y="160" font-size="20" fill="#0F172A">使用高压差分探头与电流环，</text>
+      <text x="0" y="188" font-size="20" fill="#0F172A">实测用户装置真实放电 V(t) 与 I(t)；</text>
+      <text x="0" y="216" font-size="20" fill="#0F172A">通过时间积分计算单脉冲真实能量。</text>
+
+      <line x1="0" y1="238" x2="328" y2="238" stroke="#E2E8F0" stroke-width="1"/>
+
+      <text x="0" y="268" font-size="20" font-weight="bold" fill="#0352A4">3. 介质与机械调试：</text>
+      <text x="0" y="296" font-size="20" fill="#0F172A">调试薄带微间隙连续送料机构，</text>
+      <text x="0" y="324" font-size="20" fill="#0F172A">建立去离子水循环防团聚收集槽。</text>
+    </g>
+  </g>
+
+  <!-- Stage 2 -->
+  <g transform="translate(460 190)">
+    <rect width="360" height="385" rx="8" fill="#F8FAFC" stroke="#0352A4" stroke-width="2"/>
+    <rect width="360" height="46" rx="8" fill="#0352A4"/>
+    <rect y="34" width="360" height="12" fill="#0352A4"/>
+    <text x="16" y="30" font-size="20" font-weight="bold" fill="#FFFFFF">第二阶段：单脉冲能量梯度试验</text>
+
+    <g transform="translate(16 64)">
+      <text x="0" y="24" font-size="20" font-weight="bold" fill="#0352A4">1. 放电参数梯度设计：</text>
+      <text x="0" y="52" font-size="20" fill="#0F172A">固定电压与介质，调控放电电流</text>
+      <text x="0" y="80" font-size="20" fill="#475569">设计 3~4 组不同单脉冲能量梯度</text>
+
+      <line x1="0" y1="102" x2="328" y2="102" stroke="#E2E8F0" stroke-width="1"/>
+
+      <text x="0" y="132" font-size="20" font-weight="bold" fill="#0352A4">2. 观察放电稳定性与产率：</text>
+      <text x="0" y="160" font-size="20" fill="#0F172A">记录薄带烧蚀速率与电极间隙损耗；</text>
+      <text x="0" y="188" font-size="20" fill="#0F172A">建立放电参数与微粉收集产率模型。</text>
+
+      <line x1="0" y1="210" x2="328" y2="210" stroke="#E2E8F0" stroke-width="1"/>
+
+      <text x="0" y="240" font-size="20" font-weight="bold" fill="#059669">3. 阶段核心交付物：</text>
+      <text x="0" y="268" font-size="20" font-weight="bold" fill="#0F172A">获得不同能量下的球形微粉样品</text>
+      <text x="0" y="296" font-size="20" fill="#334155">(对标文献 1.08~2.52 mJ 规律)</text>
+      <text x="0" y="324" font-size="18" fill="#64748B">完成无水乙醇脱水防氧化预处理</text>
+    </g>
+  </g>
+
+  <!-- Stage 3 -->
+  <g transform="translate(860 190)">
+    <rect width="360" height="385" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+    <rect width="360" height="46" rx="8" fill="#1E293B"/>
+    <rect y="34" width="360" height="12" fill="#1E293B"/>
+    <text x="16" y="30" font-size="20" font-weight="bold" fill="#FFFFFF">第三阶段：成分对照拓展分支</text>
+
+    <g transform="translate(16 64)">
+      <text x="0" y="24" font-size="20" font-weight="bold" fill="#1E293B">1. 触发条件：</text>
+      <text x="0" y="52" font-size="20" fill="#0F172A">仅在阶段二基准工艺完全稳定、</text>
+      <text x="0" y="80" font-size="20" fill="#0F172A">且确认获得纯非晶球粉后方可启动。</text>
+
+      <line x1="0" y1="102" x2="328" y2="102" stroke="#E2E8F0" stroke-width="1"/>
+
+      <text x="0" y="132" font-size="20" font-weight="bold" fill="#1E293B">2. 对照实验设置：</text>
+      <text x="0" y="160" font-size="20" fill="#0F172A">保持相同水介质与放电能量参数；</text>
+      <text x="0" y="188" font-size="20" fill="#0F172A">引入 Fe73.5Si13.5B9Cu1Nb3 薄带</text>
+      <text x="0" y="216" font-size="20" fill="#0F172A">开展平行放电雾化制粉对比试验。</text>
+
+      <line x1="0" y1="238" x2="328" y2="238" stroke="#E2E8F0" stroke-width="1"/>
+
+      <text x="0" y="268" font-size="20" font-weight="bold" fill="#1E293B">3. 比较研究目标：</text>
+      <text x="0" y="296" font-size="20" fill="#0F172A">对比两体系放电成球性、表面氧化</text>
+      <text x="0" y="324" font-size="20" fill="#0F172A">差异与室温软磁性，形成学术闭环。</text>
+    </g>
+  </g>
+
+  <!-- Bottom Clarification -->
+  <g transform="translate(60 595)">
+    <rect width="1160" height="75" rx="6" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.5"/>
+    <text x="24" y="32" font-size="20" font-weight="bold" fill="#0F172A">研究建议声明：</text>
+    <text x="170" y="32" font-size="20" fill="#334155">以上流程为本科毕设拟定研究建议方案；不提前宣称现有实验装置完全齐备或工艺已固化；</text>
+    <text x="24" y="58" font-size="18" fill="#64748B">必须坚持先做通单一成分工艺规律，再做成分拓展对照的科研基本逻辑，杜绝盲目试错。</text>
+  </g>
+</svg>

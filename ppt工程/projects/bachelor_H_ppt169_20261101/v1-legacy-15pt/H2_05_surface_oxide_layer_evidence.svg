@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="1280" height="8" fill="#0352A4"/>
+  
+  <!-- Header & Logo -->
+  <text x="60" y="52" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4" letter-spacing="1">候选稿 H2-05 · 界面微观证据核验</text>
+  <text x="60" y="90" font-size="28" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0F172A">水中放电微粉原位表面富氧层：真实证据与功能边界</text>
+  <line x1="60" y1="108" x2="1220" y2="108" stroke="#CBD5E1" stroke-width="1.5"/>
+  <image href="../images/buaa_logo.png" x="1060" y="28" width="160" height="36" preserveAspectRatio="xMidYMid meet"/>
+
+  <!-- Left: Direct Empirical Evidence -->
+  <g transform="translate(60, 126)">
+    <rect width="565" height="510" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+    <rect width="565" height="42" rx="6" fill="#EBF3FB"/>
+    <text x="20" y="28" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4">微观实测证据：AES与TEM剖析 (JMPT 2024) [F004]</text>
+
+    <g transform="translate(24, 60)">
+      <rect width="517" height="110" rx="4" fill="#FFFFFF" stroke="#0352A4" stroke-width="1.5"/>
+      <text x="16" y="32" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4">典型颗粒测试对象：典型约 9~10 μm 非晶微球</text>
+      <text x="16" y="65" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• AES 俄歇电子能谱沿深度连续剥层分析；</text>
+      <text x="16" y="92" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 实测显示微球表面存在 <tspan font-weight="bold" fill="#0352A4">约 40 nm</tspan> 的高氧浓度过渡层。</text>
+
+      <line x1="0" y1="130" x2="517" y2="130" stroke="#E2E8F0" stroke-width="1"/>
+
+      <text x="0" y="160" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0F172A">微观结构定性：表层与心部均为完全非晶</text>
+      <text x="0" y="192" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 高分辨TEM与选区电子衍射 (SAED) 证实：</text>
+      <text x="0" y="220" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 表面 ~40 nm 富氧层内部未见结晶晶格条纹；</text>
+      <text x="0" y="248" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 呈现典型的非晶环，属于原位非晶态轻度钝化膜。</text>
+
+      <rect y="280" width="517" height="130" rx="4" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+      <text x="16" y="32" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#059669">软磁增益机制：</text>
+      <text x="16" y="62" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#0F172A">该非晶富氧层天然具备高电阻率，在粉芯冷压成型中阻断颗粒与颗粒之间的直接金属接触，极大抑制高频涡流损耗。</text>
+    </g>
+  </g>
+
+  <!-- Right: Rigorous Boundaries -->
+  <g transform="translate(655, 126)">
+    <rect width="565" height="510" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+    <rect width="565" height="42" rx="6" fill="#FEE2E2"/>
+    <text x="20" y="28" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#B91C1C">严正学术边界：防范概念泛化与错误宣称</text>
+
+    <g transform="translate(24, 60)">
+      <text x="0" y="24" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#B91C1C">边界 1：不得将“40 nm”泛化为全局平均厚度</text>
+      <text x="0" y="56" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 原文正文写约 9 μm、图注写约 10 μm，为单颗粒定性；</text>
+      <text x="0" y="84" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 1~15 μm 颗粒比表面积差异大，<tspan x="0" dy="24">  未证明均具有恒定 40 nm 层厚。</tspan></text>
+
+      <line x1="0" y1="110" x2="517" y2="110" stroke="#E2E8F0" stroke-width="1"/>
+
+      <text x="0" y="140" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#B91C1C">边界 2：XRD未见氧化物峰 ≠ 无氧化层存在</text>
+      <text x="0" y="172" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• XRD仅对具备长程有序的结晶相敏感（检出限约 2~5%）；</text>
+      <text x="0" y="200" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 表面层为非晶氧化物，XRD显弥散包；<tspan x="0" dy="24">  绝不能由此推导“完全无氧化”。</tspan></text>
+
+      <line x1="0" y1="225" x2="517" y2="225" stroke="#E2E8F0" stroke-width="1"/>
+
+      <text x="0" y="255" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#B91C1C">边界 3：原位层不能替代粉芯黏结树脂</text>
+      <text x="0" y="286" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 文中粉芯制备仍加入了 1 wt.% 酚醛树脂 [F006]；</text>
+      <text x="0" y="314" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 原位层提供界面高阻，树脂提供力学生坯固结与绝缘密封。</text>
+
+      <rect y="350" width="517" height="65" rx="4" fill="#FFFFFF" stroke="#DC2626" stroke-width="1"/>
+      <text x="16" y="38" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#B91C1C">本科论文准则：诚实标注局限性，不作全粉末推论！</text>
+    </g>
+  </g>
+
+  <!-- Footer Info -->
+  <text x="60" y="680" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#64748B">北京航空航天大学 本科毕业设计材料选型论证 · 批次H候选稿</text>
+  <text x="1160" y="680" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4">第 16 页</text>
+</svg>

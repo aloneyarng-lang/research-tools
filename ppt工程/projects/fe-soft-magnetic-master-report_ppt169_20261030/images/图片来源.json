@@ -1,0 +1,198 @@
+[
+  {
+    "file": "f01_app.png",
+    "title": "非晶软磁材料的应用实例",
+    "ref": "R1",
+    "figure": "Fig. 62",
+    "pdf_page": 44,
+    "source": "C:\\Users\\alone\\OneDrive\\Desktop\\materia\\文献库\\papers\\40fa7ac41760483d63636b7294ca57cbfd75b60fe22ac05702e054f6f396150b.pdf",
+    "crop": [
+      0.06,
+      0.065,
+      0.94,
+      0.405
+    ]
+  },
+  {
+    "file": "f02_loop.png",
+    "title": "软磁磁滞回线与关键参数",
+    "ref": "R1",
+    "figure": "Fig. 3",
+    "pdf_page": 5,
+    "source": "C:\\Users\\alone\\OneDrive\\Desktop\\materia\\文献库\\papers\\40fa7ac41760483d63636b7294ca57cbfd75b60fe22ac05702e054f6f396150b.pdf",
+    "crop": [
+      0.06,
+      0.065,
+      0.94,
+      0.325
+    ]
+  },
+  {
+    "file": "f03_alloy.png",
+    "title": "合金元素对饱和磁感应的影响",
+    "ref": "R1",
+    "figure": "Fig. 26",
+    "pdf_page": 19,
+    "source": "C:\\Users\\alone\\OneDrive\\Desktop\\materia\\文献库\\papers\\40fa7ac41760483d63636b7294ca57cbfd75b60fe22ac05702e054f6f396150b.pdf",
+    "crop": [
+      0.08,
+      0.07,
+      0.92,
+      0.425
+    ]
+  },
+  {
+    "file": "f04_nano.png",
+    "title": "不同微合金化纳米晶合金的透射电镜组织",
+    "ref": "R2",
+    "figure": "Fig. 13",
+    "pdf_page": 9,
+    "source": "C:\\Users\\alone\\OneDrive\\Desktop\\materia\\文献库\\papers\\4700f468750cda9d7e00d7a403f0a4fd038fd1fff60f944b75074b7f357c138f.pdf",
+    "crop": [
+      0.065,
+      0.065,
+      0.5,
+      0.49
+    ]
+  },
+  {
+    "file": "f05_cr.png",
+    "title": "Cr含量与矫顽力及磁滞回线",
+    "ref": "P1",
+    "figure": "Fig. 5",
+    "pdf_page": 29,
+    "source": "C:\\Users\\alone\\OneDrive\\Desktop\\materia\\文献库\\papers\\1473f2106fde1fdb3a9a39cb3999cfbe328015b2e4f500b4144efd2ac15b897e.pdf",
+    "crop": [
+      0.18,
+      0.16,
+      0.73,
+      0.75
+    ]
+  },
+  {
+    "file": "f06_stress.png",
+    "title": "应力退火对高磁感非晶材料的影响",
+    "ref": "P5",
+    "figure": "Fig. 1",
+    "pdf_page": 4,
+    "source": "C:\\Users\\alone\\OneDrive\\Desktop\\materia\\文献库\\papers\\8de78ab711f839624fdccaea84e9c44d224ecda2095e3fce232a67e5d198854c.pdf",
+    "crop": [
+      0.06,
+      0.06,
+      0.94,
+      0.505
+    ]
+  },
+  {
+    "file": "f07_nbtable.png",
+    "title": "Fe-B-Si-Nb块体金属玻璃的性能表",
+    "ref": "P2",
+    "figure": "Table 1",
+    "pdf_page": 4,
+    "source": "C:\\Users\\alone\\OneDrive\\Desktop\\codex workspace\\fe-soft-magnetic-grade-atlas\\research-report-2026-10-30\\工作资料\\Fe-B-Si-Nb-2002.pdf",
+    "crop": [
+      0.07,
+      0.065,
+      0.94,
+      0.2
+    ]
+  },
+  {
+    "file": "f08_powder.png",
+    "title": "FeSiBCCr粉末的核壳绝缘包覆流程",
+    "ref": "R3",
+    "figure": "Fig. 6",
+    "pdf_page": 7,
+    "source": "C:\\Users\\alone\\OneDrive\\Desktop\\materia\\文献库\\papers\\7af6778b5d10f17887e5c0ebde3a3a158b99f042b7df6dbf463d7c01bf0fe707.pdf",
+    "crop": [
+      0.06,
+      0.07,
+      0.94,
+      0.39
+    ]
+  },
+  {
+    "file": "f09_powdertable.png",
+    "title": "软磁复合材料性能与测试条件汇总",
+    "ref": "R3",
+    "figure": "Table 3",
+    "pdf_page": 9,
+    "source": "C:\\Users\\alone\\OneDrive\\Desktop\\materia\\文献库\\papers\\7af6778b5d10f17887e5c0ebde3a3a158b99f042b7df6dbf463d7c01bf0fe707.pdf",
+    "crop": [
+      0.06,
+      0.065,
+      0.94,
+      0.51
+    ]
+  },
+  {
+    "file": "f10_bmg.png",
+    "title": "块体金属玻璃的尺寸与饱和磁化表现",
+    "ref": "R4",
+    "figure": "Fig. 49",
+    "pdf_page": 48,
+    "source": "C:\\Users\\alone\\OneDrive\\Desktop\\materia\\文献库\\papers\\cfa62f5beb55efda4ddc6ba39490e8fac52fe50392747ca1e9c5ae08a74bc3cc.pdf",
+    "crop": [
+      0.25,
+      0.69,
+      0.73,
+      0.9
+    ]
+  },
+  {
+    "file": "f11_process.png",
+    "title": "软磁非晶材料制备技术的发展",
+    "ref": "R1",
+    "figure": "Fig. 7",
+    "pdf_page": 6,
+    "source": "C:\\Users\\alone\\OneDrive\\Desktop\\materia\\文献库\\papers\\40fa7ac41760483d63636b7294ca57cbfd75b60fe22ac05702e054f6f396150b.pdf",
+    "crop": [
+      0.12,
+      0.35,
+      0.87,
+      0.62
+    ]
+  },
+  {
+    "file": "f12_product.png",
+    "title": "2605HB1M原厂磁性能与损耗曲线",
+    "ref": "M1",
+    "figure": "技术手册第1页",
+    "pdf_page": 1,
+    "source": "C:\\Users\\alone\\OneDrive\\Desktop\\codex workspace\\fe-soft-magnetic-grade-atlas\\research-report-2026-10-30\\工作资料\\Metglas-HB1M.pdf",
+    "crop": [
+      0.015,
+      0.48,
+      0.985,
+      0.865
+    ]
+  },
+  {
+    "file": "f13_pulse.png",
+    "title": "2605CO与2605SC原始性能对照",
+    "ref": "P3",
+    "figure": "Table 9",
+    "pdf_page": 66,
+    "source": "C:\\Users\\alone\\OneDrive\\Desktop\\codex workspace\\fe-soft-magnetic-grade-atlas\\research-report-2026-10-30\\工作资料\\Pulse-power-review.pdf",
+    "crop": [
+      0.23,
+      0.1,
+      0.77,
+      0.3
+    ]
+  },
+  {
+    "file": "f14_zrtable.png",
+    "title": "Fe-Zr-Nb-B及含Cu体系的磁性能",
+    "ref": "R2",
+    "figure": "Table 5",
+    "pdf_page": 9,
+    "source": "C:\\Users\\alone\\OneDrive\\Desktop\\materia\\文献库\\papers\\4700f468750cda9d7e00d7a403f0a4fd038fd1fff60f944b75074b7f357c138f.pdf",
+    "crop": [
+      0.505,
+      0.81,
+      0.955,
+      0.94
+    ]
+  }
+]

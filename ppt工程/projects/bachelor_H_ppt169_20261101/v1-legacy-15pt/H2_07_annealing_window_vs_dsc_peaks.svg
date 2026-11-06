@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="1280" height="8" fill="#0352A4"/>
+  
+  <!-- Header & Logo -->
+  <text x="60" y="52" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4" letter-spacing="1">候选稿 H2-07 · 热力学退火窗口辨析</text>
+  <text x="60" y="90" font-size="28" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0F172A">晶化动力学辨析：DSC峰温差 ΔTx 与最佳磁性退火窗口</text>
+  <line x1="60" y1="108" x2="1220" y2="108" stroke="#CBD5E1" stroke-width="1.5"/>
+  <image href="../images/buaa_logo.png" x="1060" y="28" width="160" height="36" preserveAspectRatio="xMidYMid meet"/>
+
+  <!-- Left: DSC Data vs Surface Interpretation -->
+  <g transform="translate(60, 126)">
+    <rect width="565" height="510" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+    <rect width="565" height="42" rx="6" fill="#EBF3FB"/>
+    <text x="20" y="28" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4">热学测量表象：DSC 示差曲线双峰间距 [F013]</text>
+
+    <g transform="translate(24, 60)">
+      <text x="0" y="24" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0F172A">Kubota 2011 原始实测数据 (Fe85Si2B8P4Cu1)：</text>
+      <text x="0" y="56" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 第一析晶放热峰 Tx1 (α-Fe析出)：约 410~425 ℃；</text>
+      <text x="0" y="84" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 第二析晶放热峰 Tx2 (化合物相析出)：约 550~560 ℃；</text>
+      <text x="0" y="112" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#0352A4">• 两次晶化放热事件温度差：<tspan font-weight="bold" font-size="20">ΔTx = Tx2 - Tx1 &gt; 130 ℃</tspan>。</text>
+
+      <line x1="0" y1="135" x2="517" y2="135" stroke="#CBD5E1" stroke-width="1"/>
+
+      <rect y="150" width="517" height="135" rx="4" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+      <text x="16" y="32" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#B91C1C">普遍流传的文献认知陷阱：</text>
+      <text x="16" y="62" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">“高Fe体系的 ΔTx 高达 130 ℃ 以上，因此该材料拥有超过 100 ℃ 的极宽工艺容限窗口，退火极易操作。”</text>
+      <text x="16" y="115" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#B91C1C">事实判定：这是对材料物理机制的严重误读！</text>
+
+      <rect y="305" width="517" height="110" rx="4" fill="#FFFFFF" stroke="#0352A4" stroke-width="1.5"/>
+      <text x="16" y="30" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4">物理本质界定：</text>
+      <text x="16" y="58" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#0F172A">ΔTx 仅表示主相结晶与杂相结晶的热力学温差，既不是玻璃化转变过冷液相区 (Tg至Tx)，更不是最佳磁性退火窗口。</text>
+    </g>
+  </g>
+
+  <!-- Right: Real Magnetic Annealing Window -->
+  <g transform="translate(655, 126)">
+    <rect width="565" height="510" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+    <rect width="565" height="42" rx="6" fill="#FEE2E2"/>
+    <text x="20" y="28" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#B91C1C">磁性能真相：最佳退火温区实际极为狭窄</text>
+
+    <g transform="translate(24, 60)">
+      <text x="0" y="24" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0F172A">退火实测性能曲线 (Kubota 2011 Fig. 3，退火600 s)：</text>
+
+      <rect y="40" width="517" height="175" rx="4" fill="#FFFFFF" stroke="#DC2626" stroke-width="1.5"/>
+      <text x="16" y="32" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• <tspan font-weight="bold" fill="#64748B">&lt; 440 ℃：</tspan>α-Fe 形核不充分，内应力未消除，Hc 偏高；</text>
+      <text x="16" y="68" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#059669">• 445~465 ℃ (仅 20 ℃ 窄温区)：<tspan x="16" dy="24">  获得 Hc&lt;10 A/m，软磁性达峰值；</tspan></text>
+      <text x="16" y="125" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#DC2626">• &gt;470 ℃：晶粒异常粗化，<tspan x="16" dy="24">  矫顽力飙升数倍，软磁崩溃！</tspan></text>
+
+      <line x1="0" y1="230" x2="517" y2="230" stroke="#E2E8F0" stroke-width="1"/>
+
+      <rect y="245" width="517" height="170" rx="4" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1"/>
+      <text x="16" y="32" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#B91C1C">对本科毕设的致命警示：</text>
+      <text x="16" y="65" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#7F1D1D">① 真实退火窗口仅 20 ℃，常规炉极易报废；</text>
+      <text x="16" y="105" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#7F1D1D">② 毕设坚决避免使用高Fe纳米晶作为初始工艺探索对象；</text>
+      <text x="16" y="135" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#7F1D1D">③ 恪守证据真相，坚决纠正“高Fe体系退火窗口宽”的伪命题！</text>
+    </g>
+  </g>
+
+  <!-- Footer Info -->
+  <text x="60" y="680" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#64748B">北京航空航天大学 本科毕业设计材料选型论证 · 批次H候选稿</text>
+  <text x="1160" y="680" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4">第 18 页</text>
+</svg>

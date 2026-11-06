@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "project": "C:\\Users\\alone\\OneDrive\\Desktop\\tools\\projects\\fe-soft-magnetic-master-report_ppt169_20261030",
+  "selection_sha256": null,
+  "roots": [
+    {
+      "workspace_root": "C:\\Users\\alone\\OneDrive\\Desktop\\tools\\ppt工程\\ppt-master\\skills\\ppt-master\\templates\\styles\\reference-research-blue",
+      "source": "library",
+      "kinds": [
+        "style"
+      ],
+      "specs": [
+        {
+          "kind": "style",
+          "id": "reference-research-blue",
+          "path": "templates/design_spec.md"
+        }
+      ],
+      "files": {
+        "templates/design_spec.md": "4be0c1923b696cc214e4d73e6c4891f07a3f67bf03072376684eedc299498fa8"
+      }
+    }
+  ],
+  "installed_specs": [
+    "design_spec.style.reference-research-blue.md"
+  ],
+  "active_roster": null,
+  "files": {
+    "templates/design_spec.style.reference-research-blue.md": "d6da3f98158afadd437645f4c22950163362becdfe4eb330de7d282174777da7"
+  }
+}

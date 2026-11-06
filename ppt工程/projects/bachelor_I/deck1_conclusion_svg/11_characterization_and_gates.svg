@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" lang="zh-CN" font-family="'Microsoft YaHei', Arial, sans-serif">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <!-- Header Section -->
+  <g id="Header">
+    <text x="60" y="46" font-size="18" font-weight="bold" fill="#0352A4" letter-spacing="1.5">04 / 落地方案 · CHARACTERIZATION &amp;amp; STAGE GATES</text>
+    <text x="60" y="82" font-size="30" font-weight="bold" fill="#0F172A">微粉结构与磁性能表征闭环及阶段性关卡准则</text>
+    <image href="../images/buaa_logo.png" x="1050" y="32" width="160" height="36" preserveAspectRatio="xMidYMid meet"/>
+    <line x1="60" y1="104" x2="1220" y2="104" stroke="#CBD5E1" stroke-width="1.5"/>
+  </g>
+
+  <!-- Left: 4-Step Progressive Characterization Suite -->
+  <g transform="translate(60 125)">
+    <rect width="560" height="450" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+    <rect width="560" height="48" rx="8" fill="#0352A4"/>
+    <rect y="36" width="560" height="12" fill="#0352A4"/>
+    <text x="20" y="32" font-size="22" font-weight="bold" fill="#FFFFFF">四大递进式实验表征闭环</text>
+
+    <g transform="translate(20 70)">
+      <text x="0" y="24" font-size="20" font-weight="bold" fill="#0352A4">Step 1: 粒径分布与形貌表征</text>
+      <text x="0" y="52" font-size="20" fill="#0F172A">激光粒度仪测定 D10/D50/D90；</text>
+      <text x="0" y="80" font-size="20" fill="#334155">SEM 观察微球圆整度、球化率及是否存在未熔碎片。</text>
+
+      <line x1="0" y1="100" x2="520" y2="100" stroke="#E2E8F0" stroke-width="1"/>
+
+      <text x="0" y="130" font-size="20" font-weight="bold" fill="#0352A4">Step 2: 晶态结构与热学分析</text>
+      <text x="0" y="158" font-size="20" fill="#0F172A">XRD 扫描 20°~80°，检验是否存在晶化锐峰；</text>
+      <text x="0" y="186" font-size="20" fill="#334155">DSC 测定起始晶化温度 Tx1，对标原始商业带材。</text>
+
+      <line x1="0" y1="206" x2="520" y2="206" stroke="#E2E8F0" stroke-width="1"/>
+
+      <text x="0" y="236" font-size="20" font-weight="bold" fill="#0352A4">Step 3: 表面状态定性分析</text>
+      <text x="0" y="264" font-size="20" fill="#0F172A">EDS 定性观察氧元素分布趋势；</text>
+      <text x="0" y="292" font-size="20" fill="#334155">评估水下放电微球表面钝化氧化层生成情况。</text>
+
+      <line x1="0" y1="312" x2="520" y2="312" stroke="#E2E8F0" stroke-width="1"/>
+
+      <text x="0" y="342" font-size="20" font-weight="bold" fill="#0352A4">Step 4: 室温软磁性能测试</text>
+      <text x="0" y="370" font-size="20" fill="#0F172A">VSM 测量室温磁滞回线，提取 Ms 与 Hc；</text>
+      <text x="0" y="398" font-size="20" fill="#059669">验证微球软磁性能是否与母带高度保持。</text>
+    </g>
+  </g>
+
+  <!-- Right: Stop & Upgrade Criteria (Stage Gates) -->
+  <g transform="translate(660 125)">
+    <rect width="560" height="450" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+    <rect width="560" height="48" rx="8" fill="#1E293B"/>
+    <rect y="36" width="560" height="12" fill="#1E293B"/>
+    <text x="20" y="32" font-size="22" font-weight="bold" fill="#FFFFFF">阶段停止与升级判定准则 (Stage Gates)</text>
+
+    <g transform="translate(20 70)">
+      <text x="0" y="24" font-size="20" font-weight="bold" fill="#DC2626">【止损与回退触发条件】</text>
+      
+      <text x="0" y="56" font-size="20" font-weight="bold" fill="#0F172A">关卡 1：XRD 出现明显尖锐晶体衍射峰</text>
+      <text x="0" y="84" font-size="20" fill="#DC2626">判定：单脉冲能量过高或冷却不足导致严重析晶</text>
+      <text x="0" y="112" font-size="20" fill="#334155">动作：立即降低放电脉宽或电流，重新调整水流速。</text>
+
+      <text x="0" y="148" font-size="20" font-weight="bold" fill="#0F172A">关卡 2：SEM 观察到大量异形片状残渣</text>
+      <text x="0" y="176" font-size="20" fill="#DC2626">判定：电火花未充分熔融即机械剥落</text>
+      <text x="0" y="204" font-size="20" fill="#334155">动作：优化送料压力，确保稳定电弧放电自球化。</text>
+
+      <line x1="0" y1="228" x2="520" y2="228" stroke="#E2E8F0" stroke-width="1"/>
+
+      <text x="0" y="258" font-size="20" font-weight="bold" fill="#059669">【升级与拓展触发条件】</text>
+
+      <text x="0" y="290" font-size="20" font-weight="bold" fill="#0F172A">关卡 3：D50 &lt; 10 μm 且保持 100% 纯非晶漫散相</text>
+      <text x="0" y="318" font-size="20" fill="#059669">判定：基准制粉工艺已经成功打通</text>
+      <text x="0" y="346" font-size="20" fill="#0F172A">动作：允许引入 FeSiBCuNb 开展同工况对照，</text>
+      <text x="0" y="374" font-size="20" fill="#0F172A">并在指导教师批准后申请开展黏结磁粉芯试制。</text>
+    </g>
+  </g>
+
+  <!-- Bottom Takeaway -->
+  <g transform="translate(60 595)">
+    <rect width="1160" height="75" rx="6" fill="#EFF6FF" stroke="#3B82F6" stroke-width="1.5"/>
+    <text x="24" y="32" font-size="20" font-weight="bold" fill="#1E40AF">科学严密性保障：</text>
+    <text x="190" y="32" font-size="20" fill="#1E3A8A">设立客观量化的止损与升级门槛，确保每一步实验都有明确判定准则；</text>
+    <text x="24" y="58" font-size="18" fill="#1E3A8A">杜绝不顾样品质量强行做全套测试造成的实验资源浪费，保证毕设进度扎实可控。</text>
+  </g>
+</svg>

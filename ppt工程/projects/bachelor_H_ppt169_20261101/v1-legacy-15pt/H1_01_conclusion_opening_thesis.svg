@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="1280" height="8" fill="#0352A4"/>
+  
+  <!-- Header & Logo -->
+  <text x="60" y="52" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4" letter-spacing="1">候选稿 H1-01 · 选型核心论断与开场收束</text>
+  <text x="60" y="90" font-size="28" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0F172A">推荐Fe-Si-B体系的根本逻辑：单相基线与工艺解耦优先</text>
+  <line x1="60" y1="108" x2="1220" y2="108" stroke="#CBD5E1" stroke-width="1.5"/>
+  <image href="../images/buaa_logo.png" x="1060" y="28" width="160" height="36" preserveAspectRatio="xMidYMid meet"/>
+
+  <!-- Top Core Takeaway Box -->
+  <rect x="60" y="126" width="1160" height="110" rx="6" fill="#F8FAFC" stroke="#0352A4" stroke-width="2"/>
+  <rect x="60" y="126" width="10" height="110" fill="#0352A4"/>
+  <text x="88" y="162" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#C00000">核心研判结论：</text>
+  <text x="235" y="162" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" fill="#0F172A">本科毕设条带放电制粉应确立以 <tspan font-weight="bold" fill="#0352A4">Fe78Si9B13 (1K101)</tspan> 为唯一优先基线材料。</text>
+  <text x="88" y="202" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">在有限研究周期内，首要目标是建立放电电参数与粉末粒径/非晶态的映射，坚决避免过早引入多元合金相变干扰。</text>
+
+  <!-- Left Column: Academic Rationale -->
+  <g transform="translate(60, 256)">
+    <rect width="565" height="380" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+    <rect width="565" height="42" rx="6" fill="#EBF3FB"/>
+    <text x="20" y="28" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4">学术研究逻辑：为什么不首选多元高合金？</text>
+    
+    <text x="24" y="78" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0F172A">1. 变量正交解耦需求</text>
+    <text x="24" y="110" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">条带水介质放电涉及等离子体通道、流体动力破碎及激冷。</text>
+    <text x="24" y="138" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">若同时改变合金成分，将无法归因粉体缺陷或性能波动。</text>
+
+    <text x="24" y="184" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0F172A">2. 非晶相形成与稳定性保障</text>
+    <text x="24" y="216" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">Fe78Si9B13近共晶配方具备高非晶形成能力（GFA）；</text>
+    <text x="24" y="244" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">放电微熔滴在水冷淬火下极易保持100%完全非晶态。</text>
+
+    <text x="24" y="290" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0F172A">3. 避免未退火多元素的前驱体伪优势</text>
+    <text x="24" y="322" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">CuNb或P系若不经精密晶化退火，直接制粉并无纳米晶性能，</text>
+    <text x="24" y="350" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" fill="#C00000">盲目采用反增元素偏析与氧化烧损风险。</text>
+  </g>
+
+  <!-- Right Column: Evidence & Verification Boundaries -->
+  <g transform="translate(655, 256)">
+    <rect width="565" height="380" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+    <rect width="565" height="42" rx="6" fill="#EBF3FB"/>
+    <text x="20" y="28" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4">实证支撑与事实核验依据 [F001-F008]</text>
+
+    <text x="24" y="78" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0F172A">同工况直接实测证据链 (Liu 2024 JMPT)：</text>
+    <text x="24" y="110" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 原料：成熟商用Fe78Si9B13薄带 (宽50 mm，厚30 μm)；</text>
+    <text x="24" y="138" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 工艺：水介质放电连续送料制粉，完全保持非晶弥散峰；</text>
+    <text x="24" y="166" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 能耗调控：1.08~2.52 mJ单脉冲能量<tspan x="36" dy="26">精细调控D50 (3.9~5.9 μm)。</tspan></text>
+
+    <text x="24" y="214" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0F172A">同流程粉芯损耗客观对比：</text>
+    <text x="24" y="246" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 100 kHz/50 mT下FeSiB-SS粉芯损耗为 <tspan font-weight="bold" fill="#0352A4">59.1 mW/cm³</tspan>；</text>
+    <text x="24" y="274" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• FeSiBCuNb-SS同状态损耗为 <tspan font-weight="bold" fill="#334155">70.1 mW/cm³</tspan> (未析晶无优势)；</text>
+    <text x="24" y="302" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 证实：在直接放电非晶粉芯态下，FeSiB综合损耗最优。</text>
+
+    <line x1="24" y1="324" x2="541" y2="324" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="24" y="348" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#64748B">来源核验：Liu et al., JMPT 333 (2024) 118610;<tspan x="24" dy="24">对应事实库 F001, F003, F008</tspan></text>
+  </g>
+
+  <!-- Footer Info -->
+  <text x="60" y="680" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#64748B">北京航空航天大学 本科毕业设计材料选型论证 · 批次H候选稿</text>
+  <text x="1170" y="680" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4">第 1 页</text>
+</svg>

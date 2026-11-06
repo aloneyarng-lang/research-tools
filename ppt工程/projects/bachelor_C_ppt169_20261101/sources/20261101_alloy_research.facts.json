@@ -1,0 +1,226 @@
+{
+  "schema": "ppt-master.fact-provenance.v1",
+  "topic": "本科毕设铁基非晶条带脉冲放电制粉的成分体系选型证据补充",
+  "retrieved_at": "2026-11-01",
+  "sources": [
+    {
+      "source_id": "S1",
+      "title": "Liu et al., Synthesis of small-sized spherical Fe-based amorphous powders with insulating nanolayer from ribbon electrodes",
+      "publication": "Journal of Materials Processing Technology 333 (2024) 118610",
+      "doi": "10.1016/j.jmatprotec.2024.118610",
+      "source_url": "https://doi.org/10.1016/j.jmatprotec.2024.118610",
+      "local_path": "C:/Users/alone/OneDrive/Desktop/tools/ppt工程/input/fe-soft-magnetic-composition-research/03-reference-papers/zotero-papers/Liu 等 - 2024 - Synthesis of small-sized spherical Fe-based amorphous powders with insulating nanolayer from ribbon.pdf",
+      "inspection": "本地原始全文相关完整页，PDF p2-10；DOI由PDF p1核实。出版社网页获取403，未以搜索摘要代替全文。"
+    },
+    {
+      "source_id": "S2",
+      "title": "Liu et al., Formation mechanism of Fe-based amorphous powders produced by spark erosion",
+      "publication": "Journal of Materials Science & Technology 170 (2024) 33-46",
+      "doi": "10.1016/j.jmst.2023.06.027",
+      "source_url": "https://doi.org/10.1016/j.jmst.2023.06.027",
+      "local_path": "C:/Users/alone/OneDrive/Desktop/tools/ppt工程/input/fe-soft-magnetic-composition-research/03-reference-papers/zotero-papers/Liu 等 - 2024 - Formation mechanism of Fe-based amorphous powders produced by spark erosion.pdf",
+      "inspection": "本地原始全文PDF p1-4及p13-14；DOI由PDF p1核实。JMST官网摘要搜索可见，直接打开超时。"
+    },
+    {
+      "source_id": "S3",
+      "title": "Yoshizawa and Yamauchi, Fe-Based Soft Magnetic Alloys Composed of Ultrafine Grain Structure",
+      "publication": "Materials Transactions, JIM 31 (1990) 307-314",
+      "doi": "10.2320/matertrans1989.31.307",
+      "source_url": "https://www.jstage.jst.go.jp/article/matertrans1989/31/4/31_4_307/_article/-char/en",
+      "inspection": "已打开J-STAGE原始研究摘要；PDF链接下载超时，未声称读完全文。",
+      "locator": "Abstract，网页行64-66"
+    },
+    {
+      "source_id": "S4",
+      "title": "Kubota, Makino and Inoue, Low core loss of Fe85Si2B8P4Cu1 nanocrystalline alloys with high Bs and B800",
+      "publication": "Journal of Alloys and Compounds 509S (2011) S416-S419",
+      "doi": "10.1016/j.jallcom.2010.11.012",
+      "source_url": "https://doi.org/10.1016/j.jallcom.2010.11.012",
+      "local_path": "C:/Users/alone/OneDrive/Desktop/tools/ppt工程/input/fe-soft-magnetic-composition-research/03-reference-papers/zotero-papers/Kubota 等 - 2011 - Low core loss of Fe85Si2B8P4Cu1 nanocrystalline alloys with high Bs and B800.pdf",
+      "inspection": "本地原始全文全部4页；DOI由PDF p1核实，出版社题录搜索核对。"
+    },
+    {
+      "source_id": "S5",
+      "title": "Li et al., Design of Fe-based nanocrystalline alloys with superior magnetization and manufacturability",
+      "publication": "Materials Today 42 (2021) 49-56",
+      "doi": "10.1016/j.mattod.2020.09.030",
+      "source_url": "https://doi.org/10.1016/j.mattod.2020.09.030",
+      "local_path": "C:/Users/alone/OneDrive/Desktop/tools/ppt工程/input/fe-soft-magnetic-composition-research/03-reference-papers/additional-papers/Li 等 - 2021 - Design of Fe-based nanocrystalline alloys with superior magnetization and manufacturability.pdf",
+      "inspection": "本地原始全文相关完整页p1-8；DOI由PDF p1核实。出版社网页403，未以搜索摘要代替全文。"
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "F001",
+      "claim": "Liu2024条带制粉实验采用商业Fe78Si9B13、Fe73.5Si13.5B9Cu1Nb3非晶条带（at.%），宽50 mm、厚30 μm；另有Fe94.2Si5.8晶态条带对照。",
+      "source_id": "S1",
+      "source_title": "Liu et al., JMPT 333 (2024) 118610",
+      "source_url": "https://doi.org/10.1016/j.jmatprotec.2024.118610",
+      "source_locator": "PDF p3，Materials and methods",
+      "classification": "external",
+      "retrieved_at": "2026-11-01",
+      "limitations": "文献原料及尺寸，非用户已采购批次。商业FeSiBCuNb条带在此处为非晶前驱体。"
+    },
+    {
+      "fact_id": "F002",
+      "claim": "Liu2024条带正极与旋转石墨负极在去离子水中连续送料放电；FeSiB四组文献工况为20 V、6 μs及9/13/16.5/21 A，对应1.08/1.56/1.98/2.52 mJ单脉冲能量，电源额定功率300 W。",
+      "source_id": "S1",
+      "source_title": "Liu et al., JMPT 333 (2024) 118610",
+      "source_url": "https://doi.org/10.1016/j.jmatprotec.2024.118610",
+      "source_locator": "PDF pp2-3，Fig1，Table1",
+      "classification": "external",
+      "retrieved_at": "2026-11-01",
+      "limitations": "仅为文献工况；放电电压不是电源峰值电压，不能直接套用用户装置。能量定义为电压电流波形乘积的时间积分。"
+    },
+    {
+      "fact_id": "F003",
+      "claim": "同文FeSiB在1.08/1.56/1.98/2.52 mJ下D50依次为3.9/4.5/5.0/5.9 μm，D99依次为12.5/14.3/15.8/17.7 μm。",
+      "source_id": "S1",
+      "source_title": "Liu et al., JMPT 333 (2024) 118610",
+      "source_url": "https://doi.org/10.1016/j.jmatprotec.2024.118610",
+      "source_locator": "PDF p5正文及Fig2（PDF p4）",
+      "classification": "external",
+      "retrieved_at": "2026-11-01",
+      "data": {"energy_mJ":[1.08,1.56,1.98,2.52],"D50_um":[3.9,4.5,5.0,5.9],"D99_um":[12.5,14.3,15.8,17.7]},
+      "limitations": "D99为累计体积分数99%的名义最大粒径，不是所有颗粒绝对最大值。"
+    },
+    {
+      "fact_id": "F004",
+      "claim": "FeSiB-S典型约9–10 μm颗粒的AES深度剖析显示约40 nm富氧表层；TEM/SAED支持典型颗粒内部与表层均为非晶。",
+      "source_id": "S1",
+      "source_title": "Liu et al., JMPT 333 (2024) 118610",
+      "source_url": "https://doi.org/10.1016/j.jmatprotec.2024.118610",
+      "source_locator": "PDF p5正文；Fig3b-d及图注（PDF p6）",
+      "classification": "external",
+      "retrieved_at": "2026-11-01",
+      "limitations": "单颗粒/典型颗粒证据，不是全部粉末平均层厚；正文约9 μm、图注约10 μm，保留近似范围。XRD未见氧化物峰不等于无富氧层。"
+    },
+    {
+      "fact_id": "F005",
+      "claim": "在2.52 mJ下，FeSiB与FeSiBCuNb放电粉末的XRD均显示非晶弥散峰；室温±20 kOe测量中，条带与相应粉末的Ms基本相同。",
+      "source_id": "S1",
+      "source_title": "Liu et al., JMPT 333 (2024) 118610",
+      "source_url": "https://doi.org/10.1016/j.jmatprotec.2024.118610",
+      "source_locator": "PDF p8正文；Fig5a-b（PDF p9）",
+      "classification": "external",
+      "retrieved_at": "2026-11-01",
+      "limitations": "FeSiBCuNb在此为非晶粉末，不能写成已优化纳米晶化的FINEMET。未从曲线估读Ms数字。"
+    },
+    {
+      "fact_id": "F006",
+      "claim": "同文粉芯采用1 wt.%热固性酚醛树脂、800 MPa冷压，氮气中423 K保温1 h再673 K保温1 h；环形尺寸外径9.7 mm、内径4.8 mm、高5 mm。",
+      "source_id": "S1",
+      "source_title": "Liu et al., JMPT 333 (2024) 118610",
+      "source_url": "https://doi.org/10.1016/j.jmatprotec.2024.118610",
+      "source_locator": "PDF p3，Materials and methods",
+      "classification": "external",
+      "retrieved_at": "2026-11-01",
+      "limitations": "文献粉芯后处理条件，不是建议本科必须采用的工艺或已经拥有的设备能力。"
+    },
+    {
+      "fact_id": "F007",
+      "claim": "同文FeSiB-SS与FeSiBCuNb-SS粉芯在1 kHz下的有效磁导率分别为28.2和28.5。",
+      "source_id": "S1",
+      "source_title": "Liu et al., JMPT 333 (2024) 118610",
+      "source_url": "https://doi.org/10.1016/j.jmatprotec.2024.118610",
+      "source_locator": "PDF p8正文",
+      "classification": "external",
+      "retrieved_at": "2026-11-01",
+      "limitations": "含树脂/孔隙/颗粒界面的非晶粉芯；不可与致密纳米晶带材的磁导率比较为同条件排名。"
+    },
+    {
+      "fact_id": "F008",
+      "claim": "同一粉芯制备流程、100 kHz/50 mT下，FeSiB-SS、FeSiBCuNb-SS和FeSi-SS的Pcv分别为59.1、70.1和122.6 mW/cm³；前两者在原文中标为非晶。",
+      "source_id": "S1",
+      "source_title": "Liu et al., JMPT 333 (2024) 118610",
+      "source_url": "https://doi.org/10.1016/j.jmatprotec.2024.118610",
+      "source_locator": "PDF p8正文；Fig5f（PDF p9）；工艺见PDF p3",
+      "classification": "external",
+      "retrieved_at": "2026-11-01",
+      "data": {"frequency_kHz":100,"peak_flux_mT":50,"metric":"Pcv","unit":"mW/cm3","samples":[{"name":"FeSiB-SS","value":59.1,"phase":"amorphous"},{"name":"FeSiBCuNb-SS","value":70.1,"phase":"amorphous"},{"name":"FeSi-SS","value":122.6,"phase":"crystalline"}]},
+      "limitations": "有限同工艺对照，不证明FeSiB在所有频率、粒度或最佳纳米晶处理下优于FINEMET。mW/cm³与kW/m³数值相同；不得与W/kg无密度换算。"
+    },
+    {
+      "fact_id": "F009",
+      "claim": "形成机制论文采用Fe85P9C2B2Si2（at.%）晶态铜模铸造板/棒电极与煤油介质；四组40/60/85/115 A粉末D50为8.2/12.5/17.6/19.9 μm，XRD显示约44°非晶弥散峰。",
+      "source_id": "S2",
+      "source_title": "Liu et al., JMST 170 (2024) 33-46",
+      "source_url": "https://doi.org/10.1016/j.jmst.2023.06.027",
+      "source_locator": "PDF pp2-3（印刷pp34-35），Experimental及Results3.1；Fig1",
+      "classification": "external",
+      "retrieved_at": "2026-11-01",
+      "limitations": "不是FeSiB条带加水的同一实验；该PDF文本层存在μm/μs错抽为mm/ms的情况，本事实不采用歧义脉宽数值。"
+    },
+    {
+      "fact_id": "F010",
+      "claim": "形成机制论文研究煤油分解引起的C/H渗入；C在小颗粒中相对富集，并形成表面富C区域。作者明确SEM/EDS难以准确测定C的绝对含量，另采用C/S和O/N/H分析仪。",
+      "source_id": "S2",
+      "source_title": "Liu et al., JMST 170 (2024) 33-46",
+      "source_url": "https://doi.org/10.1016/j.jmst.2023.06.027",
+      "source_locator": "PDF p3（印刷p35）Methods及Results3.2；结论PDF p13",
+      "classification": "external",
+      "retrieved_at": "2026-11-01",
+      "limitations": "不能把煤油C/H定量模型直接套用水中氧化层；EDS趋势不是轻元素体含量的高精度定量验收。"
+    },
+    {
+      "fact_id": "F011",
+      "claim": "Yoshizawa与Yamauchi先形成Fe-Cu-M-Si-B非晶带再于晶化温度以上退火，得到约10 nm晶粒及优良软磁性；原作者将其解释为Cu影响bcc相形核、Nb抑制晶粒长大。",
+      "source_id": "S3",
+      "source_title": "Yoshizawa and Yamauchi, Materials Transactions JIM 31 (1990) 307-314",
+      "source_url": "https://www.jstage.jst.go.jp/article/matertrans1989/31/4/31_4_307/_article/-char/en",
+      "source_locator": "原始研究Abstract，网页行64-66",
+      "classification": "external",
+      "retrieved_at": "2026-11-01",
+      "limitations": "机制保留原作者解释语气；来源只读原始研究摘要，未声称全文核验。不能由元素体系名称直接推断已形成最佳纳米晶组织。"
+    },
+    {
+      "fact_id": "F012",
+      "claim": "Kubota2011表1中Fe85Si2B8P4Cu1纳米晶条带Bs=1.85 T、Hc=6.1 A/m、μe=27000（1 kHz、0.4 A/m）、50 Hz/1.5 T损耗0.25 W/kg。",
+      "source_id": "S4",
+      "source_title": "Kubota et al., J Alloys Compd 509S (2011) S416-S419",
+      "source_url": "https://doi.org/10.1016/j.jallcom.2010.11.012",
+      "source_locator": "PDF p3/印刷S418，Table1；方法PDF pp1-2；表1处理说明PDF p4",
+      "classification": "external",
+      "retrieved_at": "2026-11-01",
+      "limitations": "退火纳米晶带材，不能与非晶粉芯100 kHz/50 mT数据直接排名；表1正文写465℃/600s，Fig6损耗曲线写460℃，保留状态差异，不拼成无歧义同一试样。表内另一Fe83.3Si4B8P3Cu0.7配方合计99at.%有原文疑点，不采用。"
+    },
+    {
+      "fact_id": "F013",
+      "claim": "同文高Fe配方两次DSC晶化事件间隔超过130℃，但Fe85Si2B8P4Cu1在600s退火下Hc<10 A/m的温区为445–465℃。",
+      "source_id": "S4",
+      "source_title": "Kubota et al., J Alloys Compd 509S (2011) S416-S419",
+      "source_url": "https://doi.org/10.1016/j.jallcom.2010.11.012",
+      "source_locator": "PDF pp2-3/印刷S417-S418，Fig3及相关正文",
+      "classification": "external",
+      "retrieved_at": "2026-11-01",
+      "limitations": "ΔTx此处为两次晶化事件间隔，不是Tg至Tx过冷液相区，也不等同于最佳磁性退火窗口。"
+    },
+    {
+      "fact_id": "F014",
+      "claim": "Li2021的Fe85.5B10Si2P2C0.5不含Cu/Nb，ΔTx=Tx2−Tx1约143℃；快退火12s在470–520℃内约Hc12 A/m，优化后Bs=1.87 T。",
+      "source_id": "S5",
+      "source_title": "Li et al., Materials Today 42 (2021) 49-56",
+      "source_url": "https://doi.org/10.1016/j.mattod.2020.09.030",
+      "source_locator": "PDF pp3-4/印刷pp51-52，Fig2及正文；DSC方法PDF p7",
+      "classification": "external",
+      "retrieved_at": "2026-11-01",
+      "limitations": "具体合金和快退火路径，是高Fe未必晶化间隔窄的反例；不能推广为所有高Fe体系均易加工。DSC用于温差的升温速率0.75 K/s。"
+    },
+    {
+      "fact_id": "F015",
+      "claim": "Li2021使用自制接触式快速退火设备与秒级时间控制；500℃/12s样品平均晶粒约21 nm，普通退火样品晶粒更粗且磁软性较差。",
+      "source_id": "S5",
+      "source_title": "Li et al., Materials Today 42 (2021) 49-56",
+      "source_url": "https://doi.org/10.1016/j.mattod.2020.09.030",
+      "source_locator": "PDF p4/印刷p52，Fig3相关正文；PDF p7/印刷p55 Heat treatment",
+      "classification": "external",
+      "retrieved_at": "2026-11-01",
+      "limitations": "仅为条带制备/退火实验；未取得该成分经水中条带放电制粉后的同工况性能。文中高加热速率为引用接触模式的报道，不能称本装置已实测104℃/s。"
+    }
+  ],
+  "unresolved_gaps": [
+    "高Fe Fe-Si-B-P-Cu或Fe85.5B10Si2P2C0.5与FeSiB在水中条带放电、同粉芯处理和同频率磁通下的直接比较未取得。",
+    "当前用户装置波形、原料批次/价格、既有仪器和本科研究周期未核实；不作保证指标或采购价格排名。",
+    "1990年FINEMET机制论文只读取出版社原始摘要；未读取完整PDF。"
+  ]
+}

@@ -1,0 +1,7 @@
+# Fact F007 & F008: Liu et al., JMPT 333 (2024) 118610, PDF p3, p8, Fig5f
+# Core process: 1 wt.% phenolic resin, 800 MPa cold pressing, N2 423 K x 1h + 673 K x 1h
+# Geometry: OD 9.7 mm, ID 4.8 mm, H 5 mm
+sample_id,nominal_composition,phase_state,effective_permeability_1kHz,Pcv_100kHz_50mT_mW_cm3,Pcv_kW_m3,precursor_form
+FeSiB-SS,Fe78Si9B13,Amorphous (保持非晶),28.2,59.1,59.1,50mm x 30um amorphous ribbon
+FeSiBCuNb-SS,Fe73.5Si13.5B9Cu1Nb3,Amorphous (保持非晶前驱体),28.5,70.1,70.1,50mm x 30um amorphous ribbon
+FeSi-SS,Fe94.2Si5.8,Crystalline (晶态对照),Not Reported,122.6,122.6,Crystalline ribbon

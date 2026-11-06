@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="1280" height="8" fill="#0352A4"/>
+  
+  <!-- Header & Logo -->
+  <text x="60" y="52" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4" letter-spacing="1">候选稿 H1-08 · 升级边界与准入判决Ⅱ</text>
+  <text x="60" y="90" font-size="28" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0F172A">适用边界与升级判决Ⅱ：何时可转向高Fe (Fe-Si-B-P-Cu) 纳米晶？</text>
+  <line x1="60" y1="108" x2="1220" y2="108" stroke="#CBD5E1" stroke-width="1.5"/>
+  <image href="../images/buaa_logo.png" x="1060" y="28" width="160" height="36" preserveAspectRatio="xMidYMid meet"/>
+
+  <!-- Left: Performance Attraction vs Physics Conflict -->
+  <g transform="translate(60, 126)">
+    <rect width="565" height="510" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+    <rect width="565" height="42" rx="6" fill="#EBF3FB"/>
+    <text x="20" y="28" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4">理论极限收益 vs 剧烈的物理与工艺矛盾</text>
+
+    <text x="24" y="78" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#059669">理论诱惑：超高饱和磁感 Bs (> 1.85 T)</text>
+    <text x="24" y="110" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• Kubota 2011: Fe85Si2B8P4Cu1 纳米晶带材 Bs 可达 <tspan font-weight="bold" fill="#0352A4">1.85 T</tspan>；</text>
+    <text x="24" y="138" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• Li 2021: 无CuNb的 Fe85.5B10Si2P2C0.5 优化后 Bs 达 <tspan font-weight="bold" fill="#0352A4">1.87 T</tspan>；</text>
+    <text x="24" y="166" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 显著超越传统非晶合金（~1.56 T），对小型化高功率电感极具吸引力。</text>
+
+    <text x="24" y="218" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#C00000">物理冲突 1：非晶形成能力断崖式下跌</text>
+    <text x="24" y="250" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 高Fe量（>83-85 at.%）偏离深共晶点，微滴冷却时极易提前爆发生长；</text>
+    <text x="24" y="278" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 条带放电的微熔滴很难 100% 锁死在非晶基体中，极易产生粗晶杂相。</text>
+
+    <text x="24" y="328" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#C00000">物理冲突 2：退火工艺窗口极度严苛 (辨析退火陷阱)</text>
+    <text x="24" y="360" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• DSC双放热峰间隔 ΔTx>130℃ 仅代表两次相变热力学温差 [F013]；</text>
+    <text x="24" y="390" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 实测获得超软磁（Hc&lt;10 A/m）的退火温区实际仅为 <tspan font-weight="bold" fill="#C00000">445~465℃ (600s)</tspan>；</text>
+    <text x="24" y="420" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 超过465℃晶粒迅速粗化，矫顽力恶化10倍以上！</text>
+
+    <line x1="24" y1="448" x2="541" y2="448" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="24" y="480" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#64748B">实证溯源：Kubota 2011 Table 1 &amp; Fig. 3 (J Alloys Compd 509S)</text>
+  </g>
+
+  <!-- Right: Equipment Gate & Undergraduate Verdict -->
+  <g transform="translate(655, 126)">
+    <rect width="565" height="510" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+    <rect width="565" height="42" rx="6" fill="#EBF3FB"/>
+    <text x="20" y="28" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4">装备门槛依赖与本科执行判定</text>
+
+    <!-- Equipment Barrier Card -->
+    <g transform="translate(24, 60)">
+      <rect width="517" height="180" rx="4" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+      <text x="16" y="28" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4">装备硬门槛：秒级快速热处理装置 (Li 2021)</text>
+      <text x="16" y="60" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 该论文成功宽化退火温区依赖其自制的“接触式超快退火装置”；</text>
+      <text x="16" y="88" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 需在 <tspan font-weight="bold" fill="#C00000">12 秒极短时间内</tspan> 接触加热至 470~520℃ 并快速淬冷；</text>
+      <text x="16" y="116" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 普通实验室管式炉升温需数十分钟，极易诱发晶粒粗大（>20 nm）；</text>
+      <text x="16" y="146" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 目前本科实验室完全不具备此类特种秒级快退火装备！</text>
+    </g>
+
+    <!-- Source Barrier -->
+    <g transform="translate(24, 255)">
+      <rect width="517" height="110" rx="4" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+      <text x="16" y="28" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4">原料硬门槛：缺乏标准化商业条带供应</text>
+      <text x="16" y="60" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 高Fe合金多处于实验室自制阶段，市面无标准化现货条带；</text>
+      <text x="16" y="88" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 若自行熔炼甩带，将占用本科80%以上精力且带材质量难以均一。</text>
+    </g>
+
+    <!-- Final Verdict -->
+    <g transform="translate(24, 380)">
+      <rect width="517" height="100" rx="4" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1"/>
+      <text x="16" y="30" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#B91C1C">毕设结论：明确列为“未来远期演化路线”</text>
+      <text x="16" y="62" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#7F1D1D">本科严禁盲目立项高Fe制粉；<tspan x="16" dy="24">作为论文前沿展望，论证高Bs对快热装备依赖。</tspan></text>
+    </g>
+  </g>
+
+  <!-- Footer Info -->
+  <text x="60" y="680" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#64748B">北京航空航天大学 本科毕业设计材料选型论证 · 批次H候选稿</text>
+  <text x="1170" y="680" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4">第 8 页</text>
+</svg>

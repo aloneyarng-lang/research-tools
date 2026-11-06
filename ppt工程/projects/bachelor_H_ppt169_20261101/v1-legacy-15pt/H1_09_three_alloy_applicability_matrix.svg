@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="1280" height="8" fill="#0352A4"/>
+  
+  <!-- Header & Logo -->
+  <text x="60" y="52" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4" letter-spacing="1">候选稿 H1-09 · 体系适用边界矩阵</text>
+  <text x="60" y="90" font-size="28" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0F172A">三大候选体系在条带放电制粉场景下的适用边界综合对比</text>
+  <line x1="60" y1="108" x2="1220" y2="108" stroke="#CBD5E1" stroke-width="1.5"/>
+  <image href="../images/buaa_logo.png" x="1060" y="28" width="160" height="36" preserveAspectRatio="xMidYMid meet"/>
+
+  <!-- Large Multi-column Table -->
+  <g transform="translate(60, 126)">
+    <rect width="1160" height="500" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+
+    <!-- Header Row -->
+    <rect width="1160" height="48" fill="#0352A4" rx="6"/>
+    <rect y="38" width="1160" height="10" fill="#0352A4"/>
+    <text x="24" y="32" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#FFFFFF">对比评价维度</text>
+    <text x="230" y="32" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#FFFFFF">Fe-Si-B (以Fe78Si9B13为代表)</text>
+    <text x="560" y="32" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#FFFFFF">Fe-Si-B-Cu-Nb (1K107前驱体)</text>
+    <text x="880" y="32" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#FFFFFF">高Fe系 (如Fe-Si-B-P-Cu)</text>
+
+    <!-- Row 1: Commercial Availability -->
+    <rect y="48" width="1160" height="75" fill="#FFFFFF"/>
+    <text x="24" y="82" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0F172A">商业条带供应</text>
+    <text x="24" y="108" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#64748B">供应链与成本</text>
+    <text x="230" y="82" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#059669">极充沛 · 极低成本</text>
+    <text x="230" y="108" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">国标1K101标准带，厚30μm现货</text>
+    <text x="560" y="82" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" fill="#0F172A">充沛 · 成本偏高</text>
+    <text x="560" y="108" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">1K107带材成熟，含Nb贵金属</text>
+    <text x="880" y="82" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" fill="#DC2626">无标准化工业现货</text>
+    <text x="880" y="108" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">需实验室自行配料真空熔炼甩带</text>
+    <line x1="0" y1="123" x2="1160" y2="123" stroke="#E2E8F0" stroke-width="1"/>
+
+    <!-- Row 2: Discharge Evidence -->
+    <rect y="124" width="1160" height="75" fill="#F8FAFC"/>
+    <text x="24" y="158" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0F172A">放电制粉实证</text>
+    <text x="24" y="184" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#64748B">同工艺直接证据</text>
+    <text x="230" y="158" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#059669">直接闭环 (Liu 2024 JMPT)</text>
+    <text x="230" y="184" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">证实水放电得微球且保持非晶</text>
+    <text x="560" y="158" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" fill="#0F172A">直接闭环 (同文对照)</text>
+    <text x="560" y="184" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">同文证实放电后为非晶粉末</text>
+    <text x="880" y="158" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" fill="#DC2626">无直接条带水放电证据</text>
+    <text x="880" y="184" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">仅有块体铸棒在煤油中放电机制</text>
+    <line x1="0" y1="199" x2="1160" y2="199" stroke="#E2E8F0" stroke-width="1"/>
+
+    <!-- Row 3: Thermal Equipment Gate -->
+    <rect y="200" width="1160" height="85" fill="#FFFFFF"/>
+    <text x="24" y="234" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0F172A">热处理装备门槛</text>
+    <text x="24" y="260" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#64748B">工艺依赖度</text>
+    <text x="230" y="234" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#059669">门槛极低 (无硬性要求)</text>
+    <text x="230" y="260" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">无需晶化退火，直接考核非晶态；常规去应力退火即可</text>
+    <text x="560" y="234" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" fill="#0F172A">门槛较高 (精细纳米晶化)</text>
+    <text x="560" y="260" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">需550℃超纯气氛退火防粉末氧化板结；否则无纳米晶优势</text>
+    <text x="880" y="234" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" fill="#DC2626">门槛极高 (秒级特种快热)</text>
+    <text x="880" y="260" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">需12s接触快退火，普通炉必粗化</text>
+    <line x1="0" y1="285" x2="1160" y2="123" stroke="#E2E8F0" stroke-width="1"/>
+
+    <!-- Row 4: Key Metrics -->
+    <rect y="286" width="1160" height="85" fill="#F8FAFC"/>
+    <text x="24" y="320" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0F172A">实测数据指标</text>
+    <text x="24" y="346" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#64748B">来源核验</text>
+    <text x="230" y="320" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">Bs ~ 1.56 T，粉芯Pcv：</text>
+    <text x="230" y="348" font-size="20" font-family="Arial, Microsoft YaHei, sans-serif" font-weight="bold" fill="#0352A4">59.1 mW/cm³ (100kHz/50mT)</text>
+    <text x="560" y="320" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">Bs ~ 1.24 T，非晶粉芯Pcv：</text>
+    <text x="560" y="348" font-size="20" font-family="Arial, Microsoft YaHei, sans-serif" fill="#64748B">70.1 mW/cm³ (未晶化无增益)</text>
+    <text x="880" y="320" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">薄带Bs可达 1.85~1.87 T，</text>
+    <text x="880" y="348" font-size="20" font-family="Arial, Microsoft YaHei, sans-serif" fill="#DC2626">无直接水中条带放电粉末数据</text>
+    <line x1="0" y1="371" x2="1160" y2="371" stroke="#E2E8F0" stroke-width="1"/>
+
+    <!-- Row 5: Verdict -->
+    <rect y="372" width="1160" height="118" fill="#FFFFFF"/>
+    <text x="24" y="415" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4">本科毕设选型结论</text>
+    <text x="24" y="445" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#64748B">综合决策建议</text>
+    <text x="230" y="415" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#059669">【唯一优先推荐基线】</text>
+    <text x="230" y="445" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">变量清晰，闭环确定，聚焦放电物理参数解耦控制</text>
+    <text x="560" y="415" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4">【可选进阶平行对照】</text>
+    <text x="560" y="445" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">仅在基线完全跑通后，作为单点非晶前驱体对照</text>
+    <text x="880" y="415" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#DC2626">【坚决暂不立项实施】</text>
+    <text x="880" y="445" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">装备严重不匹配，列为毕业展望</text>
+  </g>
+
+  <!-- Footer Info -->
+  <text x="60" y="680" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#64748B">北京航空航天大学 本科毕业设计材料选型论证 · 批次H候选稿</text>
+  <text x="1170" y="680" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4">第 9 页</text>
+</svg>

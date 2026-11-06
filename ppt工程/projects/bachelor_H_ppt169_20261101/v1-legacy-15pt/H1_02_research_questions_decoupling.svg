@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="1280" height="8" fill="#0352A4"/>
+  
+  <!-- Header & Logo -->
+  <text x="60" y="52" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4" letter-spacing="1">候选稿 H1-02 · 核心研究问题界定</text>
+  <text x="60" y="90" font-size="28" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0F172A">脉冲放电制粉的核心科学问题：电极放电物理 vs 合金冶金相变</text>
+  <line x1="60" y1="108" x2="1220" y2="108" stroke="#CBD5E1" stroke-width="1.5"/>
+  <image href="../images/buaa_logo.png" x="1060" y="28" width="160" height="36" preserveAspectRatio="xMidYMid meet"/>
+
+  <!-- Left Column: Core Research Questions -->
+  <g transform="translate(60, 126)">
+    <rect width="565" height="510" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+    <rect width="565" height="42" rx="6" fill="#EBF3FB"/>
+    <text x="20" y="28" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4">本科课题的三大核心科学问题 (聚焦放电本质)</text>
+    
+    <g transform="translate(24, 60)">
+      <rect width="517" height="125" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+      <text x="16" y="28" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4">Q1: 放电瞬态能量输入对粉末球化与粒度的控制机理</text>
+      <text x="16" y="60" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 条带端部电极击穿、等离子体通道膨胀与微熔滴飞溅；</text>
+      <text x="16" y="90" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 单脉冲能量 (E = ∫u·i dt) 如何决定粉体D50与粒径跨度？</text>
+    </g>
+
+    <g transform="translate(24, 205)">
+      <rect width="517" height="125" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+      <text x="16" y="28" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4">Q2: 去离子水介质中微熔滴的超急冷与非晶相保持度</text>
+      <text x="16" y="60" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 水介质冷速高达10⁶~10⁷ K/s，如何抑制α-Fe晶核孕育？</text>
+      <text x="16" y="90" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 放电产物是否能在全粒径范围保持单一非晶结构？</text>
+    </g>
+
+    <g transform="translate(24, 350)">
+      <rect width="517" height="135" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+      <text x="16" y="28" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4">Q3: 水中放电对粉末表面纳米氧化层的原位构筑影响</text>
+      <text x="16" y="60" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 熔滴表面水分解氧化形成 ~40 nm 富氧绝缘表层；</text>
+      <text x="16" y="90" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 该绝缘层能否在粉芯中阻断颗粒间涡流而不破坏Ms？</text>
+    </g>
+  </g>
+
+  <!-- Right Column: Decoupling Strategy -->
+  <g transform="translate(655, 126)">
+    <rect width="565" height="510" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+    <rect width="565" height="42" rx="6" fill="#EBF3FB"/>
+    <text x="20" y="28" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4">参量解耦策略：为什么必须固定Fe78Si9B13？</text>
+
+    <text x="24" y="80" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#C00000">1. 严禁放电参量与合金成分“双重漂移”</text>
+    <text x="24" y="112" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">放电制粉包含极多耦合变量：电源电压、<tspan x="24" dy="28">脉宽、电流、送料速度与间隙介质流场；</tspan><tspan x="24" dy="28">若再更换带材成分，结果将失去物理归因。</tspan></text>
+
+    <text x="24" y="196" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0F172A">2. 构建纯净的物理基准线 (Ground Truth)</text>
+    <text x="24" y="228" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">固定Fe78Si9B13可建立严格的物理映射方程：</text>
+    <text x="24" y="258" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4">单脉冲能量 (mJ) → 平均粒径 D50 (μm) → 磁导率与损耗</text>
+    <text x="24" y="288" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">为后续拓展其他复杂合金奠定不可替代的参比坐标。</text>
+
+    <text x="24" y="342" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0F172A">3. 符合本科毕设可闭环原则</text>
+    <text x="24" y="374" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">本科毕设周期有限（3~4个月实际实验期），<tspan x="24" dy="28">“单成分多工况精细化”严谨性远胜盲目换材料。</tspan></text>
+
+    <rect x="24" y="440" width="517" height="50" rx="4" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1"/>
+    <text x="36" y="472" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#B91C1C">方法论准则：先打通制粉物理机制，再谈材料成分设计升级！</text>
+  </g>
+
+  <!-- Footer Info -->
+  <text x="60" y="680" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#64748B">北京航空航天大学 本科毕业设计材料选型论证 · 批次H候选稿</text>
+  <text x="1170" y="680" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4">第 2 页</text>
+</svg>

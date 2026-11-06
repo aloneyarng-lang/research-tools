@@ -1,0 +1,273 @@
+
+=== 2026-11-01T01:50:47.872Z NOTE id=4145ed7d1130 ===
+Project initialized: profile=default; canvas=ppt169; path=C:\Users\alone\OneDrive\Desktop\tools\projects\bachelor_C_ppt169_20261101
+
+=== 2026-11-01T01:51:01.310Z PYTHON run=7eda4043002b ===
+cwd: C:\Users\alone\OneDrive\Desktop\tools
+argv: ["C:\\Users\\alone\\OneDrive\\Desktop\\tools\\ppt-master\\.venv\\Scripts\\python.exe", "C:\\Users\\alone\\OneDrive\\Desktop\\tools\\ppt-master\\skills\\ppt-master\\scripts\\apply_template.py", "--root", "C:/Users/alone/OneDrive/Desktop/tools/ppt-master/skills/ppt-master/templates/styles/reference-research-blue", "C:/Users/alone/OneDrive/Desktop/tools/projects/bachelor_C_ppt169_20261101"]
+stdout:
+  [OK] installed 1 file(s) into C:\Users\alone\OneDrive\Desktop\tools\projects\bachelor_C_ppt169_20261101
+=== 2026-11-01T01:51:04.106Z END run=7eda4043002b elapsed_ms=2797 output_lines=4 retained=1 omitted=3 ===
+
+=== 2026-11-01T01:57:23.013Z PYTHON run=745dfec25f1b ===
+cwd: C:\Users\alone\OneDrive\Desktop\tools
+argv: ["C:\\Program Files\\Python311\\python.exe", "C:\\Users\\alone\\OneDrive\\Desktop\\tools\\ppt-master\\skills\\ppt-master\\scripts\\svg_to_pptx.py", "projects/bachelor_C_ppt169_20261101"]
+stderr:
+  Error: spec_lock.md is required for release SVG export
+=== 2026-11-01T01:57:25.357Z END run=745dfec25f1b elapsed_ms=2343 output_lines=1 retained=1 omitted=0 ===
+
+=== 2026-11-01T01:57:30.772Z PYTHON run=683ee9d8f567 ===
+cwd: C:\Users\alone\OneDrive\Desktop\tools
+argv: ["C:\\Program Files\\Python311\\python.exe", "C:\\Users\\alone\\OneDrive\\Desktop\\tools\\ppt-master\\skills\\ppt-master\\scripts\\project_manager.py", "scaffold-spec", "projects/bachelor_C_ppt169_20261101"]
+stdout:
+  [OK] Design spec scaffold created: projects\bachelor_C_ppt169_20261101\design_spec.md
+=== 2026-11-01T01:57:32.245Z END run=683ee9d8f567 elapsed_ms=1469 output_lines=1 retained=1 omitted=0 ===
+
+=== 2026-11-01T01:57:32.540Z PYTHON run=8c2a5d3ca670 ===
+cwd: C:\Users\alone\OneDrive\Desktop\tools
+argv: ["C:\\Program Files\\Python311\\python.exe", "C:\\Users\\alone\\OneDrive\\Desktop\\tools\\ppt-master\\skills\\ppt-master\\scripts\\project_manager.py", "scaffold-lock", "projects/bachelor_C_ppt169_20261101"]
+stdout:
+  [OK] Execution lock scaffold created: projects\bachelor_C_ppt169_20261101\spec_lock.md
+=== 2026-11-01T01:57:33.999Z END run=8c2a5d3ca670 elapsed_ms=1468 output_lines=1 retained=1 omitted=0 ===
+
+=== 2026-11-01T01:57:39.010Z PYTHON run=1a4e962a62d3 ===
+cwd: C:\Users\alone\OneDrive\Desktop\tools
+argv: ["C:\\Program Files\\Python311\\python.exe", "C:\\Users\\alone\\OneDrive\\Desktop\\tools\\ppt-master\\skills\\ppt-master\\scripts\\svg_to_pptx.py", "projects/bachelor_C_ppt169_20261101"]
+stderr:
+  Error: spec_lock.md communication.primary_language is invalid: use a BCP-47 language tag such as es-ES, ru-RU, ar-SA, or zh-Hans
+=== 2026-11-01T01:57:41.461Z END run=1a4e962a62d3 elapsed_ms=2452 output_lines=1 retained=1 omitted=0 ===
+
+=== 2026-11-01T01:58:25.770Z PYTHON run=dc0a55279fd1 ===
+cwd: C:\Users\alone\OneDrive\Desktop\tools
+argv: ["C:\\Users\\alone\\OneDrive\\Desktop\\tools\\ppt-master\\.venv\\Scripts\\python.exe", "c:\\Users\\alone\\OneDrive\\Desktop\\tools\\ppt-master\\skills\\ppt-master\\scripts\\project_manager.py", "validate", "c:\\Users\\alone\\OneDrive\\Desktop\\tools\\projects\\bachelor_C_ppt169_20261101"]
+stdout:
+  [ERROR]
+    - design_spec.md schema: contains 61 unresolved placeholder(s) matching '(?i)\[fill(?:[^\]]*)\]'
+    - design_spec.md schema: 'Slide 01 - [fill]' is missing field 'Relationships'
+    - spec_lock.md schema: contains 16 unresolved placeholder(s) matching '(?i)\[fill(?:[^\]]*)\]'
+    - spec_lock.md schema: section 'communication' field 'consumption_mode' has illegal value '[fill]'
+  [ERROR] Project structure is invalid.
+=== 2026-11-01T01:58:27.354Z END run=dc0a55279fd1 elapsed_ms=1577 output_lines=13 retained=6 omitted=7 ===
+
+=== 2026-11-01T01:58:54.145Z PYTHON run=fb9eae710d30 ===
+cwd: C:\Users\alone\OneDrive\Desktop\tools
+argv: ["C:\\Program Files\\Python311\\python.exe", "C:\\Users\\alone\\OneDrive\\Desktop\\tools\\ppt-master\\skills\\ppt-master\\scripts\\svg_to_pptx.py", "projects/bachelor_C_ppt169_20261101"]
+stderr:
+  Error: spec_lock.md typography title must be a numeric px value: '28pt'
+=== 2026-11-01T01:58:56.448Z END run=fb9eae710d30 elapsed_ms=2297 output_lines=1 retained=1 omitted=0 ===
+
+=== 2026-11-01T01:59:04.638Z PYTHON run=7df126580eb4 ===
+cwd: C:\Users\alone\OneDrive\Desktop\tools
+argv: ["C:\\Program Files\\Python311\\python.exe", "C:\\Users\\alone\\OneDrive\\Desktop\\tools\\ppt-master\\skills\\ppt-master\\scripts\\svg_to_pptx.py", "projects/bachelor_C_ppt169_20261101"]
+stderr:
+  Error: default release export requires a passing final SVG quality report for the current svg_output/; found not-provided.
+  Run: python3 skills/ppt-master/scripts/svg_quality_checker.py "projects\bachelor_C_ppt169_20261101" --canonical-authoring --stage final --json
+=== 2026-11-01T01:59:07.085Z END run=7df126580eb4 elapsed_ms=2452 output_lines=2 retained=2 omitted=0 ===
+
+=== 2026-11-01T01:59:20.309Z PYTHON run=38e6130692e6 ===
+cwd: C:\Users\alone\OneDrive\Desktop\tools
+argv: ["C:\\Program Files\\Python311\\python.exe", "C:\\Users\\alone\\OneDrive\\Desktop\\tools\\ppt-master\\skills\\ppt-master\\scripts\\svg_quality_checker.py", "projects\\bachelor_C_ppt169_20261101", "--canonical-authoring", "--stage", "final", "--json"]
+stdout:
+  [WARN] 01_test.svg - Passed (with warnings)
+     [WARN] 3 ungrouped top-level Slide-local element(s) in svg_output (<image> #2, <text> #3, <text> #4); group only logical content units in a top-level <g id="...">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as "background" or "decoration"
+     [WARN] page SVG is missing root data-pptx-page-role
+  [SUMMARY] Check Summary
+  Total files: 1
+    [OK] Fully passed: 0 (0%)
+    [WARN] With warnings: 1 (100%)
+    [ERROR] With errors: 2 (100%)
+  Provenance categories:
+    blocking: 2          hard findings; gate also requires exit 0
+    introduced: 2        advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 1 | text: 2 | images: 1 | icons: 0
+    Geometry: SVG elements 1 | native presets 0 | page-frame elements 0 | marker uses 0
+    [ERROR] Communication trace: every design_spec.md §IX Slide block must contain a Relationships line; missing on Slide 01.
+    1. XML well-formedness: write typography as raw Unicode (—, ©, →, NBSP); escape XML reserved chars as &amp; &lt; &gt; &quot; &apos; — never use HTML named entities like &nbsp; &mdash; &copy;
+    2. viewBox issues: root viewBox is the canvas authority (see references/canvas-formats.md)
+    3. Paint recommendation: generated SVG prefers uppercase #RRGGBB plus channel-specific opacity; compatible alternatives remain non-blocking
+    4. foreignObject: Use <text> + <tspan> for manual line breaks
+  [REPORT] JSON quality report exported: projects\bachelor_C_ppt169_20261101\validation\svg_quality_report.json
+=== 2026-11-01T01:59:22.510Z END run=38e6130692e6 elapsed_ms=2203 output_lines=50 retained=22 omitted=28 ===
+
+=== 2026-11-01T02:03:38.254Z PYTHON run=55cfada866cd ===
+cwd: C:\Users\alone\OneDrive\Desktop\tools
+argv: ["C:\\Program Files\\Python311\\python.exe", "C:\\Users\\alone\\OneDrive\\Desktop\\tools\\ppt-master\\skills\\ppt-master\\scripts\\svg_quality_checker.py", "projects\\bachelor_C_ppt169_20261101", "--canonical-authoring", "--stage", "final", "--json"]
+stdout:
+  [ERROR] 01_cover.svg - Failed
+     viewBox: 0 0 1280 720
+     [ERROR] Detected 4 visible root-level <g> module(s) without explicit data-pptx-bounds (<g id="header-group">; <g id="title-group">; <g id="cards-group">; +1 more); every final-page/template root <g> other than a compact authored-preset atom declares its root-coordinate layout subcanvas even when it also carries native coordinates
+     [ERROR] <rect> with data-pptx-role requires a stable id
+     [ERROR] <rect> with data-pptx-role requires a stable id
+     [ERROR] <rect> with data-pptx-role requires a stable id
+     [ERROR] <rect> with data-pptx-role requires a stable id
+     [ERROR] spec_lock typography-size recurrence: undeclared font-size 18 (98 occurrences), 20 (130 occurrences), 22 (11 occurrences) exceeds the sparse-display limit of 2 occurrences. Structural text must return to its declared role band; a genuinely recurring display treatment needs a justified named role in the Design Spec and spec_lock.
+     [WARN] Noncanonical compact authoring: Visible text requires one direct root font-family default; semantic groups and text elements keep only real overrides (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+  [ERROR] 02_baseline.svg - Failed
+     viewBox: 0 0 1280 720
+     [ERROR] Detected 3 visible root-level <g> module(s) without explicit data-pptx-bounds (<g id="header-group">; <g id="left-card-group">; <g id="right-card-group">); every final-page/template root <g> other than a compact authored-preset atom declares its root-coordinate layout subcanvas even when it also carries native coordinates
+     [ERROR] <rect> with data-pptx-role requires a stable id
+     [ERROR] <rect> with data-pptx-role requires a stable id
+     [ERROR] spec_lock typography-size recurrence: undeclared font-size 18 (98 occurrences), 20 (130 occurrences), 22 (11 occurrences) exceeds the sparse-display limit of 2 occurrences. Structural text must return to its declared role band; a genuinely recurring display treatment needs a justified named role in the Design Spec and spec_lock.
+     [WARN] Noncanonical compact authoring: Visible text requires one direct root font-family default; semantic groups and text elements keep only real overrides (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] unknown data-pptx-page-role='comparison'
+  [ERROR] 03_matrix.svg - Failed
+     viewBox: 0 0 1280 720
+     [ERROR] Detected 3 visible root-level <g> module(s) without explicit data-pptx-bounds (<g id="header-group">; <g id="fixed-conditions-group">; <g id="matrix-card-group">); every final-page/template root <g> other than a compact authored-preset atom declares its root-coordinate layout subcanvas even when it also carries native coordinates
+     [ERROR] <rect> with data-pptx-role requires a stable id
+     [ERROR] <rect> with data-pptx-role requires a stable id
+     [ERROR] spec_lock typography-size recurrence: undeclared font-size 18 (98 occurrences), 20 (130 occurrences), 22 (11 occurrences) exceeds the sparse-display limit of 2 occurrences. Structural text must return to its declared role band; a genuinely recurring display treatment needs a justified named role in the Design Spec and spec_lock.
+     [WARN] Noncanonical compact authoring: Visible text requires one direct root font-family default; semantic groups and text elements keep only real overrides (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (7 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): g[15]:font-size None -> '20'; text[16]:font-size '20' -> None; text[17]:font-size '20' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] unknown data-pptx-page-role='process'
+  [ERROR] 04_characterization.svg - Failed
+     viewBox: 0 0 1280 720
+     [ERROR] Detected 3 visible root-level <g> module(s) without explicit data-pptx-bounds (<g id="header-group">; <g id="cards-group">; <g id="bottom-banner-group">); every final-page/template root <g> other than a compact authored-preset atom declares its root-coordinate layout subcanvas even when it also carries native coordinates
+     [ERROR] <text> (x=15, y=315; text='验证放电快速凝固过程是否完整保持非晶结构…') exceeds the root viewBox on the horizontal axis: content (665.0, 444.7)-(1349.0, 466.3), canvas (0.0, 0.0)-(1280.0, 720.0), overflow horizontal 5.4%, vertical 0.0%; move or reflow the text until its estimated bounds stay on-page; ≈18.0 px per CJK char at 18px without headroom; ≈71 chars fit in 1280 px
+     [ERROR] <text> (x=15, y=315; text='闭环检验放电制粉过程是否引发铁元素严重氧…') exceeds the root viewBox on the horizontal axis: content (960.0, 444.7)-(1626.0, 466.3), canvas (0.0, 0.0)-(1280.0, 720.0), overflow horizontal 27.0%, vertical 0.0%; move or reflow the text until its estimated bounds stay on-page; ≈18.0 px per CJK char at 18px without headroom; ≈71 chars fit in 1280 px
+     [ERROR] <rect> with data-pptx-role requires a stable id
+     [ERROR] <rect> with data-pptx-role requires a stable id
+     [ERROR] spec_lock typography-size recurrence: undeclared font-size 18 (98 occurrences), 20 (130 occurrences) exceeds the sparse-display limit of 2 occurrences. Structural text must return to its declared role band; a genuinely recurring display treatment needs a justified named role in the Design Spec and spec_lock.
+     [WARN] Noncanonical compact authoring: Visible text requires one direct root font-family default; semantic groups and text elements keep only real overrides (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] unknown data-pptx-page-role='process'
+  [ERROR] 05_stop_criteria.svg - Failed
+     viewBox: 0 0 1280 720
+     [ERROR] Detected 3 visible root-level <g> module(s) without explicit data-pptx-bounds (<g id="header-group">; <g id="left-card-group">; <g id="right-card-group">); every final-page/template root <g> other than a compact authored-preset atom declares its root-coordinate layout subcanvas even when it also carries native coordinates
+     [ERROR] <rect> with data-pptx-role requires a stable id
+     [ERROR] <rect> with data-pptx-role requires a stable id
+     [ERROR] spec_lock typography-size recurrence: undeclared font-size 18 (98 occurrences), 20 (130 occurrences), 22 (11 occurrences) exceeds the sparse-display limit of 2 occurrences. Structural text must return to its declared role band; a genuinely recurring display treatment needs a justified named role in the Design Spec and spec_lock.
+     [WARN] Noncanonical compact authoring: Visible text requires one direct root font-family default; semantic groups and text elements keep only real overrides (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] unknown data-pptx-page-role='explanation'
+  [ERROR] 06_roadmap.svg - Failed
+     viewBox: 0 0 1280 720
+     [ERROR] Detected 3 visible root-level <g> module(s) without explicit data-pptx-bounds (<g id="header-group">; <g id="timeline-group">; <g id="risk-table-group">); every final-page/template root <g> other than a compact authored-preset atom declares its root-coordinate layout subcanvas even when it also carries native coordinates
+     [ERROR] <rect> with data-pptx-role requires a stable id
+     [ERROR] <rect> with data-pptx-role requires a stable id
+     [ERROR] spec_lock typography-size recurrence: undeclared font-size 18 (98 occurrences), 20 (130 occurrences), 22 (11 occurrences) exceeds the sparse-display limit of 2 occurrences. Structural text must return to its declared role band; a genuinely recurring display treatment needs a justified named role in the Design Spec and spec_lock.
+     [WARN] Noncanonical compact authoring: Visible text requires one direct root font-family default; semantic groups and text elements keep only real overrides (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] unknown data-pptx-page-role='summary'
+  [SUMMARY] Check Summary
+  Total files: 6
+    [OK] Fully passed: 0 (0%)
+    [WARN] With warnings: 0 (0%)
+    [ERROR] With errors: 11 (100%)
+  Provenance categories:
+    blocking: 33         hard findings; gate also requires exit 0
+    introduced: 12       advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 6 | text: 245 | images: 6 | icons: 0
+    Geometry: SVG elements 125 | native presets 0 | page-frame elements 14 | marker uses 0
+    Effects: inline emphasis 7 (pages 3) | gradients 0 (pages 0) | filters 0 (pages 0) | text effects 0 (pages 0)
+    Native objects: charts 0 | tables 0 | formulas 0
+  [REPORT] JSON quality report exported: projects\bachelor_C_ppt169_20261101\validation\svg_quality_report.json
+=== 2026-11-01T02:03:41.265Z END run=55cfada866cd elapsed_ms=3015 output_lines=120 retained=68 omitted=52 ===
+
+=== 2026-11-01T02:07:33.077Z PYTHON run=ca34282c408d ===
+cwd: C:\Users\alone\OneDrive\Desktop\tools
+argv: ["C:\\Program Files\\Python311\\python.exe", "C:\\Users\\alone\\OneDrive\\Desktop\\tools\\ppt-master\\skills\\ppt-master\\scripts\\svg_quality_checker.py", "projects\\bachelor_C_ppt169_20261101", "--canonical-authoring", "--stage", "final", "--json"]
+stdout:
+  [WARN] 01_cover.svg - Passed (with warnings)
+     [WARN] <text> (x=805, y=398; text='不把论文仪器当现有设备，不把70V当放电…') exceeds <g id="cards-group"> data-pptx-bounds on the horizontal axis: content (805.0, 381.0)-(1244.8, 405.0), container (60.0, 230.0)-(1220.0, 540.0), overflow horizontal 2.1%, vertical 0.0% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text; ≈20.0 px per mixed char at 20px incl. headroom; ≈58 chars fit in 1160 px
+     [WARN] <text> (x=805, y=481; text='文献引用100%回查原PDF，绝不编造未…') exceeds <g id="cards-group"> data-pptx-bounds on the horizontal axis: content (805.0, 464.0)-(1232.0, 488.0), container (60.0, 230.0)-(1220.0, 540.0), overflow horizontal 1.0%, vertical 0.0% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text; ≈18.6 px per mixed char at 20px incl. headroom; ≈62 chars fit in 1160 px
+  [ERROR] 02_baseline.svg - Failed
+     viewBox: 0 0 1280 720
+     [ERROR] <text> (x=92, y=228; text='文献工况：商业非晶条带(50mm×30μ…') exceeds <g id="left-card-group"> data-pptx-bounds on the horizontal axis: content (92.0, 212.7)-(712.1, 234.3), container (60.0, 145.0)-(660.0, 685.0), overflow horizontal 8.7%, vertical 0.0% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text; ≈16.8 px per mixed char at 18px incl. headroom; ≈35 chars fit in 600 px
+     [ERROR] <text> (x=80, y=670; text='数据来源：Liu et al., JMP…') exceeds <g id="left-card-group"> data-pptx-bounds on the horizontal axis: content (80.0, 654.7)-(721.7, 676.3), container (60.0, 145.0)-(660.0, 685.0), overflow horizontal 10.3%, vertical 0.0% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text; ≈12.6 px per mixed char at 18px incl. headroom; ≈47 chars fit in 600 px
+     [ERROR] <text> (x=20, y=95; text='● 放电瞬间去离子水击穿电离，间隙维持电…') exceeds <g id="right-card-group"> data-pptx-bounds on the horizontal axis: content (720.0, 279.7)-(1289.8, 301.3), container (680.0, 145.0)-(1220.0, 685.0), overflow horizontal 12.9%, vertical 0.0% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text; ≈18.4 px per mixed char at 18px incl. headroom; ≈29 chars fit in 540 px
+     [ERROR] <text> (x=20, y=65; text='公式：Ep = ∫ U(t) · I(t…') exceeds <g id="right-card-group"> data-pptx-bounds on the horizontal axis: content (720.0, 373.0)-(1288.8, 397.0), container (680.0, 145.0)-(1220.0, 685.0), overflow horizontal 12.7%, vertical 0.0% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text; ≈18.3 px per mixed char at 20px incl. headroom; ≈29 chars fit in 540 px
+     [ERROR] <text> (x=20, y=95; text='● 证实表面富氧且内部/表面均为非晶，但…') exceeds <g id="right-card-group"> data-pptx-bounds on the horizontal axis: content (720.0, 529.7)-(1261.0, 551.3), container (680.0, 145.0)-(1220.0, 685.0), overflow horizontal 7.6%, vertical 0.0% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text; ≈18.7 px per mixed char at 18px incl. headroom; ≈28 chars fit in 540 px
+     [WARN] <text> (x=475, y=26; text='名义最大 D99') exceeds <g id="left-card-group"> data-pptx-bounds on the horizontal axis: content (555.0, 265.0)-(685.7, 289.0), container (60.0, 145.0)-(660.0, 685.0), overflow horizontal 4.3%, vertical 0.0% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text; ≈18.7 px per mixed char at 20px incl. headroom; ≈32 chars fit in 600 px
+     [WARN] <text> (x=95, y=546; text='1. 单脉冲能量与粉体粒径（D50、D9…') exceeds <g id="left-card-group"> data-pptx-bounds on the horizontal axis: content (95.0, 530.7)-(665.2, 552.3), container (60.0, 145.0)-(660.0, 685.0), overflow horizontal 0.9%, vertical 0.0% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text; ≈17.3 px per mixed char at 18px incl. headroom; ≈34 chars fit in 600 px
+     [WARN] <text> (x=95, y=566; text='2. 在2.52 mJ高能量放电工况下，…') exceeds <g id="left-card-group"> data-pptx-bounds on the horizontal axis: content (95.0, 550.7)-(687.5, 572.3), container (60.0, 145.0)-(660.0, 685.0), overflow horizontal 4.6%, vertical 0.0% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text; ≈16.9 px per mixed char at 18px incl. headroom; ≈35 chars fit in 600 px
+     [WARN] <text> (x=20, y=65; text='● 用户记录的70 V仅为实验室直流/高…') exceeds <g id="right-card-group"> data-pptx-bounds on the horizontal axis: content (720.0, 249.7)-(1223.9, 271.3), container (680.0, 145.0)-(1220.0, 685.0), overflow horizontal 0.7%, vertical 0.0% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text; ≈18.0 px per mixed char at 18px incl. headroom; ≈30 chars fit in 540 px
+     [WARN] <text> (x=20, y=95; text='● 必须接入高频差分电压探头与高频电流探…') exceeds <g id="right-card-group"> data-pptx-bounds on the horizontal axis: content (720.0, 404.7)-(1231.4, 426.3), container (680.0, 145.0)-(1220.0, 685.0), overflow horizontal 2.1%, vertical 0.0% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text; ≈18.9 px per mixed char at 18px incl. headroom; ≈28 chars fit in 540 px
+  [ERROR] 04_characterization.svg - Failed
+     viewBox: 0 0 1280 720
+     [ERROR] <text> (x=15, y=315; text='验证放电快速凝固过程是否完整保持非晶结构…') exceeds the root viewBox on the horizontal axis: content (665.0, 444.7)-(1349.0, 466.3), canvas (0.0, 0.0)-(1280.0, 720.0), overflow horizontal 5.4%, vertical 0.0%; move or reflow the text until its estimated bounds stay on-page; ≈18.0 px per CJK char at 18px without headroom; ≈71 chars fit in 1280 px
+     [ERROR] <text> (x=15, y=315; text='闭环检验放电制粉过程是否引发铁元素严重氧…') exceeds the root viewBox on the horizontal axis: content (960.0, 444.7)-(1626.0, 466.3), canvas (0.0, 0.0)-(1280.0, 720.0), overflow horizontal 27.0%, vertical 0.0%; move or reflow the text until its estimated bounds stay on-page; ≈18.0 px per CJK char at 18px without headroom; ≈71 chars fit in 1280 px
+  [ERROR] 05_stop_criteria.svg - Failed
+     viewBox: 0 0 1280 720
+     [ERROR] <text> (x=15, y=52; text='仅允许微调 Si/B 原子比或在 Fe7…') exceeds <g id="right-card-group"> data-pptx-bounds on the horizontal axis: content (695.0, 234.7)-(1265.4, 256.3), container (660.0, 145.0)-(1220.0, 685.0), overflow horizontal 8.1%, vertical 0.0% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text; ≈16.3 px per mixed char at 18px incl. headroom; ≈34 chars fit in 560 px
+     [ERROR] <text> (x=15, y=60; text='坚决以单一商用Fe78Si9B13为唯一…') exceeds <g id="right-card-group"> data-pptx-bounds on the horizontal axis: content (695.0, 624.7)-(1261.7, 646.3), container (660.0, 145.0)-(1220.0, 685.0), overflow horizontal 7.4%, vertical 0.0% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text; ≈16.7 px per mixed char at 18px incl. headroom; ≈33 chars fit in 560 px
+     [WARN] <text> (x=20, y=85; text='● 必须实测获得厚度均匀(25~35 μ…') exceeds <g id="right-card-group"> data-pptx-bounds on the horizontal axis: content (700.0, 344.7)-(1239.0, 366.3), container (660.0, 145.0)-(1220.0, 685.0), overflow horizontal 3.4%, vertical 0.0% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text; ≈16.8 px per mixed char at 18px incl. headroom; ≈33 chars fit in 560 px
+  [OK] 06_roadmap.svg - Passed
+     viewBox: 0 0 1280 720
+  [SUMMARY] Check Summary
+  Total files: 6
+    [OK] Fully passed: 1 (16%)
+    [WARN] With warnings: 2 (33%)
+    [ERROR] With errors: 4 (66%)
+  Provenance categories:
+    blocking: 10         hard findings; gate also requires exit 0
+    introduced: 9        advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 6 | text: 245 | images: 6 | icons: 0
+    Geometry: SVG elements 125 | native presets 0 | page-frame elements 14 | marker uses 0
+    Effects: inline emphasis 7 (pages 3) | gradients 0 (pages 0) | filters 0 (pages 0) | text effects 0 (pages 0)
+  [REPORT] JSON quality report exported: projects\bachelor_C_ppt169_20261101\validation\svg_quality_report.json
+=== 2026-11-01T02:07:35.811Z END run=ca34282c408d elapsed_ms=2734 output_lines=88 retained=41 omitted=47 ===
+
+=== 2026-11-01T02:09:54.851Z PYTHON run=c023d8a1a175 ===
+cwd: C:\Users\alone\OneDrive\Desktop\tools
+argv: ["C:\\Program Files\\Python311\\python.exe", "C:\\Users\\alone\\OneDrive\\Desktop\\tools\\ppt-master\\skills\\ppt-master\\scripts\\svg_quality_checker.py", "projects\\bachelor_C_ppt169_20261101", "--canonical-authoring", "--stage", "final", "--json"]
+stdout:
+  [OK] 01_cover.svg - Passed
+  [WARN] 02_baseline.svg - Passed (with warnings)
+     [WARN] <text> (x=460, y=26; text='名义最大D99') exceeds <g id="left-card-group"> data-pptx-bounds on the horizontal axis: content (540.0, 269.0)-(663.6, 293.0), container (60.0, 145.0)-(660.0, 685.0), overflow horizontal 0.6%, vertical 0.0% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text; ≈17.7 px per mixed char at 20px incl. headroom; ≈33 chars fit in 600 px
+  [WARN] 03_matrix.svg - Passed (with warnings)
+     [WARN] Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (7 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): g[15]:font-size None -> '20'; text[16]:font-size '20' -> None; text[17]:font-size '20' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+  [SUMMARY] Check Summary
+  Total files: 6
+    [OK] Fully passed: 4 (66%)
+    [WARN] With warnings: 2 (33%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 2        advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 6 | text: 252 | images: 6 | icons: 0
+    Geometry: SVG elements 125 | native presets 0 | page-frame elements 14 | marker uses 0
+  [REPORT] JSON quality report exported: projects\bachelor_C_ppt169_20261101\validation\svg_quality_report.json
+=== 2026-11-01T02:09:57.756Z END run=c023d8a1a175 elapsed_ms=2906 output_lines=65 retained=19 omitted=46 ===
+
+=== 2026-11-01T02:10:19.728Z PYTHON run=5e6cf61eb84f ===
+cwd: C:\Users\alone\OneDrive\Desktop\tools
+argv: ["C:\\Program Files\\Python311\\python.exe", "C:\\Users\\alone\\OneDrive\\Desktop\\tools\\ppt-master\\skills\\ppt-master\\scripts\\svg_quality_checker.py", "projects\\bachelor_C_ppt169_20261101", "--canonical-authoring", "--stage", "final", "--json"]
+stdout:
+  [OK] 01_cover.svg - Passed
+  [WARN] 03_matrix.svg - Passed (with warnings)
+     [WARN] Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (7 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): g[15]:font-size None -> '20'; text[16]:font-size '20' -> None; text[17]:font-size '20' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+  [SUMMARY] Check Summary
+  Total files: 6
+    [OK] Fully passed: 5 (83%)
+    [WARN] With warnings: 1 (16%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 1        advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 6 | text: 252 | images: 6 | icons: 0
+    Geometry: SVG elements 125 | native presets 0 | page-frame elements 14 | marker uses 0
+  [REPORT] JSON quality report exported: projects\bachelor_C_ppt169_20261101\validation\svg_quality_report.json
+=== 2026-11-01T02:10:23.561Z END run=5e6cf61eb84f elapsed_ms=3827 output_lines=64 retained=17 omitted=47 ===
+
+=== 2026-11-01T02:10:36.852Z PYTHON run=e2e6ddc1175e ===
+cwd: C:\Users\alone\OneDrive\Desktop\tools
+argv: ["C:\\Program Files\\Python311\\python.exe", "C:\\Users\\alone\\OneDrive\\Desktop\\tools\\ppt-master\\skills\\ppt-master\\scripts\\svg_to_pptx.py", "projects/bachelor_C_ppt169_20261101"]
+stdout:
+  [Done] Saved: projects\bachelor_C_ppt169_20261101\exports\bachelor_C_20261101_101039.pptx
+    [POSTFLIGHT] status=passed-with-warnings quality_gate=passed slides=6 warning_categories=1
+    [POSTFLIGHT][WARNING] quality_introduced_warnings=1
+    [PPTX] projects\bachelor_C_ppt169_20261101\exports\bachelor_C_20261101_101039.pptx
+    [REPORT] projects\bachelor_C_ppt169_20261101\validation\bachelor_C_20261101_101039.report.json
+=== 2026-11-01T02:10:41.067Z END run=e2e6ddc1175e elapsed_ms=4219 output_lines=35 retained=5 omitted=30 ===

@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" lang="zh-CN" font-family="'Microsoft YaHei', Arial, sans-serif">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <!-- Header Section -->
+  <g id="Header">
+    <text x="60" y="46" font-size="18" font-weight="bold" fill="#0352A4" letter-spacing="1.5">03 / 直接实验对照 · DIRECT BENCHMARK 3</text>
+    <text x="60" y="82" font-size="30" font-weight="bold" fill="#0F172A">直接实验对照 3：严格同工艺磁粉芯高频损耗深度测评</text>
+    <image href="../images/buaa_logo.png" x="1050" y="32" width="160" height="36" preserveAspectRatio="xMidYMid meet"/>
+    <line x1="60" y1="104" x2="1220" y2="104" stroke="#CBD5E1" stroke-width="1.5"/>
+  </g>
+
+  <!-- Condition Banner -->
+  <g transform="translate(60 125)">
+    <rect width="1160" height="50" rx="6" fill="#EFF6FF" stroke="#3B82F6" stroke-width="1.5"/>
+    <text x="20" y="32" font-size="20" font-weight="bold" fill="#1E40AF">严格同工艺标准流程：</text>
+    <text x="240" y="32" font-size="20" fill="#1E3A8A">99 wt.%微粉 + 1 wt.%酚醛树脂，800 MPa 冷压，N2 气氛 423 K/1h + 673 K/1h 退火 (环形粉芯) [F006]</text>
+  </g>
+
+  <!-- 3 Performance Cards in a Row -->
+  <!-- Card 1: FeSiB -->
+  <g transform="translate(60 190)">
+    <rect width="360" height="385" rx="8" fill="#F8FAFC" stroke="#0352A4" stroke-width="2"/>
+    <rect width="360" height="46" rx="8" fill="#0352A4"/>
+    <rect y="34" width="360" height="12" fill="#0352A4"/>
+    <text x="18" y="30" font-size="20" font-weight="bold" fill="#FFFFFF">FeSiB-SS (完全非晶粉芯)</text>
+
+    <g transform="translate(18 64)">
+      <text x="0" y="24" font-size="20" font-weight="bold" fill="#0352A4">1. 1 kHz 有效磁导率：</text>
+      <text x="0" y="52" font-size="24" font-weight="bold" fill="#0F172A">μe = 28.2</text>
+      <text x="0" y="80" font-size="18" fill="#64748B">(含树脂与微气孔真实粉芯)</text>
+
+      <line x1="0" y1="102" x2="324" y2="102" stroke="#E2E8F0" stroke-width="1"/>
+
+      <text x="0" y="132" font-size="20" font-weight="bold" fill="#0352A4">2. 100 kHz / 50 mT 体积损耗：</text>
+      <text x="0" y="164" font-size="26" font-weight="bold" fill="#059669">Pcv = 59.1 mW/cm³</text>
+      <text x="0" y="194" font-size="18" fill="#059669">(等价为 59.1 kW/m³)</text>
+
+      <line x1="0" y1="216" x2="324" y2="216" stroke="#E2E8F0" stroke-width="1"/>
+
+      <text x="0" y="246" font-size="20" font-weight="bold" fill="#0F172A">性能评定：</text>
+      <text x="0" y="274" font-size="20" font-weight="bold" fill="#059669">【同流程损耗最低 · 最优表现】</text>
+      <text x="0" y="302" font-size="18" fill="#334155">单相均质非晶结构磁滞阻力小</text>
+    </g>
+  </g>
+
+  <!-- Card 2: FeSiBCuNb -->
+  <g transform="translate(460 190)">
+    <rect width="360" height="385" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+    <rect width="360" height="46" rx="8" fill="#1E293B"/>
+    <rect y="34" width="360" height="12" fill="#1E293B"/>
+    <text x="18" y="30" font-size="20" font-weight="bold" fill="#FFFFFF">FeSiBCuNb-SS (非晶前驱粉芯)</text>
+
+    <g transform="translate(18 64)">
+      <text x="0" y="24" font-size="20" font-weight="bold" fill="#1E293B">1. 1 kHz 有效磁导率：</text>
+      <text x="0" y="52" font-size="24" font-weight="bold" fill="#0F172A">μe = 28.5</text>
+      <text x="0" y="80" font-size="18" fill="#64748B">(与 FeSiB 处于同一水准)</text>
+
+      <line x1="0" y1="102" x2="324" y2="102" stroke="#E2E8F0" stroke-width="1"/>
+
+      <text x="0" y="132" font-size="20" font-weight="bold" fill="#1E293B">2. 100 kHz / 50 mT 体积损耗：</text>
+      <text x="0" y="164" font-size="26" font-weight="bold" fill="#DC2626">Pcv = 70.1 mW/cm³</text>
+      <text x="0" y="194" font-size="18" fill="#DC2626">(相比 FeSiB 损耗高出 18.6%)</text>
+
+      <line x1="0" y1="216" x2="324" y2="216" stroke="#E2E8F0" stroke-width="1"/>
+
+      <text x="0" y="246" font-size="20" font-weight="bold" fill="#0F172A">机理辨析：</text>
+      <text x="0" y="274" font-size="20" font-weight="bold" fill="#DC2626">【未退火态添加 Nb/Cu 无增益】</text>
+      <text x="0" y="302" font-size="18" fill="#334155">未析晶前溶质原子加剧畴壁钉扎</text>
+    </g>
+  </g>
+
+  <!-- Card 3: Crystalline FeSi -->
+  <g transform="translate(860 190)">
+    <rect width="360" height="385" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+    <rect width="360" height="46" rx="8" fill="#64748B"/>
+    <rect y="34" width="360" height="12" fill="#64748B"/>
+    <text x="18" y="30" font-size="20" font-weight="bold" fill="#FFFFFF">FeSi-SS (晶态对比组)</text>
+
+    <g transform="translate(18 64)">
+      <text x="0" y="24" font-size="20" font-weight="bold" fill="#64748B">1. 1 kHz 有效磁导率：</text>
+      <text x="0" y="52" font-size="22" fill="#64748B">文献未标实测值</text>
+      <text x="0" y="80" font-size="18" fill="#64748B">(作为粗晶对照组)</text>
+
+      <line x1="0" y1="102" x2="324" y2="102" stroke="#E2E8F0" stroke-width="1"/>
+
+      <text x="0" y="132" font-size="20" font-weight="bold" fill="#64748B">2. 100 kHz / 50 mT 体积损耗：</text>
+      <text x="0" y="164" font-size="26" font-weight="bold" fill="#475569">Pcv = 122.6 mW/cm³</text>
+      <text x="0" y="194" font-size="18" fill="#475569">(损耗约为 FeSiB 的 2.07 倍)</text>
+
+      <line x1="0" y1="216" x2="324" y2="216" stroke="#E2E8F0" stroke-width="1"/>
+
+      <text x="0" y="246" font-size="20" font-weight="bold" fill="#0F172A">反向对照意义：</text>
+      <text x="0" y="274" font-size="20" font-weight="bold" fill="#0F172A">【晶态磁滞损耗极其显著】</text>
+      <text x="0" y="302" font-size="18" fill="#334155">充分证明保持非晶态的决定性价值</text>
+    </g>
+  </g>
+
+  <!-- Bottom Takeaway -->
+  <g transform="translate(60 595)">
+    <rect width="1160" height="75" rx="6" fill="#EFF6FF" stroke="#3B82F6" stroke-width="1.5"/>
+    <text x="24" y="32" font-size="20" font-weight="bold" fill="#1E40AF">对照结论 3：</text>
+    <text x="170" y="32" font-size="20" fill="#1E3A8A">直接同工艺实测打破了“纳米晶前驱体粉芯性能必定优于非晶”的假想；</text>
+    <text x="24" y="58" font-size="18" fill="#1E3A8A">在常规中温固化条件下，Fe78Si9B13 具有无可争议的高频低损耗优势，为选型提供了最硬核的实验支持。</text>
+  </g>
+</svg>

@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="1280" height="8" fill="#0352A4"/>
+  
+  <!-- Header & Logo -->
+  <text x="60" y="52" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4" letter-spacing="1">候选稿 H1-11 · 总结收官与阶段规划</text>
+  <text x="60" y="90" font-size="28" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0F172A">选型论证全景总结收官与本科实施里程碑规划</text>
+  <line x1="60" y1="108" x2="1220" y2="108" stroke="#CBD5E1" stroke-width="1.5"/>
+  <image href="../images/buaa_logo.png" x="1060" y="28" width="160" height="36" preserveAspectRatio="xMidYMid meet"/>
+
+  <!-- Top: Core Conclusion Synthesis Card -->
+  <g transform="translate(60, 126)">
+    <rect width="1160" height="235" rx="6" fill="#F8FAFC" stroke="#0352A4" stroke-width="2"/>
+    <rect width="10" height="235" fill="#0352A4"/>
+    <text x="28" y="36" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4">材料选型终审决断：三大不可动摇的学术与工程基石</text>
+
+    <g transform="translate(28, 56)">
+      <text x="0" y="24" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#059669">① 基线材料不可动摇：</text>
+      <text x="210" y="24" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" fill="#0F172A">以商业成熟的 <tspan font-weight="bold" fill="#0352A4">Fe78Si9B13 (1K101)</tspan> 薄带作为毕业设计唯一优先基线，确保工艺变量纯净与实验可复现。</text>
+
+      <text x="0" y="68" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#059669">② 数据真相不可妥协：</text>
+      <text x="210" y="68" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" fill="#0F172A">区分带材与粉芯，恪守JMPT实测59.1 vs 70.1 mW/cm³，不跨工况拼接。</text>
+
+      <text x="0" y="112" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#059669">③ 升级条件透明严谨：</text>
+      <text x="210" y="112" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" fill="#0F172A">Cu-Nb体系需高纯气氛退火设备准入；高Fe体系需秒级超快退火装备准入。装备不具备前绝不盲目开工。</text>
+
+      <text x="0" y="156" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#64748B">学术原则：坚持“实事求是、数据溯源、变量解耦、安全闭环”，为本科答辩提供最扎实严密的实验证据体系。</text>
+    </g>
+  </g>
+
+  <!-- Bottom: 4 Milestone Cards (Horizontal Sequence) -->
+  <g transform="translate(60, 385)">
+    <text x="0" y="24" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0F172A">毕业设计四阶段实施里程碑与时间表 (拟定方案)</text>
+
+    <!-- M1 -->
+    <g transform="translate(0, 42)">
+      <rect width="275" height="210" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+      <rect width="275" height="38" rx="6" fill="#EBF3FB"/>
+      <text x="12" y="26" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4">M1: 装置搭设与回路标定</text>
+      <text x="12" y="65" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0F172A">时间：第 1~3 周</text>
+      <text x="12" y="98" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 现有70V电源回路调试；</text>
+      <text x="12" y="128" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 示波器标定放电单脉冲能量；</text>
+      <text x="12" y="158" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 条带送料机构稳定性测试。</text>
+      <text x="12" y="192" font-size="16" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#059669">产出：放电参数测量台</text>
+    </g>
+
+    <!-- M2 -->
+    <g transform="translate(295, 42)">
+      <rect width="275" height="210" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+      <rect width="275" height="38" rx="6" fill="#EBF3FB"/>
+      <text x="12" y="26" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4">M2: FeSiB单因素制粉实验</text>
+      <text x="12" y="65" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0F172A">时间：第 4~7 周</text>
+      <text x="12" y="98" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 固定1K101薄带纯水放电；</text>
+      <text x="12" y="128" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 改变电容与电压梯度制粉；</text>
+      <text x="12" y="158" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 收集洗涤与防氧化干燥。</text>
+      <text x="12" y="192" font-size="16" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#059669">产出：多梯度非晶粉末样品</text>
+    </g>
+
+    <!-- M3 -->
+    <g transform="translate(590, 42)">
+      <rect width="275" height="210" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+      <rect width="275" height="38" rx="6" fill="#EBF3FB"/>
+      <text x="12" y="26" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4">M3: 多维物性表征闭环</text>
+      <text x="12" y="65" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0F172A">时间：第 8~11 周</text>
+      <text x="12" y="98" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• SEM微观形貌与粒径统计；</text>
+      <text x="12" y="128" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• XRD/DSC相结构与特征温度；</text>
+      <text x="12" y="158" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• VSM室温饱和磁化强度测试。</text>
+      <text x="12" y="192" font-size="16" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#059669">产出：完整物性实测数据集</text>
+    </g>
+
+    <!-- M4 -->
+    <g transform="translate(885, 42)">
+      <rect width="275" height="210" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+      <rect width="275" height="38" rx="6" fill="#EBF3FB"/>
+      <text x="12" y="26" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4">M4: 机理提炼与论文撰写</text>
+      <text x="12" y="65" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0F172A">时间：第 12~14 周</text>
+      <text x="12" y="98" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 建立能量-粒径物理控制模型；</text>
+      <text x="12" y="128" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 对比文献核验数据撰写成文；</text>
+      <text x="12" y="158" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 准备毕业答辩演示材料。</text>
+      <text x="12" y="192" font-size="16" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#059669">产出：高质量本科毕业论文</text>
+    </g>
+  </g>
+
+  <!-- Footer Info -->
+  <text x="60" y="680" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#64748B">北京航空航天大学 本科毕业设计材料选型论证 · 批次H候选稿</text>
+  <text x="1160" y="680" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4">第 11 页</text>
+</svg>

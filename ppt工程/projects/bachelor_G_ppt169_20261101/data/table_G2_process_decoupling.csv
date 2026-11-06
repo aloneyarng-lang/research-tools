@@ -1,0 +1,5 @@
+quadrant_id,domain_name,control_parameters,isolation_principle,undergraduate_protocol,key_risk_boundary
+Quadrant_I,电气参数域,储能电容C / 充电电压V / 脉冲频率f,一次仅改变一个电学量并用示波器实测波形,单脉冲能量E=积分u(t)i(t)dt,严禁将电源开路峰值70V等同放电电压
+Quadrant_II,介质与环境域,去离子水电导率 / 冲刷流速 / 液体温度,固定采用去离子水作为唯一制粉介质,水质电导率控制在5 uS/cm以下,严禁在普通实验室采用易燃烃类煤油介质
+Quadrant_III,机械进给域,条带步进速度 / 石墨轮转速 / 动态间隙,条带送进与旋转电极独立驱动解耦控制,石墨轮维持30-60 rpm低速平稳旋转,防止极间机械碰撞短路或拉弧脱开
+Quadrant_IV,粉体后处理域,沉降时间 / 离心分级 / 真空干燥温度,后处理工序标准化并记录各级产率比例,真空干燥温度<=60℃防止粉体氧化,微细粉末干燥过程避免直接接触空气防自燃

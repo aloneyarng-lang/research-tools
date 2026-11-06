@@ -1,0 +1,45 @@
+# Environment Error Diagnostic & Codex Handover Protocol
+Date: 2026-11-01
+Batch: D (Alloy System Comparison & Element Adaptation Candidates)
+
+## 1. Observed Environment Failure in Shared Virtual Environment
+Target interpreter: C:\Users\alone\OneDrive\Desktop\tools\ppt工程\ppt-master\.venv\Scripts\python.exe
+
+Error Trace when importing ctypes / PIL / svg_to_pptx:
+```
+Traceback (most recent call last):
+  File "c:\Users\alone\OneDrive\Desktop\tools\ppt工程\ppt-master\skills\ppt-master\scripts\svg_to_pptx.py", line 25, in <module>
+    from svg_to_pptx import main
+  File "C:\Users\alone\OneDrive\Desktop\tools\ppt工程\ppt-master\skills\ppt-master\scripts\svg_to_pptx\__init__.py", line 23, in __getattr__
+    from .pptx_package.cli import main
+  File "C:\Users\alone\OneDrive\Desktop\tools\ppt工程\ppt-master\skills\ppt-master\scripts\svg_to_pptx\pptx_package\cli.py", line 87, in <module>
+    from .builder import RoundtripSlidePatch, create_pptx_with_native_svg
+  File "C:\Users\alone\OneDrive\Desktop\tools\ppt工程\ppt-master\skills\ppt-master\scripts\svg_to_pptx\pptx_package\builder.py", line 27, in <module>
+    from pptx import Presentation
+  File "C:\Users\alone\OneDrive\Desktop\tools\ppt工程\ppt-master\.venv\Lib\site-packages\pptx\__init__.py", line 9, in <module>
+    from pptx.api import Presentation
+  File "C:\Users\alone\OneDrive\Desktop\tools\ppt工程\ppt-master\.venv\Lib\site-packages\pptx\api.py", line 14, in <module>
+    from pptx.package import Package
+  File "C:\Users\alone\OneDrive\Desktop\tools\ppt工程\ppt-master\.venv\Lib\site-packages\pptx\parts\image.py", line 10, in <module>
+    from PIL import Image as PIL_Image
+  File "C:\Users\alone\OneDrive\Desktop\tools\ppt工程\ppt-master\.venv\Lib\site-packages\PIL\Image.py", line 94, in <module>
+    from . import _imaging as core
+ImportError: DLL load failed while importing _imaging: 出现了内部错误。
+```
+
+Root Cause Analysis:
+`C:\Program Files\Python311\Lib\ctypes\__init__.py` fails to load `_ctypes.pyd` on the host system:
+`ImportError: DLL load failed while importing _ctypes: 动态链接库(DLL)初始化失败。`
+
+## 2. User Directive & Strict Constraint Compliance
+- User mandate: "环境报错不要改共享venv，先保留SVG，交Codex统一导出；Codex刚成功测试指定venv的PIL13.0.0。不要恢复旧自动化。"
+- No modifications have been made to `ppt-master\.venv`.
+- No conflicting package installations were executed.
+
+## 3. Candidate Batch D Deliverables Provided
+- Pure, self-contained SVG files (with embedded BUAA logo in base64 data URI).
+- High-resolution 150 DPI PNG previews for every slide.
+- Full vector PDF compilations for Deck D1 and Deck D2.
+- Native OOXML PPTX presentations with editable text and shapes.
+- Complete data CSVs, source facts references, and slide notes.
+- Handover ready for Codex inspection, screening, and 10-slide master deck synthesis.

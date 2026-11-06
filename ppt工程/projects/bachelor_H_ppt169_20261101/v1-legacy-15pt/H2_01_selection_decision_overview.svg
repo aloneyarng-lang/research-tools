@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="1280" height="8" fill="#0352A4"/>
+  
+  <!-- Header & Logo -->
+  <text x="60" y="52" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4" letter-spacing="1">候选稿 H2-01 · 选型判决总览</text>
+  <text x="60" y="90" font-size="28" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0F172A">铁基条带放电制粉体系选型判决总览与依据溯源</text>
+  <line x1="60" y1="108" x2="1220" y2="108" stroke="#CBD5E1" stroke-width="1.5"/>
+  <image href="../images/buaa_logo.png" x="1060" y="28" width="160" height="36" preserveAspectRatio="xMidYMid meet"/>
+
+  <!-- Left: Executive Decision Card -->
+  <g transform="translate(60, 126)">
+    <rect width="565" height="510" rx="6" fill="#F8FAFC" stroke="#0352A4" stroke-width="2"/>
+    <rect width="565" height="42" rx="6" fill="#0352A4"/>
+    <text x="20" y="28" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#FFFFFF">毕设材料选型裁决结论 (Decision Verdict)</text>
+
+    <g transform="translate(24, 60)">
+      <rect width="517" height="100" rx="4" fill="#FFFFFF" stroke="#0352A4" stroke-width="1.5"/>
+      <text x="16" y="32" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4">推荐材料：Fe78Si9B13 (商用牌号 1K101)</text>
+      <text x="16" y="65" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#0F172A">定位：<tspan font-weight="bold" fill="#059669">本科毕设唯一优先主线基准材料</tspan></text>
+      <text x="16" y="88" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#64748B">核心任务：解耦放电电参数，打通制粉-组织-磁性闭环</text>
+
+      <rect y="115" width="517" height="100" rx="4" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+      <text x="16" y="32" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#334155">进阶材料：Fe73.5Si13.5B9Cu1Nb3 (1K107)</text>
+      <text x="16" y="65" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#0F172A">定位：<tspan font-weight="bold" fill="#0352A4">可选平行实验对照组 (非晶前驱体态)</tspan></text>
+      <text x="16" y="88" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#64748B">核心任务：验证同工艺下Cu/Nb非晶粉末损耗差异 (70.1 vs 59.1)</text>
+
+      <rect y="230" width="517" height="100" rx="4" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+      <text x="16" y="32" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#64748B">前沿材料：Fe-Si-B-P-Cu / Fe-B-Si-P-C (高Fe系)</text>
+      <text x="16" y="65" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#0F172A">定位：<tspan font-weight="bold" fill="#DC2626">暂不立项实施 · 毕业论文科学展望</tspan></text>
+      <text x="16" y="88" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#64748B">核心任务：分析高Bs材料对秒级快退火装备的严苛依赖</text>
+
+      <rect y="345" width="517" height="85" rx="4" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1"/>
+      <text x="16" y="30" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#B91C1C">裁决准则：</text>
+      <text x="16" y="58" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#7F1D1D">确保本科有限时间内100%产出真实验数据，杜绝未知变数。</text>
+    </g>
+  </g>
+
+  <!-- Right: Provenance & Foundation Tracking -->
+  <g transform="translate(655, 126)">
+    <rect width="565" height="510" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+    <rect width="565" height="42" rx="6" fill="#EBF3FB"/>
+    <text x="20" y="28" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4">权威实证溯源与科学论证基石</text>
+
+    <g transform="translate(24, 60)">
+      <text x="0" y="24" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0F172A">1. GB/T 15019-2017 国家标准</text>
+      <text x="0" y="54" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 规范明确 1K101 成分区间及 Bs 1.56 T，供应链极为可靠；</text>
+      <text x="0" y="80" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 商业现货薄带厚度 ~30 μm，公差极小，保障放电电极稳定。</text>
+
+      <line x1="0" y1="105" x2="517" y2="105" stroke="#CBD5E1" stroke-width="1"/>
+
+      <text x="0" y="135" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0F172A">2. Liu et al., JMPT 333 (2024) 118610 [S1]</text>
+      <text x="0" y="165" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 实验条件：薄带正极+旋转石墨负极+纯水，四档能量可控；</text>
+      <text x="0" y="191" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 实测数据：D50 3.9~5.9 μm，粉芯损耗 59.1 vs 70.1 mW/cm³；</text>
+      <text x="0" y="217" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 证实：放电微粉 100% 保持非晶相，表面原位生成富氧层。</text>
+
+      <line x1="0" y1="242" x2="517" y2="242" stroke="#CBD5E1" stroke-width="1"/>
+
+      <text x="0" y="272" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0F172A">3. Yoshizawa 1990 &amp; Kubota 2011 &amp; Li 2021 [S3-S5]</text>
+      <text x="0" y="302" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 澄清机制：FINEMET必须依靠退火析晶才能显现纳米晶性能；</text>
+      <text x="0" y="328" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 破除误区：高Fe系ΔTx>130℃非退火窗口，需秒级快退火装置；</text>
+      <text x="0" y="354" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 确立边界：本科严禁在缺乏热处理装备时跃进到高Fe合金。</text>
+
+      <rect y="380" width="517" height="50" rx="4" fill="#FFFFFF" stroke="#0352A4" stroke-width="1"/>
+      <text x="12" y="32" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4">全篇核验遵旨：事实库 F001-F015 100% 逐条对齐，无虚构数据。</text>
+    </g>
+  </g>
+
+  <!-- Footer Info -->
+  <text x="60" y="680" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#64748B">北京航空航天大学 本科毕业设计材料选型论证 · 批次H候选稿</text>
+  <text x="1160" y="680" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4">第 12 页</text>
+</svg>

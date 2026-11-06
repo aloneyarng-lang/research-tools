@@ -1,0 +1,132 @@
+
+=== 2026-10-30T14:06:32.265Z NOTE id=3a9d3def9b19 ===
+Project initialized: profile=quick; canvas=ppt169; path=C:\Users\alone\OneDrive\Desktop\tools\projects\fe-soft-magnetic-master-report_ppt169_20261030
+
+=== 2026-10-30T14:06:38.067Z PYTHON run=3c64dbb70b1f ===
+cwd: C:\Users\alone\OneDrive\Desktop\tools
+argv: ["C:\\Program Files\\Python311\\python.exe", "C:\\Users\\alone\\OneDrive\\Desktop\\tools\\ppt-master\\skills\\ppt-master\\scripts\\apply_template.py", "projects\\fe-soft-magnetic-master-report_ppt169_20261030", "--root", "C:\\Users\\alone\\OneDrive\\Desktop\\tools\\ppt-master\\skills\\ppt-master\\templates\\styles\\reference-research-blue"]
+stdout:
+  [OK] installed 1 file(s) into C:\Users\alone\OneDrive\Desktop\tools\projects\fe-soft-magnetic-master-report_ppt169_20261030
+=== 2026-10-30T14:06:41.046Z END run=3c64dbb70b1f elapsed_ms=2983 output_lines=4 retained=1 omitted=3 ===
+
+=== 2026-10-30T14:13:43.181Z PYTHON run=87c9a4292973 ===
+cwd: C:\Users\alone\OneDrive\Desktop\tools
+argv: ["C:\\Program Files\\Python311\\python.exe", "C:\\Users\\alone\\OneDrive\\Desktop\\tools\\ppt-master\\skills\\ppt-master\\scripts\\compact_svg_styles.py", "projects\\fe-soft-magnetic-master-report_ppt169_20261030\\svg_output", "--inplace"]
+=== 2026-10-30T14:13:43.516Z END run=87c9a4292973 elapsed_ms=344 output_lines=1 retained=0 omitted=1 ===
+
+=== 2026-10-30T14:13:49.105Z PYTHON run=c3f684d8b472 ===
+cwd: C:\Users\alone\OneDrive\Desktop\tools
+argv: ["C:\\Program Files\\Python311\\python.exe", "C:\\Users\\alone\\OneDrive\\Desktop\\tools\\ppt-master\\skills\\ppt-master\\scripts\\compact_svg_coordinates.py", "projects\\fe-soft-magnetic-master-report_ppt169_20261030\\svg_output", "--inplace", "--keep-native-frames"]
+=== 2026-10-30T14:13:49.140Z END run=c3f684d8b472 elapsed_ms=47 output_lines=15 retained=0 omitted=15 ===
+
+=== 2026-10-30T14:13:54.607Z PYTHON run=e114d397869a ===
+cwd: C:\Users\alone\OneDrive\Desktop\tools
+argv: ["C:\\Program Files\\Python311\\python.exe", "C:\\Users\\alone\\OneDrive\\Desktop\\tools\\ppt-master\\skills\\ppt-master\\scripts\\svg_quality_checker.py", "projects\\fe-soft-magnetic-master-report_ppt169_20261030", "--quick-generate", "--canonical-authoring", "--stage", "final", "--json"]
+stdout:
+  [OK] P01.svg - Passed
+  [ERROR] P04.svg - Failed
+     viewBox: 0 0 1280 720
+     [ERROR] <text> (x=940, y=415; text='• 核心：非晶电阻率高，高频涡流损耗显著…') exceeds the root viewBox on the horizontal axis: content (940.0, 398.0)-(1397.0, 422.0), canvas (0.0, 0.0)-(1280.0, 720.0), overflow horizontal 9.1%, vertical 0.0%; move or reflow the text until its estimated bounds stay on-page; ≈19.9 px per mixed char at 20px without headroom; ≈64 chars fit in 1280 px
+  [OK] P05.svg - Passed
+     viewBox: 0 0 1280 720
+  [OK] P06.svg - Passed
+     viewBox: 0 0 1280 720
+  [WARN] P15.svg - Passed (with warnings)
+     [WARN] <text> (x=940, y=245; text='第 7~8 周：磁电性能成型') exceeds <g id="PlanRoadmap"> data-pptx-bounds on the horizontal axis: content (940.0, 226.3)-(1205.0, 252.7), container (80.0, 130.0)-(1200.0, 590.0), overflow horizontal 0.4%, vertical 0.0% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text; ≈22.1 px per mixed char at 22px incl. headroom; ≈50 chars fit in 1120 px
+     [WARN] <text> (x=940, y=355; text='• 目标：形成学术调研论文总结') exceeds <g id="PlanRoadmap"> data-pptx-bounds on the horizontal axis: content (940.0, 338.0)-(1232.6, 362.0), container (80.0, 130.0)-(1200.0, 590.0), overflow horizontal 2.9%, vertical 0.0% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text; ≈20.9 px per mixed char at 20px incl. headroom; ≈53 chars fit in 1120 px
+  [SUMMARY] Check Summary
+  Total files: 15
+    [OK] Fully passed: 13 (86%)
+    [WARN] With warnings: 1 (6%)
+    [ERROR] With errors: 1 (6%)
+  Provenance categories:
+    blocking: 1          hard findings; gate also requires exit 0
+    introduced: 2        advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 15 | text: 216 | images: 25 | icons: 0
+    Geometry: SVG elements 78 | native presets 0 | page-frame elements 1 | marker uses 0
+  [REPORT] JSON quality report exported: projects\fe-soft-magnetic-master-report_ppt169_20261030\validation\svg_quality_report.json
+=== 2026-10-30T14:13:59.003Z END run=e114d397869a elapsed_ms=4406 output_lines=63 retained=25 omitted=38 ===
+
+=== 2026-10-30T14:15:02.220Z PYTHON run=08ab4b248c40 ===
+cwd: C:\Users\alone\OneDrive\Desktop\tools
+argv: ["C:\\Program Files\\Python311\\python.exe", "C:\\Users\\alone\\OneDrive\\Desktop\\tools\\ppt-master\\skills\\ppt-master\\scripts\\compact_svg_styles.py", "projects\\fe-soft-magnetic-master-report_ppt169_20261030\\svg_output", "--inplace"]
+=== 2026-10-30T14:15:02.329Z END run=08ab4b248c40 elapsed_ms=109 output_lines=1 retained=0 omitted=1 ===
+
+=== 2026-10-30T14:15:07.953Z PYTHON run=7d844ecfcf77 ===
+cwd: C:\Users\alone\OneDrive\Desktop\tools
+argv: ["C:\\Program Files\\Python311\\python.exe", "C:\\Users\\alone\\OneDrive\\Desktop\\tools\\ppt-master\\skills\\ppt-master\\scripts\\compact_svg_coordinates.py", "projects\\fe-soft-magnetic-master-report_ppt169_20261030\\svg_output", "--inplace", "--keep-native-frames"]
+=== 2026-10-30T14:15:07.973Z END run=7d844ecfcf77 elapsed_ms=15 output_lines=15 retained=0 omitted=15 ===
+
+=== 2026-10-30T14:15:13.359Z PYTHON run=3dae55132d91 ===
+cwd: C:\Users\alone\OneDrive\Desktop\tools
+argv: ["C:\\Program Files\\Python311\\python.exe", "C:\\Users\\alone\\OneDrive\\Desktop\\tools\\ppt-master\\skills\\ppt-master\\scripts\\svg_quality_checker.py", "projects\\fe-soft-magnetic-master-report_ppt169_20261030", "--quick-generate", "--canonical-authoring", "--stage", "final", "--json"]
+stdout:
+  [OK] P01.svg - Passed
+  [WARN] P04.svg - Passed (with warnings)
+     [WARN] <text> (x=940, y=415; text='• 核心：非晶高电阻率 高频涡流损耗远低…') exceeds <g id="TradeoffIntro"> data-pptx-bounds on the horizontal axis: content (940.0, 398.0)-(1205.0, 450.0), container (80.0, 130.0)-(1200.0, 630.0), overflow horizontal 0.4%, vertical 0.0% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text; ≈24.1 px per CJK char at 20px incl. headroom; ≈46 chars fit in 1120 px
+  [SUMMARY] Check Summary
+  Total files: 15
+    [OK] Fully passed: 14 (93%)
+    [WARN] With warnings: 1 (6%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 1        advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 15 | text: 216 | images: 25 | icons: 0
+    Geometry: SVG elements 78 | native presets 0 | page-frame elements 1 | marker uses 0
+  [REPORT] JSON quality report exported: projects\fe-soft-magnetic-master-report_ppt169_20261030\validation\svg_quality_report.json
+=== 2026-10-30T14:15:17.205Z END run=3dae55132d91 elapsed_ms=3843 output_lines=59 retained=17 omitted=42 ===
+
+=== 2026-10-30T14:15:47.418Z PYTHON run=76df10e5d6b3 ===
+cwd: C:\Users\alone\OneDrive\Desktop\tools
+argv: ["C:\\Program Files\\Python311\\python.exe", "C:\\Users\\alone\\OneDrive\\Desktop\\tools\\ppt-master\\skills\\ppt-master\\scripts\\compact_svg_styles.py", "projects\\fe-soft-magnetic-master-report_ppt169_20261030\\svg_output", "--inplace"]
+stderr:
+  [ERROR] SVG style compaction failed: mismatched tag: line 51, column 4
+=== 2026-10-30T14:15:47.460Z END run=76df10e5d6b3 elapsed_ms=46 output_lines=1 retained=1 omitted=0 ===
+
+=== 2026-10-30T14:16:35.081Z PYTHON run=159067c8ec45 ===
+cwd: C:\Users\alone\OneDrive\Desktop\tools
+argv: ["C:\\Program Files\\Python311\\python.exe", "C:\\Users\\alone\\OneDrive\\Desktop\\tools\\ppt-master\\skills\\ppt-master\\scripts\\compact_svg_styles.py", "projects\\fe-soft-magnetic-master-report_ppt169_20261030\\svg_output", "--inplace"]
+=== 2026-10-30T14:16:35.105Z END run=159067c8ec45 elapsed_ms=15 output_lines=1 retained=0 omitted=1 ===
+
+=== 2026-10-30T14:16:40.987Z PYTHON run=b51124a364a2 ===
+cwd: C:\Users\alone\OneDrive\Desktop\tools
+argv: ["C:\\Program Files\\Python311\\python.exe", "C:\\Users\\alone\\OneDrive\\Desktop\\tools\\ppt-master\\skills\\ppt-master\\scripts\\compact_svg_coordinates.py", "projects\\fe-soft-magnetic-master-report_ppt169_20261030\\svg_output", "--inplace", "--keep-native-frames"]
+=== 2026-10-30T14:16:41.004Z END run=b51124a364a2 elapsed_ms=15 output_lines=15 retained=0 omitted=15 ===
+
+=== 2026-10-30T14:16:45.750Z PYTHON run=d882286d6a33 ===
+cwd: C:\Users\alone\OneDrive\Desktop\tools
+argv: ["C:\\Program Files\\Python311\\python.exe", "C:\\Users\\alone\\OneDrive\\Desktop\\tools\\ppt-master\\skills\\ppt-master\\scripts\\svg_quality_checker.py", "projects\\fe-soft-magnetic-master-report_ppt169_20261030", "--quick-generate", "--canonical-authoring", "--stage", "final", "--json"]
+stdout:
+  [OK] P01.svg - Passed
+  [SUMMARY] Check Summary
+  Total files: 15
+    [OK] Fully passed: 15 (100%)
+    [WARN] With warnings: 0 (0%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 0        advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 15 | text: 216 | images: 25 | icons: 0
+    Geometry: SVG elements 78 | native presets 0 | page-frame elements 1 | marker uses 0
+  [REPORT] JSON quality report exported: projects\fe-soft-magnetic-master-report_ppt169_20261030\validation\svg_quality_report.json
+=== 2026-10-30T14:16:49.476Z END run=d882286d6a33 elapsed_ms=3718 output_lines=52 retained=15 omitted=37 ===
+
+=== 2026-10-30T14:17:22.315Z PYTHON run=20f69e046bab ===
+cwd: C:\Users\alone\OneDrive\Desktop\tools
+argv: ["C:\\Program Files\\Python311\\python.exe", "C:\\Users\\alone\\OneDrive\\Desktop\\tools\\ppt-master\\skills\\ppt-master\\scripts\\svg_to_pptx.py", "projects\\fe-soft-magnetic-master-report_ppt169_20261030", "--quick-generate", "-o", "output\\铁基软磁合金体系与制粉全流程汇报_融合终版\\铁基软磁合金体系对比与条带制粉表征汇报_融合终版.pptx"]
+stdout:
+  [Done] Saved: output\铁基软磁合金体系与制粉全流程汇报_融合终版\铁基软磁合金体系对比与条带制粉表征汇报_融合终版.pptx
+    [POSTFLIGHT] status=passed quality_gate=passed slides=15 warning_categories=0
+    [PPTX] output\铁基软磁合金体系与制粉全流程汇报_融合终版\铁基软磁合金体系对比与条带制粉表征汇报_融合终版.pptx
+    [REPORT] projects\fe-soft-magnetic-master-report_ppt169_20261030\validation\铁基软磁合金体系对比与条带制粉表征汇报_融合终版.report.json
+=== 2026-10-30T14:17:30.018Z END run=20f69e046bab elapsed_ms=7702 output_lines=55 retained=4 omitted=51 ===

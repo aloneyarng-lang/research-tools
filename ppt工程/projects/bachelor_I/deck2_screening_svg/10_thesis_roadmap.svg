@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" lang="zh-CN" font-family="'Microsoft YaHei', Arial, sans-serif">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <!-- Header Section -->
+  <g id="Header">
+    <text x="60" y="46" font-size="18" font-weight="bold" fill="#0352A4" letter-spacing="1.5">04 / 选型决策 · RESEARCH ROADMAP &amp;amp; MINIMAL MATRIX</text>
+    <text x="60" y="82" font-size="30" font-weight="bold" fill="#0F172A">本科研究路线规划与最小可行实验矩阵 (拟定方案)</text>
+    <image href="../images/buaa_logo.png" x="1050" y="32" width="160" height="36" preserveAspectRatio="xMidYMid meet"/>
+    <line x1="60" y1="104" x2="1220" y2="104" stroke="#CBD5E1" stroke-width="1.5"/>
+  </g>
+
+  <!-- 3-Phase Execution Timeline Cards -->
+  <!-- Phase 1 -->
+  <g transform="translate(60 125)">
+    <rect width="360" height="230" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+    <rect width="360" height="42" rx="8" fill="#0352A4"/>
+    <rect y="30" width="360" height="12" fill="#0352A4"/>
+    <text x="16" y="28" font-size="20" font-weight="bold" fill="#FFFFFF">阶段一：装置调试与波形标定</text>
+
+    <g transform="translate(16 56)">
+      <text x="0" y="22" font-size="19" font-weight="bold" fill="#0352A4">周期：第 1 ~ 3 周</text>
+      <text x="0" y="50" font-size="19" fill="#0F172A">1. 准备商业 Fe78Si9B13 薄带原料；</text>
+      <text x="0" y="78" font-size="19" fill="#0F172A">2. 示波器实测放电 V(t) 与 I(t) 波形；</text>
+      <text x="0" y="106" font-size="19" fill="#0F172A">3. 标定单脉冲能量，搭建去离子水循环；</text>
+      <text x="0" y="134" font-size="18" fill="#64748B">目标：确定回路真实工作能量区间。</text>
+    </g>
+  </g>
+
+  <!-- Phase 2 -->
+  <g transform="translate(460 125)">
+    <rect width="360" height="230" rx="8" fill="#F8FAFC" stroke="#0352A4" stroke-width="2"/>
+    <rect width="360" height="42" rx="8" fill="#0352A4"/>
+    <rect y="30" width="360" height="12" fill="#0352A4"/>
+    <text x="16" y="28" font-size="20" font-weight="bold" fill="#FFFFFF">阶段二：单变量能量梯度试验</text>
+
+    <g transform="translate(16 56)">
+      <text x="0" y="22" font-size="19" font-weight="bold" fill="#0352A4">周期：第 4 ~ 8 周 (核心)</text>
+      <text x="0" y="50" font-size="19" fill="#0F172A">1. 固定材料与介质，调控放电参数；</text>
+      <text x="0" y="78" font-size="19" fill="#0F172A">2. 设 3 组能量梯度 (低/中/高)；</text>
+      <text x="0" y="106" font-size="19" fill="#059669">3. 收集粉末，无水乙醇洗涤真空干燥；</text>
+      <text x="0" y="134" font-size="18" fill="#059669">目标：获得 D50&lt;10 μm 纯非晶球粉。</text>
+    </g>
+  </g>
+
+  <!-- Phase 3 -->
+  <g transform="translate(860 125)">
+    <rect width="360" height="230" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+    <rect width="360" height="42" rx="8" fill="#1E293B"/>
+    <rect y="30" width="360" height="12" fill="#1E293B"/>
+    <text x="16" y="28" font-size="20" font-weight="bold" fill="#FFFFFF">阶段三：表征闭环与对照拓展</text>
+
+    <g transform="translate(16 56)">
+      <text x="0" y="22" font-size="19" font-weight="bold" fill="#1E293B">周期：第 9 ~ 13 周</text>
+      <text x="0" y="50" font-size="19" fill="#0F172A">1. 全面开展 XRD / SEM / VSM 表征；</text>
+      <text x="0" y="78" font-size="19" fill="#0F172A">2. 若基准完成，取 FeSiBCuNb 平行放电；</text>
+      <text x="0" y="106" font-size="19" fill="#0F172A">3. 比较两组微粉非晶相与软磁性差异；</text>
+      <text x="0" y="134" font-size="18" fill="#64748B">目标：形成高质量毕业论文答辩闭环。</text>
+    </g>
+  </g>
+
+  <!-- Minimal Experimental Matrix Table: all text >= 20pt -->
+  <g transform="translate(60 375)">
+    <rect width="1160" height="205" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+    <rect width="1160" height="42" rx="8" fill="#0352A4"/>
+    <rect y="30" width="1160" height="12" fill="#0352A4"/>
+
+    <!-- Header -->
+    <text x="30" y="28" font-size="20" font-weight="bold" fill="#FFFFFF">试验组别</text>
+    <text x="180" y="28" font-size="20" font-weight="bold" fill="#FFFFFF">合金体系配方</text>
+    <text x="400" y="28" font-size="20" font-weight="bold" fill="#FFFFFF">放电工况设定</text>
+    <text x="640" y="28" font-size="20" font-weight="bold" fill="#FFFFFF">核心表征手段</text>
+    <text x="890" y="28" font-size="20" font-weight="bold" fill="#FFFFFF">阶段验证目标</text>
+
+    <!-- Row 1 -->
+    <rect x="0" y="42" width="1160" height="52" fill="#FFFFFF"/>
+    <text x="30" y="76" font-size="20" font-weight="bold" fill="#0F172A">基准组 A1</text>
+    <text x="180" y="76" font-size="20" font-weight="bold" fill="#0352A4">Fe78Si9B13 (1K101)</text>
+    <text x="400" y="76" font-size="20" fill="#334155">较低能量 (摸索态)</text>
+    <text x="640" y="76" font-size="20" fill="#0F172A">激光粒度仪 + SEM</text>
+    <text x="890" y="76" font-size="20" fill="#059669">验证微球自球化下限</text>
+    <line x1="20" y1="94" x2="1140" y2="94" stroke="#E2E8F0" stroke-width="1"/>
+
+    <!-- Row 2 -->
+    <rect x="0" y="94" width="1160" height="52" fill="#F8FAFC"/>
+    <text x="30" y="128" font-size="20" font-weight="bold" fill="#0F172A">基准组 A2</text>
+    <text x="180" y="128" font-size="20" font-weight="bold" fill="#0352A4">Fe78Si9B13 (1K101)</text>
+    <text x="400" y="128" font-size="20" fill="#334155">中等能量 (基准态)</text>
+    <text x="640" y="128" font-size="20" fill="#0F172A">XRD + VSM 磁强计</text>
+    <text x="890" y="128" font-size="20" fill="#059669">确证 100% 纯非晶相</text>
+    <line x1="20" y1="146" x2="1140" y2="146" stroke="#E2E8F0" stroke-width="1"/>
+
+    <!-- Row 3 -->
+    <rect x="0" y="146" width="1160" height="58" fill="#FFFFFF"/>
+    <text x="30" y="182" font-size="20" font-weight="bold" fill="#1E293B">对照组 B1</text>
+    <text x="180" y="182" font-size="20" font-weight="bold" fill="#1E293B">FeSiBCuNb (1K107)</text>
+    <text x="400" y="182" font-size="20" fill="#334155">相同中等能量 (对照态)</text>
+    <text x="640" y="182" font-size="20" fill="#0F172A">XRD + 粒度对比分析</text>
+    <text x="890" y="182" font-size="20" fill="#1E293B">探究 Cu/Nb 溶质影响</text>
+  </g>
+
+  <!-- Bottom Takeaway -->
+  <g transform="translate(60 595)">
+    <rect width="1160" height="75" rx="6" fill="#EFF6FF" stroke="#3B82F6" stroke-width="1.5"/>
+    <text x="24" y="32" font-size="20" font-weight="bold" fill="#1E40AF">方案规范声明：</text>
+    <text x="170" y="32" font-size="20" fill="#1E3A8A">以上实验矩阵为本科毕设拟定研究建议方案；不预设仪器齐全或参数绝对固化；</text>
+    <text x="24" y="58" font-size="18" fill="#1E3A8A">严格执行“先基准再对照”的科学步调，确保在有限实验学时内获得经得起推敲的学术成果。</text>
+  </g>
+</svg>

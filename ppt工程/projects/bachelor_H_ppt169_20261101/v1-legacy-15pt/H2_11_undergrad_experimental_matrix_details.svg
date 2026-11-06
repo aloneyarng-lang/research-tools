@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="1280" height="8" fill="#0352A4"/>
+  
+  <!-- Header & Logo -->
+  <text x="60" y="52" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4" letter-spacing="1">候选稿 H2-11 · 本科实验矩阵细则</text>
+  <text x="60" y="90" font-size="28" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0F172A">拟定本科放电制粉实验矩阵设计与参数标定方案</text>
+  <line x1="60" y1="108" x2="1220" y2="108" stroke="#CBD5E1" stroke-width="1.5"/>
+  <image href="../images/buaa_logo.png" x="1060" y="28" width="160" height="36" preserveAspectRatio="xMidYMid meet"/>
+
+  <!-- Left: Proposed Orthogonal Parameter Matrix Table -->
+  <g transform="translate(60, 126)">
+    <rect width="570" height="510" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+    <rect width="570" height="42" rx="6" fill="#EBF3FB"/>
+    <text x="20" y="28" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4">单因素梯度测试矩阵 (标为：拟定研究建议)</text>
+
+    <!-- Table Container -->
+    <g transform="translate(18, 60)">
+      <!-- Header -->
+      <rect width="534" height="42" fill="#0352A4" rx="4"/>
+      <text x="16" y="27" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#FFFFFF">试验组别</text>
+      <text x="135" y="27" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#FFFFFF">母带材质</text>
+      <text x="270" y="27" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#FFFFFF">放电电压</text>
+      <text x="405" y="27" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#FFFFFF">预估单能</text>
+
+      <!-- Row 1 -->
+      <rect y="46" width="534" height="42" fill="#FFFFFF"/>
+      <text x="16" y="74" font-size="20" font-family="Arial, Microsoft YaHei, sans-serif" font-weight="bold" fill="#0F172A">组别 T-1</text>
+      <text x="135" y="74" font-size="20" font-family="Arial, Microsoft YaHei, sans-serif" fill="#334155">Fe78Si9B13</text>
+      <text x="270" y="74" font-size="20" font-family="Arial, Microsoft YaHei, sans-serif" fill="#334155">40 V / 2.2μF</text>
+      <text x="405" y="74" font-size="20" font-family="Arial, Microsoft YaHei, sans-serif" font-weight="bold" fill="#0352A4">~1.1 mJ</text>
+      <line x1="0" y1="88" x2="534" y2="88" stroke="#E2E8F0" stroke-width="1"/>
+
+      <!-- Row 2 -->
+      <rect y="90" width="534" height="42" fill="#F8FAFC"/>
+      <text x="16" y="118" font-size="20" font-family="Arial, Microsoft YaHei, sans-serif" font-weight="bold" fill="#0F172A">组别 T-2</text>
+      <text x="135" y="118" font-size="20" font-family="Arial, Microsoft YaHei, sans-serif" fill="#334155">Fe78Si9B13</text>
+      <text x="270" y="118" font-size="20" font-family="Arial, Microsoft YaHei, sans-serif" fill="#334155">50 V / 2.2μF</text>
+      <text x="405" y="118" font-size="20" font-family="Arial, Microsoft YaHei, sans-serif" font-weight="bold" fill="#0352A4">~1.6 mJ</text>
+      <line x1="0" y1="132" x2="534" y2="132" stroke="#E2E8F0" stroke-width="1"/>
+
+      <!-- Row 3 -->
+      <rect y="134" width="534" height="42" fill="#FFFFFF"/>
+      <text x="16" y="162" font-size="20" font-family="Arial, Microsoft YaHei, sans-serif" font-weight="bold" fill="#0F172A">组别 T-3</text>
+      <text x="135" y="162" font-size="20" font-family="Arial, Microsoft YaHei, sans-serif" fill="#334155">Fe78Si9B13</text>
+      <text x="270" y="162" font-size="20" font-family="Arial, Microsoft YaHei, sans-serif" fill="#334155">60 V / 2.2μF</text>
+      <text x="405" y="162" font-size="20" font-family="Arial, Microsoft YaHei, sans-serif" font-weight="bold" fill="#0352A4">~2.1 mJ</text>
+      <line x1="0" y1="176" x2="534" y2="176" stroke="#E2E8F0" stroke-width="1"/>
+
+      <!-- Row 4 -->
+      <rect y="178" width="534" height="42" fill="#F8FAFC"/>
+      <text x="16" y="206" font-size="20" font-family="Arial, Microsoft YaHei, sans-serif" font-weight="bold" fill="#0F172A">组别 T-4</text>
+      <text x="135" y="206" font-size="20" font-family="Arial, Microsoft YaHei, sans-serif" fill="#334155">Fe78Si9B13</text>
+      <text x="270" y="206" font-size="20" font-family="Arial, Microsoft YaHei, sans-serif" fill="#334155">70 V / 2.2μF</text>
+      <text x="405" y="206" font-size="20" font-family="Arial, Microsoft YaHei, sans-serif" font-weight="bold" fill="#0352A4">~2.7 mJ</text>
+      <line x1="0" y1="220" x2="534" y2="220" stroke="#E2E8F0" stroke-width="1"/>
+    </g>
+
+    <text x="24" y="315" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">注：以上单能为基于电容储能 E=½CU² 结合回路损耗理论估算；</text>
+    <text x="24" y="345" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#C00000">实际单脉冲输入能量必须由示波器实时积分波形 E = ∫u·i dt 标定！</text>
+    <text x="24" y="375" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#64748B">条带规格：固定为 1K101 商业带 (宽50 mm，厚30 μm)，介质为纯水。</text>
+  </g>
+
+  <!-- Right: Experimental Control Protocols -->
+  <g transform="translate(650, 126)">
+    <rect width="570" height="510" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+    <rect width="570" height="42" rx="6" fill="#EBF3FB"/>
+    <text x="20" y="28" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4">关键实验控制规范与防失真对策</text>
+
+    <g transform="translate(24, 60)">
+      <text x="0" y="24" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0F172A">1. 放电波形高保真采集规范</text>
+      <text x="0" y="56" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 采用高带宽差分电压探头直接并联在条带电极根部；</text>
+      <text x="0" y="84" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 罗氏线圈/高频电流互感器监测放电回路真实电流；</text>
+      <text x="0" y="112" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 杜绝将电源旋钮面板指示值当作放电物理量。</text>
+
+      <line x1="0" y1="135" x2="522" y2="135" stroke="#E2E8F0" stroke-width="1"/>
+
+      <text x="0" y="165" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0F172A">2. 粉末收集与洗涤防氧化规程</text>
+      <text x="0" y="196" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 沉淀微粉立即转移至无水乙醇中超声脱水置换 3 次；</text>
+      <text x="0" y="224" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 50 ℃ 真空干燥箱烘干 4 小时，封装于干燥器密封避光保存；</text>
+      <text x="0" y="252" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 严禁常压高温烘烤，防止水蒸气催化颗粒严重氧化锈蚀。</text>
+
+      <rect y="295" width="522" height="120" rx="4" fill="#FFFFFF" stroke="#0352A4" stroke-width="1.5"/>
+      <text x="16" y="32" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4">阶段安全停止条件：</text>
+      <text x="16" y="62" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#0F172A">若升至70V出现持续拉弧或大量碎渣，<tspan x="16" dy="24">立即中止并判定为放电能量过载！</tspan></text>
+    </g>
+  </g>
+
+  <!-- Footer Info -->
+  <text x="60" y="680" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#64748B">北京航空航天大学 本科毕业设计材料选型论证 · 批次H候选稿</text>
+  <text x="1160" y="680" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4">第 22 页</text>
+</svg>

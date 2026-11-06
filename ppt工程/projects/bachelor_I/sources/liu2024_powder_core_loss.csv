@@ -1,0 +1,4 @@
+sample_id,nominal_composition,phase_state,binder_process,pressing_pressure_MPa,annealing_treatment,core_dimension_mm,freq_kHz,flux_mT,ue_1kHz,Pcv_mW_cm3,Pcv_kW_m3,source_citation,locator
+FeSiB-SS,Fe78Si9B13,amorphous powder core,1 wt% thermosetting phenolic resin,800,"N2, 423 K x 1 h + 673 K x 1 h",OD 9.7 x ID 4.8 x H 5.0,100,50,28.2,59.1,59.1,"Liu et al., J. Mater. Process. Technol. 333 (2024) 118610",PDF p3 & p8 Fig.5f
+FeSiBCuNb-SS,Fe73.5Si13.5B9Cu1Nb3,amorphous powder core,1 wt% thermosetting phenolic resin,800,"N2, 423 K x 1 h + 673 K x 1 h",OD 9.7 x ID 4.8 x H 5.0,100,50,28.5,70.1,70.1,"Liu et al., J. Mater. Process. Technol. 333 (2024) 118610",PDF p3 & p8 Fig.5f
+FeSi-SS,Fe94.2Si5.8,crystalline powder core,1 wt% thermosetting phenolic resin,800,"N2, 423 K x 1 h + 673 K x 1 h",OD 9.7 x ID 4.8 x H 5.0,100,50,N/A,122.6,122.6,"Liu et al., J. Mater. Process. Technol. 333 (2024) 118610",PDF p3 & p8 Fig.5f

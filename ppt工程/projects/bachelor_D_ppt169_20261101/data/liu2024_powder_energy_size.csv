@@ -1,0 +1,5 @@
+energy_mJ,current_A,voltage_V,pulse_width_us,D50_um,D99_um,source
+1.08,9.0,20,6,3.9,12.5,Liu2024 JMPT p4-5 Fig2
+1.56,13.0,20,6,4.5,14.3,Liu2024 JMPT p4-5 Fig2
+1.98,16.5,20,6,5.0,15.8,Liu2024 JMPT p4-5 Fig2
+2.52,21.0,20,6,5.9,17.7,Liu2024 JMPT p4-5 Fig2

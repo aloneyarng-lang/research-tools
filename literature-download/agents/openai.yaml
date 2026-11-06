@@ -1,0 +1,4 @@
+interface:
+  display_name: "文献检索与下载"
+  short_description: "按专题检索、审核和下载文献，校验全文、去重并保留可追溯目录"
+  default_prompt: "请用 $literature-download 为当前研究项目获取并校验相关文献。"

@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>批次G候选池：本科拟定实验矩阵、工艺解耦与表征闭环方案预览 (24页)</title>
+  <style>
+    :root {
+      --primary: #0352A4;
+      --navy: #0A2540;
+      --bg: #F4F7FB;
+      --card-bg: #FFFFFF;
+      --border: #D0DFEE;
+      --text: #2D3748;
+      --accent: #C00000;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Microsoft YaHei', Arial, sans-serif; background: var(--bg); color: var(--text); display: flex; flex-direction: column; min-height: 100vh; }
+    header { background: var(--navy); color: #FFF; padding: 18px 32px; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 2px 8px rgba(0,0,0,0.15); }
+    header h1 { font-size: 22px; font-weight: bold; }
+    header .subtitle { font-size: 14px; color: #B9D1EA; margin-top: 4px; }
+    .nav-tabs { display: flex; gap: 12px; margin-top: 12px; }
+    .nav-tab { padding: 8px 18px; border-radius: 6px; font-size: 15px; font-weight: bold; cursor: pointer; border: none; background: rgba(255,255,255,0.15); color: #FFF; transition: 0.2s; }
+    .nav-tab.active { background: #FFF; color: var(--navy); }
+    .nav-tab:hover:not(.active) { background: rgba(255,255,255,0.25); }
+
+    .main-container { display: flex; flex: 1; height: calc(100vh - 120px); overflow: hidden; }
+    .sidebar { width: 340px; background: #FFF; border-right: 1px solid var(--border); overflow-y: auto; padding: 16px; }
+    .sidebar h2 { font-size: 16px; color: var(--navy); margin-bottom: 12px; padding-bottom: 8px; border-bottom: 2px solid var(--primary); }
+    .slide-item { padding: 10px 12px; border-radius: 6px; margin-bottom: 8px; cursor: pointer; border: 1px solid transparent; background: #F8FAFC; transition: 0.15s; }
+    .slide-item:hover { background: #EBF3FB; border-color: #B9D1EA; }
+    .slide-item.active { background: #EBF3FB; border-color: var(--primary); font-weight: bold; color: var(--primary); }
+    .slide-item .page-num { font-size: 12px; color: #64748B; margin-bottom: 2px; }
+    .slide-item .slide-title { font-size: 14px; line-height: 1.4; color: var(--navy); }
+
+    .content-area { flex: 1; display: flex; flex-direction: column; overflow-y: auto; padding: 24px 32px; align-items: center; }
+    .preview-frame { width: 100%; max-width: 1060px; background: #FFF; border-radius: 8px; box-shadow: 0 4px 16px rgba(0,0,0,0.08); border: 1px solid var(--border); overflow: hidden; }
+    .preview-frame iframe { width: 100%; height: 596px; border: none; display: block; }
+    
+    .meta-box { width: 100%; max-width: 1060px; margin-top: 20px; background: #FFF; border-radius: 8px; border: 1px solid var(--border); padding: 20px 24px; box-shadow: 0 2px 8px rgba(0,0,0,0.04); }
+    .meta-box h3 { font-size: 18px; color: var(--navy); margin-bottom: 10px; }
+    .meta-box p { font-size: 15px; line-height: 1.6; color: #4A5568; margin-bottom: 8px; }
+    .badge { display: inline-block; padding: 3px 8px; border-radius: 4px; font-size: 12px; font-weight: bold; margin-right: 6px; }
+    .badge-primary { background: #EBF3FB; color: var(--primary); }
+    .badge-warn { background: #FEF3C7; color: #92400E; }
+    .badge-green { background: #DCFCE7; color: #166534; }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>批次G候选池：Fe基非晶条带放电制粉本科实验方案 (全24页)</h1>
+      <div class="subtitle">参考蓝白科研规范 · 变量解耦 · 三级表征闭环 · 条件分支决策 · 真实证据对齐</div>
+      <div class="nav-tabs">
+        <button class="nav-tab active" id="tabG1" onclick="switchTrack('G1')">候选稿一 (G1)：拟定实验矩阵与表征闭环 (12页)</button>
+        <button class="nav-tab" id="tabG2" onclick="switchTrack('G2')">候选稿二 (G2)：工艺变量隔离与条件分支决策链 (12页)</button>
+      </div>
+    </div>
+    <div style="text-align: right; font-size: 13px; color: #E2E8F0;">
+      <div>独立项目: <code>bachelor_G</code></div>
+      <div>状态: 矢量源稿已就绪，交Codex统一导出</div>
+    </div>
+  </header>
+
+  <div class="main-container">
+    <div class="sidebar">
+      <h2 id="sidebarTitle">G1 幻灯片目录 (12页)</h2>
+      <div id="slideList"></div>
+    </div>
+
+    <div class="content-area">
+      <div class="preview-frame">
+        <iframe id="slideViewer" src="../svg_output/G1_01.svg"></iframe>
+      </div>
+      <div class="meta-box" id="metaDetails">
+        <h3 id="metaTitle">G1-01 封面与研究定位</h3>
+        <p><span class="badge badge-primary">方案属性</span> 本科毕设拟定方案（研究建议）</p>
+        <p><span class="badge badge-green">基准体系</span> 商业Fe78Si9B13（1K101）成熟带材为首选基准</p>
+        <p><span class="badge badge-warn">真实边界</span> 不假定设备齐全；严格对齐Liu等(2024) JMPT已核验数据</p>
+        <p id="metaDesc" style="margin-top: 10px; color: #2D3748;">
+          确立以商用Fe78Si9B13为基准，将复杂的放电制粉过程拆解为可执行、可验证的闭环实验矩阵。
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const g1Slides = [
+      { id: "G1_01", title: "G1-01 封面：Fe基非晶条带放电制粉实验矩阵与表征方案", desc: "确立以商用Fe78Si9B13为基准，严格工艺变量解耦，建立三级表征闭环与阶梯式启停判据。" },
+      { id: "G1_02", title: "G1-02 资源约束假定与三级表征分层体系", desc: "明确不假定实验室设备一应俱全，将实验体系解耦为实验室自备、校级公共平台与外部外协三级。" },
+      { id: "G1_03", title: "G1-03 原料选型与商业基准：锁定Fe78Si9B13", desc: "以成熟商业带材消除母合金成分偏析与快淬公差变量，可选FeSiBCuNb作为非晶前驱体对照。" },
+      { id: "G1_04", title: "G1-04 工艺变量隔离原则：单变量控制与正交设计", desc: "严格隔离成分、介质、能量与后处理，杜绝多变量混杂，确保性能差异唯一溯源至单脉冲能量。" },
+      { id: "G1_05", title: "G1-05 拟定放电制粉实验矩阵（四梯次放电工况）", desc: "设计E1~E4四组单脉冲能量梯度(1.08~2.52 mJ)，对应D50 3.9~5.9 μm区间，对齐文献工况。" },
+      { id: "G1_06", title: "G1-06 粉体微观组织表征：XRD与SEM/EDS闭环", desc: "XRD确证2θ=40°~50°非晶弥散包，FE-SEM统计微球形貌，AES/TEM核验40 nm富氧钝化层。" },
+      { id: "G1_07", title: "G1-07 粉体粒径分布表征与沉降分级闭环", desc: "重力斯托克斯沉降粗筛未熔渣，激光粒度分析仪(PSA)精测D50/D99累计体积分布。" },
+      { id: "G1_08", title: "G1-08 软磁性能闭环：粉体VSM到磁粉芯高频损耗", desc: "VSM核验散装粉体本征Ms无劣化；800MPa压制1wt%树脂环形磁芯，测试100kHz/50mT损耗Pcv。" },
+      { id: "G1_09", title: "G1-09 商用基准 vs 自制条带：条件分支决策逻辑", desc: "主干锁定成熟带材；自制快淬带必须满足设备完好、成带合格与成分精测三大硬性先决条件。" },
+      { id: "G1_10", title: "G1-10 实验阶段停止（Stop）与升级（Upgrade）准则", desc: "设立四阶段硬性门禁判定表，明确制粉短路、晶化失效与成型裂纹的Stop/Go条件。" },
+      { id: "G1_11", title: "G1-11 本科毕设拟定实施路线图（16周进度规划）", desc: "按典型本科16周周期拆解台架标定、参数实验、物相成型与高频磁测四大推进节点。" },
+      { id: "G1_12", title: "G1-12 G1方案总结：恪守学术边界的可行闭环", desc: "求真务实、因果闭环、诚信规范，打造经得起学术同行与答辩评审检验的高质量方案。" }
+    ];
+
+    const g2Slides = [
+      { id: "G2_01", title: "G2-01 封面：工艺变量隔离与条件分支决策链", desc: "聚焦工程科学中的变量隔离思维，涵盖四象限解耦、FMEA异常排查与降级替代表征方案。" },
+      { id: "G2_02", title: "G2-02 工艺变量解耦模型：四个独立控制象限", desc: "将体系解耦为电气参数域、介质环境域、机械进给域与后处理域四大独立象限。" },
+      { id: "G2_03", title: "G2-03 电气变量隔离：严禁将电源峰值混为放电能量", desc: "澄清70V空载峰值与维持电压物理差异，拟定示波器双通道波形积分实测能量方案。" },
+      { id: "G2_04", title: "G2-04 制粉介质选择与机理隔离：水介质的安全性与氧化权衡", desc: "唯一选定高纯去离子水保障急冷与安全；坚决排除易燃爆且裂解积碳的烃类煤油介质。" },
+      { id: "G2_05", title: "G2-05 电极机械进给稳定性与动态间距平衡", desc: "条带步进进给伺服反馈与旋转石墨轮连续自转解耦，实现动态微米放电间隙稳定平衡。" },
+      { id: "G2_06", title: "G2-06 原料供应条件分支：商用成品 vs 自制探索", desc: "商用带材保障主线不脱节；自制快淬带设置严苛准入门槛与断带晶化立即回退机制。" },
+      { id: "G2_07", title: "G2-07 放电制粉异常失效模式与停机判据 (FMEA)", desc: "梳理极间持续短路、拉弧熔断、介质剧烈沸腾与大块残渣四大失效模式及即时停机动作。" },
+      { id: "G2_08", title: "G2-08 测试资源受限时的降级替代表征方案", desc: "针对电镜与高频磁测排期瓶颈，制定金相初查、微孔超声筛分与LCR电感换算替代表征链。" },
+      { id: "G2_09", title: "G2-09 退火纳米晶化探索的升级条件与先决硬性门槛", desc: "阐明微粉高温退火烧结板结风险，设立前驱体非晶、DSC先验、保护气氛与命名规范四红线。" },
+      { id: "G2_10", title: "G2-10 性能横向比对的学术严谨性与证据边界", desc: "拒绝跨形态跨频率无因次混比，杜绝断章取义与数据拼凑，客观标注讨论未测数据。" },
+      { id: "G2_11", title: "G2-11 本科实验安全合规：脉冲电气安全与微粉防爆", desc: "严格落实机械联锁门禁、双重残电泄放、独立接地与活性微细金属粉末全流程控湿钝化。" },
+      { id: "G2_12", title: "G2-12 G2方案总结：支撑高质量答辩的工程严谨度", desc: "工程解耦方法论、成熟风险管控与学术诚信规范三大亮点，为优秀毕设答辩奠定基石。" }
+    ];
+
+    let currentTrack = 'G1';
+    let currentSlideIndex = 0;
+
+    function renderSlideList() {
+      const slides = currentTrack === 'G1' ? g1Slides : g2Slides;
+      const listEl = document.getElementById('slideList');
+      listEl.innerHTML = '';
+      slides.forEach((s, idx) => {
+        const item = document.createElement('div');
+        item.className = 'slide-item' + (idx === currentSlideIndex ? ' active' : '');
+        item.onclick = () => selectSlide(idx);
+        item.innerHTML = `
+          <div class="page-num">P${(idx+1).toString().padStart(2, '0')} · ${s.id}.svg</div>
+          <div class="slide-title">${s.title}</div>
+        `;
+        listEl.appendChild(item);
+      });
+      document.getElementById('sidebarTitle').textContent = `${currentTrack} 幻灯片目录 (${slides.length}页)`;
+    }
+
+    function selectSlide(idx) {
+      currentSlideIndex = idx;
+      const slides = currentTrack === 'G1' ? g1Slides : g2Slides;
+      const slide = slides[idx];
+      document.getElementById('slideViewer').src = `../svg_output/${slide.id}.svg`;
+      document.getElementById('metaTitle').textContent = slide.title;
+      document.getElementById('metaDesc').textContent = slide.desc;
+      
+      const items = document.querySelectorAll('.slide-item');
+      items.forEach((it, i) => it.classList.toggle('active', i === idx));
+    }
+
+    function switchTrack(track) {
+      currentTrack = track;
+      currentSlideIndex = 0;
+      document.getElementById('tabG1').classList.toggle('active', track === 'G1');
+      document.getElementById('tabG2').classList.toggle('active', track === 'G2');
+      renderSlideList();
+      selectSlide(0);
+    }
+
+    // Initialize
+    renderSlideList();
+    selectSlide(0);
+  </script>
+</body>
+</html>

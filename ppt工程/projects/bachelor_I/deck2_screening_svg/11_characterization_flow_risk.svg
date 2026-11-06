@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" lang="zh-CN" font-family="'Microsoft YaHei', Arial, sans-serif">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <!-- Header Section -->
+  <g id="Header">
+    <text x="60" y="46" font-size="18" font-weight="bold" fill="#0352A4" letter-spacing="1.5">04 / 选型决策 · CHARACTERIZATION &amp;amp; RISK CONTROL</text>
+    <text x="60" y="82" font-size="30" font-weight="bold" fill="#0F172A">四级递进式表征闭环流程与关键风险预案</text>
+    <image href="../images/buaa_logo.png" x="1050" y="32" width="160" height="36" preserveAspectRatio="xMidYMid meet"/>
+    <line x1="60" y1="104" x2="1220" y2="104" stroke="#CBD5E1" stroke-width="1.5"/>
+  </g>
+
+  <!-- Left: 4-Level Characterization Flow -->
+  <g transform="translate(60 125)">
+    <rect width="560" height="450" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+    <rect width="560" height="48" rx="8" fill="#0352A4"/>
+    <rect y="36" width="560" height="12" fill="#0352A4"/>
+    <text x="20" y="32" font-size="22" font-weight="bold" fill="#FFFFFF">四级递进式实验表征闭环</text>
+
+    <g transform="translate(20 70)">
+      <text x="0" y="24" font-size="20" font-weight="bold" fill="#0352A4">Level 1: 物理宏观尺寸筛选</text>
+      <text x="0" y="52" font-size="20" fill="#0F172A">采用激光粒度分析仪测定粒径分布；</text>
+      <text x="0" y="80" font-size="20" fill="#334155">确认 D50 是否进入 3~10 μm 微细软磁粉体目标区间。</text>
+
+      <line x1="0" y1="100" x2="520" y2="100" stroke="#E2E8F0" stroke-width="1"/>
+
+      <text x="0" y="130" font-size="20" font-weight="bold" fill="#0352A4">Level 2: 微观晶相确证 (XRD)</text>
+      <text x="0" y="158" font-size="20" fill="#0F172A">X射线衍射仪检验物相结构；</text>
+      <text x="0" y="186" font-size="20" fill="#334155">确认是否存在 2θ≈44° 弥散非晶宽峰，排除晶化析出。</text>
+
+      <line x1="0" y1="206" x2="520" y2="206" stroke="#E2E8F0" stroke-width="1"/>
+
+      <text x="0" y="236" font-size="20" font-weight="bold" fill="#0352A4">Level 3: 形貌与元素定性 (FE-SEM / EDS)</text>
+      <text x="0" y="264" font-size="20" fill="#0F172A">场发射电镜观察微球表面光洁度与圆整度；</text>
+      <text x="0" y="292" font-size="20" fill="#334155">EDS 观察氧分布趋势，定性确认表面原位钝化层。</text>
+
+      <line x1="0" y1="312" x2="520" y2="312" stroke="#E2E8F0" stroke-width="1"/>
+
+      <text x="0" y="342" font-size="20" font-weight="bold" fill="#0352A4">Level 4: 软磁性能表征 (VSM)</text>
+      <text x="0" y="370" font-size="20" fill="#0F172A">振动样品磁强计测量室温饱和磁化强度 Ms 与 Hc；</text>
+      <text x="0" y="398" font-size="20" fill="#059669">验证微球放电雾化后的软磁性保持率。</text>
+    </g>
+  </g>
+
+  <!-- Right: Critical Risk Management & Solutions -->
+  <g transform="translate(660 125)">
+    <rect width="560" height="450" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+    <rect width="560" height="48" rx="8" fill="#1E293B"/>
+    <rect y="36" width="560" height="12" fill="#1E293B"/>
+    <text x="20" y="32" font-size="22" font-weight="bold" fill="#FFFFFF">关键工程风险识别与应对预案</text>
+
+    <g transform="translate(20 70)">
+      <text x="0" y="24" font-size="20" font-weight="bold" fill="#DC2626">风险一：薄带送料卡滞或起弧剧烈飞溅</text>
+      <text x="0" y="52" font-size="20" fill="#0F172A">原因：送料辊压力不均或极间开路峰值过高；</text>
+      <text x="0" y="80" font-size="20" font-weight="bold" fill="#059669">预案：增加送料张力阻尼，重新标定旋转电极转速，</text>
+      <text x="0" y="108" font-size="20" fill="#334155">限制单脉冲峰值电流，确保微间隙稳定放电。</text>
+
+      <line x1="0" y1="130" x2="520" y2="130" stroke="#E2E8F0" stroke-width="1"/>
+
+      <text x="0" y="160" font-size="20" font-weight="bold" fill="#DC2626">风险二：水介质微粉收集发生严重氧化</text>
+      <text x="0" y="188" font-size="20" fill="#0F172A">原因：微粉在湿态水中滞留时间过长；</text>
+      <text x="0" y="216" font-size="20" font-weight="bold" fill="#059669">预案：出水后立即进行抽滤，采用无水乙醇进行</text>
+      <text x="0" y="244" font-size="20" fill="#334155">3 次超声脱水置换，并在 60 ℃ 真空干燥箱烘干。</text>
+
+      <line x1="0" y1="266" x2="520" y2="266" stroke="#E2E8F0" stroke-width="1"/>
+
+      <text x="0" y="296" font-size="20" font-weight="bold" fill="#DC2626">风险三：放电粉体局部析出粗大晶相</text>
+      <text x="0" y="324" font-size="20" fill="#0F172A">原因：脉宽偏大或循环水温过高导致过热；</text>
+      <text x="0" y="352" font-size="20" font-weight="bold" fill="#059669">预案：降低脉冲宽度至 6 μs 以下，加大水循环流量。</text>
+    </g>
+  </g>
+
+  <!-- Bottom Takeaway -->
+  <g transform="translate(60 595)">
+    <rect width="1160" height="75" rx="6" fill="#EFF6FF" stroke="#3B82F6" stroke-width="1.5"/>
+    <text x="24" y="32" font-size="20" font-weight="bold" fill="#1E40AF">风险控制准则：</text>
+    <text x="170" y="32" font-size="20" fill="#1E3A8A">健全的表征闭环与风险预案是毕设高质量完成的前提；</text>
+    <text x="24" y="58" font-size="18" fill="#1E3A8A">选型 Fe78Si9B13 的最大价值正在于其容错率高、氧化敏感性低，使学生能专注于实验物理规律本身。</text>
+  </g>
+</svg>

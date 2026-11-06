@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" lang="zh-CN" font-family="'Microsoft YaHei', Arial, sans-serif">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <!-- Header Section -->
+  <g id="Header">
+    <text x="60" y="46" font-size="18" font-weight="bold" fill="#0352A4" letter-spacing="1.5">02 / 实验证据 · DIRECT EVIDENCE</text>
+    <text x="60" y="82" font-size="30" font-weight="bold" fill="#0F172A">水介质薄带放电制粉的直接实验证据 (Liu et al., JMPT 2024)</text>
+    <image href="../images/buaa_logo.png" x="1050" y="32" width="160" height="36" preserveAspectRatio="xMidYMid meet"/>
+    <line x1="60" y1="104" x2="1220" y2="104" stroke="#CBD5E1" stroke-width="1.5"/>
+  </g>
+
+  <!-- Two Main Content Columns -->
+  <!-- Left Box: Experimental Setup & Verified Facts -->
+  <g transform="translate(60 125)">
+    <rect width="560" height="450" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+    <rect width="560" height="48" rx="8" fill="#0352A4"/>
+    <rect y="36" width="560" height="12" fill="#0352A4"/>
+    <text x="20" y="32" font-size="22" font-weight="bold" fill="#FFFFFF">文献实验配置与原料规格 [F001, F002]</text>
+
+    <g transform="translate(20 70)">
+      <text x="0" y="24" font-size="20" font-weight="bold" fill="#0352A4">1. 原料薄带规格：</text>
+      <text x="0" y="52" font-size="20" fill="#0F172A">商业 Fe78Si9B13 与 Fe73.5Si13.5B9Cu1Nb3 (at.%)</text>
+      <text x="0" y="80" font-size="20" fill="#475569">几何尺寸：宽 50 mm、厚 30 μm 连续非晶薄带</text>
+
+      <line x1="0" y1="102" x2="520" y2="102" stroke="#E2E8F0" stroke-width="1"/>
+
+      <text x="0" y="132" font-size="20" font-weight="bold" fill="#0352A4">2. 放电介质与电极配置：</text>
+      <text x="0" y="160" font-size="20" fill="#0F172A">介质：去离子水（无有机裂解渗碳风险）</text>
+      <text x="0" y="188" font-size="20" fill="#0F172A">电极：薄带作为正极，旋转石墨圆柱作为负极</text>
+
+      <line x1="0" y1="210" x2="520" y2="210" stroke="#E2E8F0" stroke-width="1"/>
+
+      <text x="0" y="240" font-size="20" font-weight="bold" fill="#0352A4">3. 文献电源工况参数：</text>
+      <text x="0" y="268" font-size="20" fill="#0F172A">放电电压 20 V，脉宽 6 μs，峰值电流 9~21 A</text>
+      <text x="0" y="296" font-size="20" fill="#0F172A">单脉冲能量 1.08 / 1.56 / 1.98 / 2.52 mJ</text>
+      <text x="0" y="324" font-size="18" fill="#64748B">注：能量由波形乘积积分计算，额定功率 300 W</text>
+    </g>
+
+    <rect x="20" y="415" width="520" height="26" rx="4" fill="#EFF6FF"/>
+    <text x="30" y="434" font-size="18" fill="#1D4ED8">文献溯源：Liu et al., JMPT 333 (2024) 118610, PDF p3 Materials</text>
+  </g>
+
+  <!-- Right Box: Scientific Findings & Process Feasibility -->
+  <g transform="translate(660 125)">
+    <rect width="560" height="450" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+    <rect width="560" height="48" rx="8" fill="#1E293B"/>
+    <rect y="36" width="560" height="12" fill="#1E293B"/>
+    <text x="20" y="32" font-size="22" font-weight="bold" fill="#FFFFFF">工艺可行性与机理验证结论</text>
+
+    <g transform="translate(20 70)">
+      <text x="0" y="24" font-size="20" font-weight="bold" fill="#059669">直接成球验证（Fe78Si9B13）：</text>
+      <text x="0" y="54" font-size="20" fill="#0F172A">电弧局部高温迅速熔化薄带前端，在毛细力与水流</text>
+      <text x="0" y="82" font-size="20" fill="#0F172A">冲击下脱落球化，冷却速率极高，直接获得微球粉末。</text>
+
+      <line x1="0" y1="104" x2="520" y2="104" stroke="#E2E8F0" stroke-width="1"/>
+
+      <text x="0" y="134" font-size="20" font-weight="bold" fill="#059669">连续送料与电极消耗：</text>
+      <text x="0" y="164" font-size="20" fill="#0F172A">薄带低刚度有利于微间隙送料调节；旋转石墨负极</text>
+      <text x="0" y="192" font-size="20" fill="#0F172A">有效分散电弧烧蚀点，避免局部电极熔融粘连。</text>
+
+      <line x1="0" y1="214" x2="520" y2="214" stroke="#E2E8F0" stroke-width="1"/>
+
+      <text x="0" y="244" font-size="20" font-weight="bold" fill="#DC2626">边界与装置差异辨析：</text>
+      <text x="0" y="274" font-size="20" fill="#0F172A">1. 文献 20 V 放电电压为极间真实放电电压，不可</text>
+      <text x="0" y="302" font-size="20" fill="#0F172A">   等同于用户现有电源开路峰值电压 (如 70 V)。</text>
+      <text x="0" y="330" font-size="20" fill="#0F172A">2. 本科阶段须重新标定回路真实放电波形与能量。</text>
+    </g>
+
+    <rect x="20" y="415" width="520" height="26" rx="4" fill="#FEF2F2"/>
+    <text x="30" y="434" font-size="18" fill="#B91C1C">事实边界：F001, F002 原始文献核对结论，不假定装置参数等同</text>
+  </g>
+
+  <!-- Bottom Takeaway -->
+  <g transform="translate(60 595)">
+    <rect width="1160" height="75" rx="6" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.5"/>
+    <text x="24" y="32" font-size="20" font-weight="bold" fill="#0F172A">核心证据价值：</text>
+    <text x="170" y="32" font-size="20" fill="#334155">Liu 等人 (2024) 首次在完全相同的水介质薄带放电装置上，实现了微细球形软磁非晶粉末的直接制备，</text>
+    <text x="24" y="58" font-size="20" fill="#334155">为本课题选型提供了目前学术界最高相关度、最直接的工艺与物理实验支撑，彻底消除路线原理性质疑。</text>
+  </g>
+</svg>

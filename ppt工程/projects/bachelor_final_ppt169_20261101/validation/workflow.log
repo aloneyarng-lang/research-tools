@@ -1,0 +1,233 @@
+
+=== 2026-11-01T01:50:48.698Z NOTE id=962676afb5f0 ===
+Project initialized: profile=default; canvas=ppt169; path=C:\Users\alone\OneDrive\Desktop\tools\projects\bachelor_final_ppt169_20261101
+
+=== 2026-11-01T01:51:18.642Z PYTHON run=78f66a0b678a ===
+cwd: C:\Users\alone\OneDrive\Desktop\tools
+argv: ["C:\\Users\\alone\\OneDrive\\Desktop\\tools\\ppt-master\\.venv\\Scripts\\python.exe", "C:\\Users\\alone\\OneDrive\\Desktop\\tools\\ppt-master\\skills\\ppt-master\\scripts\\project_manager.py", "import-sources", "C:\\Users\\alone\\OneDrive\\Desktop\\tools\\projects\\bachelor_final_ppt169_20261101", "C:\\Users\\alone\\OneDrive\\Desktop\\tools\\projects\\20261101_alloy_research.md", "C:\\Users\\alone\\OneDrive\\Desktop\\tools\\projects\\20261101_alloy_research.facts.json", "C:\\Users\\alone\\OneDrive\\Desktop\\tools\\output\\20261101_bachelor-alloy-selection\\research\\核验原文页摘录.md", "C:\\Users\\alone\\OneDrive\\Desktop\\tools\\input\\fe-soft-magnetic-composition-research\\Fe基非晶合金条带制粉及性能检测.png", "C:\\Users\\alone\\OneDrive\\Desktop\\tools\\output\\ppt-default-style\\assets\\buaa_logo.png", "--copy"]
+stdout:
+  [OK] Imported sources into: C:\Users\alone\OneDrive\Desktop\tools\projects\bachelor_final_ppt169_20261101
+=== 2026-11-01T01:51:20.421Z END run=78f66a0b678a elapsed_ms=1780 output_lines=15 retained=1 omitted=14 ===
+
+=== 2026-11-01T01:51:34.900Z PYTHON run=c8eff7cb81f1 ===
+cwd: C:\Users\alone\OneDrive\Desktop\tools
+argv: ["C:\\Users\\alone\\OneDrive\\Desktop\\tools\\ppt-master\\.venv\\Scripts\\python.exe", "C:\\Users\\alone\\OneDrive\\Desktop\\tools\\ppt-master\\skills\\ppt-master\\scripts\\apply_template.py", "C:\\Users\\alone\\OneDrive\\Desktop\\tools\\projects\\bachelor_final_ppt169_20261101", "--root", "C:\\Users\\alone\\OneDrive\\Desktop\\tools\\ppt-master\\skills\\ppt-master\\templates\\styles\\reference-research-blue"]
+stdout:
+  [OK] installed 1 file(s) into C:\Users\alone\OneDrive\Desktop\tools\projects\bachelor_final_ppt169_20261101
+=== 2026-11-01T01:51:38.267Z END run=c8eff7cb81f1 elapsed_ms=3375 output_lines=4 retained=1 omitted=3 ===
+
+=== 2026-11-01T06:47:59.414Z PYTHON run=15d799d8366e ===
+cwd: C:\Users\alone\OneDrive\Desktop\tools
+argv: ["C:\\Users\\alone\\OneDrive\\Desktop\\tools\\ppt-master\\.venv\\Scripts\\python.exe", "ppt-master/skills/ppt-master/scripts/project_manager.py", "validate", "projects/bachelor_final_ppt169_20261101"]
+stdout:
+  [ERROR]
+    - design_spec.md schema: missing section 'icon_usage'
+  [WARN]
+    - svg_output directory is empty, no SVG files found
+  [ERROR] Project structure is invalid.
+=== 2026-11-01T06:48:01.284Z END run=15d799d8366e elapsed_ms=1875 output_lines=7 retained=5 omitted=2 ===
+
+=== 2026-11-01T06:48:10.486Z PYTHON run=d5ba812eb5f1 ===
+cwd: C:\Users\alone\OneDrive\Desktop\tools
+argv: ["C:\\Users\\alone\\OneDrive\\Desktop\\tools\\ppt-master\\.venv\\Scripts\\python.exe", "ppt-master/skills/ppt-master/scripts/text_measure.py", "calibrate", "projects/bachelor_final_ppt169_20261101", "--outline"]
+=== 2026-11-01T06:48:10.915Z END run=d5ba812eb5f1 elapsed_ms=422 output_lines=14 retained=0 omitted=14 ===
+
+=== 2026-11-01T06:48:17.552Z PYTHON run=3deb382f71dc ===
+cwd: C:\Users\alone\OneDrive\Desktop\tools
+argv: ["C:\\Users\\alone\\OneDrive\\Desktop\\tools\\ppt-master\\.venv\\Scripts\\python.exe", "ppt-master/skills/ppt-master/scripts/project_manager.py", "validate", "projects/bachelor_final_ppt169_20261101"]
+stdout:
+  [WARN]
+  [OK] Project structure is valid, with warnings.
+=== 2026-11-01T06:48:19.261Z END run=3deb382f71dc elapsed_ms=1703 output_lines=5 retained=2 omitted=3 ===
+
+=== 2026-11-01T06:49:44.491Z PYTHON run=70fe605ec4af ===
+cwd: C:\Users\alone\OneDrive\Desktop\tools
+argv: ["C:\\Users\\alone\\OneDrive\\Desktop\\tools\\ppt-master\\.venv\\Scripts\\python.exe", "ppt-master/skills/ppt-master/scripts/stamp_native_fallbacks.py", "projects/bachelor_final_ppt169_20261101/svg_output/04_energy.svg", "--write"]
+=== 2026-11-01T06:49:44.519Z END run=70fe605ec4af elapsed_ms=30 output_lines=2 retained=0 omitted=2 ===
+
+=== 2026-11-01T06:49:51.756Z PYTHON run=2c9e18224047 ===
+cwd: C:\Users\alone\OneDrive\Desktop\tools
+argv: ["C:\\Users\\alone\\OneDrive\\Desktop\\tools\\ppt-master\\.venv\\Scripts\\python.exe", "ppt-master/skills/ppt-master/scripts/svg_quality_checker.py", "projects/bachelor_final_ppt169_20261101", "--canonical-authoring", "--stage", "early", "--json"]
+stdout:
+  [WARN] 01_selection.svg - Passed (with warnings)
+     [WARN] <text> (x=60, y=481; text='Fe73.5Si13.5B9Cu1Nb3…') exceeds <g id="comparison-option"> data-pptx-bounds on the vertical axis: content (60.0, 457.2)-(500.1, 621.8), container (60.0, 395.0)-(615.0, 620.0), overflow horizontal 0.0%, vertical 0.8% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text
+     [WARN] <text> (x=665, y=481; text='已有高饱和磁感带材研究。本次未取得同工况…') exceeds <g id="extension-option"> data-pptx-bounds on the vertical axis: content (665.0, 457.2)-(1050.8, 621.8), container (665.0, 395.0)-(1220.0, 620.0), overflow horizontal 0.0%, vertical 0.8% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text
+  [OK] 02_state.svg - Passed
+  [WARN] 03_scope.svg - Passed (with warnings)
+  [SUMMARY] Check Summary
+  Total files: 5
+    [OK] Fully passed: 2 (40%)
+    [WARN] With warnings: 3 (60%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 4        advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 5 | text: 58 | images: 6 | icons: 0
+    Geometry: SVG elements 34 | native presets 0 | page-frame elements 5 | marker uses 2
+  [REPORT] JSON quality report exported: projects\bachelor_final_ppt169_20261101\validation\svg_quality_early_report.json
+=== 2026-11-01T06:49:54.456Z END run=2c9e18224047 elapsed_ms=2702 output_lines=47 retained=19 omitted=28 ===
+
+=== 2026-11-01T06:52:02.419Z PYTHON run=839683b850f1 ===
+cwd: C:\Users\alone\OneDrive\Desktop\tools
+argv: ["C:\\Users\\alone\\OneDrive\\Desktop\\tools\\ppt-master\\.venv\\Scripts\\python.exe", "ppt-master/skills/ppt-master/scripts/stamp_native_fallbacks.py", "projects/bachelor_final_ppt169_20261101/svg_output", "--write"]
+=== 2026-11-01T06:52:02.527Z END run=839683b850f1 elapsed_ms=108 output_lines=10 retained=0 omitted=10 ===
+
+=== 2026-11-01T06:52:13.345Z PYTHON run=89f1e8031718 ===
+cwd: C:\Users\alone\OneDrive\Desktop\tools
+argv: ["C:\\Users\\alone\\OneDrive\\Desktop\\tools\\ppt-master\\.venv\\Scripts\\python.exe", "ppt-master/skills/ppt-master/scripts/svg_quality_checker.py", "projects/bachelor_final_ppt169_20261101", "--canonical-authoring", "--stage", "final", "--json"]
+stdout:
+  [OK] 01_selection.svg - Passed
+  [WARN] 06_loss.svg - Passed (with warnings)
+     [WARN] <text> (x=747, y=497; text='122.6') exceeds <g id="core-loss"> data-pptx-bounds on the horizontal axis: content (747.0, 473.2)-(832.7, 506.8), container (60.0, 190.0)-(830.0, 590.0), overflow horizontal 0.4%, vertical 0.0% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text; ≈17.1 px per Latin char at 28px incl. headroom; ≈44 chars fit in 770 px
+     [WARN] <text> (x=875, y=274; text='1wt%酚醛、800MPa；N₂下423…') exceeds <g id="core-processing"> data-pptx-bounds on the horizontal axis: content (875.0, 250.2)-(1231.2, 589.8), container (875.0, 185.0)-(1220.0, 635.0), overflow horizontal 3.2%, vertical 0.0% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text; ≈29.7 px per CJK char at 28px incl. headroom; ≈11 chars fit in 345 px
+     [WARN] data-pptx-replace-with marker core-loss: Native PPTX chart visible text not projected: '小粒径分级粉末所制粉芯（SS）', 'FeSi-SS（晶态对照）'. Use categories/data labels/axis labels/legend or companion text. For formatted value labels, set data_labels.number_format to match the fallback. (blocks --native-charts-and-tables export)
+  [SUMMARY] Check Summary
+  Total files: 9
+    [OK] Fully passed: 7 (77%)
+    [WARN] With warnings: 2 (22%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 6        advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 9 | text: 115 | images: 10 | icons: 0
+    Geometry: SVG elements 56 | native presets 0 | page-frame elements 9 | marker uses 2
+  [REPORT] JSON quality report exported: projects\bachelor_final_ppt169_20261101\validation\svg_quality_report.json
+=== 2026-11-01T06:52:16.190Z END run=89f1e8031718 elapsed_ms=2844 output_lines=57 retained=19 omitted=38 ===
+
+=== 2026-11-01T06:53:00.404Z PYTHON run=5414fcdb5263 ===
+cwd: C:\Users\alone\OneDrive\Desktop\tools
+argv: ["C:\\Users\\alone\\OneDrive\\Desktop\\tools\\ppt-master\\.venv\\Scripts\\python.exe", "ppt-master/skills/ppt-master/scripts/stamp_native_fallbacks.py", "projects/bachelor_final_ppt169_20261101/svg_output", "--write"]
+=== 2026-11-01T06:53:00.476Z END run=5414fcdb5263 elapsed_ms=77 output_lines=10 retained=0 omitted=10 ===
+
+=== 2026-11-01T06:53:02.021Z PYTHON run=f05b1465a368 ===
+cwd: C:\Users\alone\OneDrive\Desktop\tools
+argv: ["C:\\Users\\alone\\OneDrive\\Desktop\\tools\\ppt-master\\.venv\\Scripts\\python.exe", "ppt-master/skills/ppt-master/scripts/svg_quality_checker.py", "projects/bachelor_final_ppt169_20261101", "--canonical-authoring", "--stage", "final", "--json"]
+stdout:
+  [OK] 01_selection.svg - Passed
+  [WARN] 06_loss.svg - Passed (with warnings)
+     [WARN] <text> (x=875, y=274; text='1wt%酚醛、800MPa；N₂下423…') exceeds <g id="core-processing"> data-pptx-bounds on the horizontal axis: content (875.0, 250.2)-(1231.2, 589.8), container (875.0, 185.0)-(1220.0, 635.0), overflow horizontal 3.2%, vertical 0.0% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text; ≈29.7 px per CJK char at 28px incl. headroom; ≈11 chars fit in 345 px
+  [SUMMARY] Check Summary
+  Total files: 9
+    [OK] Fully passed: 8 (88%)
+    [WARN] With warnings: 1 (11%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 1        advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 9 | text: 115 | images: 10 | icons: 0
+    Geometry: SVG elements 56 | native presets 0 | page-frame elements 9 | marker uses 2
+  [REPORT] JSON quality report exported: projects\bachelor_final_ppt169_20261101\validation\svg_quality_report.json
+=== 2026-11-01T06:53:05.107Z END run=f05b1465a368 elapsed_ms=3077 output_lines=52 retained=17 omitted=35 ===
+
+=== 2026-11-01T06:54:29.601Z PYTHON run=0a0448bf4d7b ===
+cwd: C:\Users\alone\OneDrive\Desktop\tools
+argv: ["C:\\Users\\alone\\OneDrive\\Desktop\\tools\\ppt-master\\.venv\\Scripts\\python.exe", "ppt-master/skills/ppt-master/scripts/svg_quality_checker.py", "projects/bachelor_final_ppt169_20261101", "--canonical-authoring", "--stage", "final", "--json"]
+stdout:
+  [OK] 01_selection.svg - Passed
+  [SUMMARY] Check Summary
+  Total files: 9
+    [OK] Fully passed: 9 (100%)
+    [WARN] With warnings: 0 (0%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 0        advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 9 | text: 115 | images: 10 | icons: 0
+    Geometry: SVG elements 56 | native presets 0 | page-frame elements 9 | marker uses 2
+  [REPORT] JSON quality report exported: projects\bachelor_final_ppt169_20261101\validation\svg_quality_report.json
+=== 2026-11-01T06:54:32.423Z END run=0a0448bf4d7b elapsed_ms=2827 output_lines=45 retained=15 omitted=30 ===
+
+=== 2026-11-01T06:54:34.022Z PYTHON run=ecc4febb0477 ===
+cwd: C:\Users\alone\OneDrive\Desktop\tools
+argv: ["C:\\Users\\alone\\OneDrive\\Desktop\\tools\\ppt-master\\.venv\\Scripts\\python.exe", "ppt-master/skills/ppt-master/scripts/total_md_split.py", "projects/bachelor_final_ppt169_20261101"]
+stdout:
+  [OK] SVG files and notes have one-to-one correspondence
+  [Done] Successfully generated 9/9 file(s)
+  [Done] Notes splitting complete
+=== 2026-11-01T06:54:34.050Z END run=ecc4febb0477 elapsed_ms=30 output_lines=18 retained=3 omitted=15 ===
+
+=== 2026-11-01T06:54:35.623Z PYTHON run=35732facb6c6 ===
+cwd: C:\Users\alone\OneDrive\Desktop\tools
+argv: ["C:\\Users\\alone\\OneDrive\\Desktop\\tools\\ppt-master\\.venv\\Scripts\\python.exe", "ppt-master/skills/ppt-master/scripts/finalize_svg.py", "projects/bachelor_final_ppt169_20261101"]
+stdout:
+  [OK] Done!
+=== 2026-11-01T06:54:37.435Z END run=35732facb6c6 elapsed_ms=1796 output_lines=12 retained=1 omitted=11 ===
+
+=== 2026-11-01T06:54:39.051Z PYTHON run=5cdfe4a6cc4e ===
+cwd: C:\Users\alone\OneDrive\Desktop\tools
+argv: ["C:\\Users\\alone\\OneDrive\\Desktop\\tools\\ppt-master\\.venv\\Scripts\\python.exe", "ppt-master/skills/ppt-master/scripts/svg_to_pptx.py", "projects/bachelor_final_ppt169_20261101", "--no-animations"]
+stdout:
+  [Done] Saved: projects\bachelor_final_ppt169_20261101\exports\bachelor_final_20261101_145441.pptx
+    [POSTFLIGHT] status=passed quality_gate=passed slides=9 warning_categories=0
+    [PPTX] projects\bachelor_final_ppt169_20261101\exports\bachelor_final_20261101_145441.pptx
+    [REPORT] projects\bachelor_final_ppt169_20261101\validation\bachelor_final_20261101_145441.report.json
+=== 2026-11-01T06:54:44.693Z END run=5cdfe4a6cc4e elapsed_ms=5641 output_lines=49 retained=4 omitted=45 ===
+
+=== 2026-11-01T06:56:52.881Z PYTHON run=add5d6d4b20f ===
+cwd: C:\Users\alone\OneDrive\Desktop\tools
+argv: ["C:\\Users\\alone\\OneDrive\\Desktop\\tools\\ppt-master\\.venv\\Scripts\\python.exe", "ppt-master/skills/ppt-master/scripts/svg_quality_checker.py", "projects/bachelor_final_ppt169_20261101", "--canonical-authoring", "--stage", "final", "--json"]
+stdout:
+  [OK] 01_selection.svg - Passed
+  [SUMMARY] Check Summary
+  Total files: 9
+    [OK] Fully passed: 9 (100%)
+    [WARN] With warnings: 0 (0%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 0        advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 9 | text: 115 | images: 10 | icons: 0
+    Geometry: SVG elements 56 | native presets 0 | page-frame elements 9 | marker uses 2
+  [REPORT] JSON quality report exported: projects\bachelor_final_ppt169_20261101\validation\svg_quality_report.json
+=== 2026-11-01T06:56:55.789Z END run=add5d6d4b20f elapsed_ms=2906 output_lines=45 retained=15 omitted=30 ===
+
+=== 2026-11-01T06:56:57.414Z PYTHON run=b189c070580d ===
+cwd: C:\Users\alone\OneDrive\Desktop\tools
+argv: ["C:\\Users\\alone\\OneDrive\\Desktop\\tools\\ppt-master\\.venv\\Scripts\\python.exe", "ppt-master/skills/ppt-master/scripts/finalize_svg.py", "projects/bachelor_final_ppt169_20261101"]
+stdout:
+  [OK] Done!
+=== 2026-11-01T06:56:59.520Z END run=b189c070580d elapsed_ms=2108 output_lines=12 retained=1 omitted=11 ===
+
+=== 2026-11-01T06:57:01.142Z PYTHON run=64013a89810c ===
+cwd: C:\Users\alone\OneDrive\Desktop\tools
+argv: ["C:\\Users\\alone\\OneDrive\\Desktop\\tools\\ppt-master\\.venv\\Scripts\\python.exe", "ppt-master/skills/ppt-master/scripts/svg_to_pptx.py", "projects/bachelor_final_ppt169_20261101", "--no-animations"]
+stdout:
+  [Done] Saved: projects\bachelor_final_ppt169_20261101\exports\bachelor_final_20261101_145703.pptx
+    [POSTFLIGHT] status=passed quality_gate=passed slides=9 warning_categories=0
+    [PPTX] projects\bachelor_final_ppt169_20261101\exports\bachelor_final_20261101_145703.pptx
+    [REPORT] projects\bachelor_final_ppt169_20261101\validation\bachelor_final_20261101_145703.report.json
+=== 2026-11-01T06:57:05.431Z END run=64013a89810c elapsed_ms=4280 output_lines=49 retained=4 omitted=45 ===
+
+=== 2026-11-01T07:00:29.021Z PYTHON run=4e65561b14fc ===
+cwd: C:\Users\alone\OneDrive\Desktop\tools
+argv: ["C:\\Users\\alone\\OneDrive\\Desktop\\tools\\ppt-master\\.venv\\Scripts\\python.exe", "ppt-master/skills/ppt-master/scripts/total_md_split.py", "projects/bachelor_final_ppt169_20261101"]
+stdout:
+  [OK] SVG files and notes have one-to-one correspondence
+  [Done] Successfully generated 9/9 file(s)
+  [Done] Notes splitting complete
+=== 2026-11-01T07:00:29.066Z END run=4e65561b14fc elapsed_ms=47 output_lines=18 retained=3 omitted=15 ===
+
+=== 2026-11-01T07:00:30.655Z PYTHON run=781d57ee874c ===
+cwd: C:\Users\alone\OneDrive\Desktop\tools
+argv: ["C:\\Users\\alone\\OneDrive\\Desktop\\tools\\ppt-master\\.venv\\Scripts\\python.exe", "ppt-master/skills/ppt-master/scripts/svg_to_pptx.py", "projects/bachelor_final_ppt169_20261101", "--no-animations"]
+stdout:
+  [Done] Saved: projects\bachelor_final_ppt169_20261101\exports\bachelor_final_20261101_150033.pptx
+    [POSTFLIGHT] status=passed quality_gate=passed slides=9 warning_categories=0
+    [PPTX] projects\bachelor_final_ppt169_20261101\exports\bachelor_final_20261101_150033.pptx
+    [REPORT] projects\bachelor_final_ppt169_20261101\validation\bachelor_final_20261101_150033.report.json
+=== 2026-11-01T07:00:34.837Z END run=781d57ee874c elapsed_ms=4171 output_lines=49 retained=4 omitted=45 ===

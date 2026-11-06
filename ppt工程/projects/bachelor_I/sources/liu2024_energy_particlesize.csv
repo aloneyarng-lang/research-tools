@@ -1,0 +1,5 @@
+pulse_energy_mJ,discharge_voltage_V,pulse_width_us,peak_current_A,D50_um,D99_um,raw_material,state,medium,source_citation,locator
+1.08,20,6,9.0,3.9,12.5,Fe78Si9B13 ribbon (50mm x 30um),amorphous spherical powder,deionized water,"Liu et al., J. Mater. Process. Technol. 333 (2024) 118610",PDF p4-5 Fig.2 Table 1
+1.56,20,6,13.0,4.5,14.3,Fe78Si9B13 ribbon (50mm x 30um),amorphous spherical powder,deionized water,"Liu et al., J. Mater. Process. Technol. 333 (2024) 118610",PDF p4-5 Fig.2 Table 1
+1.98,20,6,16.5,5.0,15.8,Fe78Si9B13 ribbon (50mm x 30um),amorphous spherical powder,deionized water,"Liu et al., J. Mater. Process. Technol. 333 (2024) 118610",PDF p4-5 Fig.2 Table 1
+2.52,20,6,21.0,5.9,17.7,Fe78Si9B13 ribbon (50mm x 30um),amorphous spherical powder,deionized water,"Liu et al., J. Mater. Process. Technol. 333 (2024) 118610",PDF p4-5 Fig.2 Table 1

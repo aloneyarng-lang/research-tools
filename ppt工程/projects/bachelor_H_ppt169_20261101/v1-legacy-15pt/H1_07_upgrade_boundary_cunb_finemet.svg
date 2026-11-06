@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="1280" height="8" fill="#0352A4"/>
+  
+  <!-- Header & Logo -->
+  <text x="60" y="52" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4" letter-spacing="1">候选稿 H1-07 · 升级边界与准入判决Ⅰ</text>
+  <text x="60" y="90" font-size="28" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0F172A">适用边界与升级判决Ⅰ：何时可转向 Fe-Si-B-Cu-Nb (FINEMET)？</text>
+  <line x1="60" y1="108" x2="1220" y2="108" stroke="#CBD5E1" stroke-width="1.5"/>
+  <image href="../images/buaa_logo.png" x="1060" y="28" width="160" height="36" preserveAspectRatio="xMidYMid meet"/>
+
+  <!-- Left: 4 Hard Preconditions -->
+  <g transform="translate(60, 126)">
+    <rect width="565" height="510" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+    <rect width="565" height="42" rx="6" fill="#EBF3FB"/>
+    <text x="20" y="28" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4">升级至 Cu-Nb 路线的四大必备充要前提</text>
+
+    <!-- Gate 1 -->
+    <g transform="translate(24, 60)">
+      <rect width="517" height="95" rx="4" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+      <text x="16" y="28" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4">门槛 1：具备高纯气氛/真空精密退火装备</text>
+      <text x="16" y="58" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• FINEMET需在 ~540-560℃ 保温约 1 小时以析出纳米晶；</text>
+      <text x="16" y="82" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 微米级粉末比表面积巨大，常规炉退火极易导致粉末严重氧化烧结板结。</text>
+    </g>
+
+    <!-- Gate 2 -->
+    <g transform="translate(24, 168)">
+      <rect width="517" height="95" rx="4" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+      <text x="16" y="28" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4">门槛 2：研究重心由“制粉”转向“组织动力学”</text>
+      <text x="16" y="58" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• Yoshizawa 1990机理：Cu原子团簇促进bcc形核，Nb偏聚钉扎晶界；</text>
+      <text x="16" y="82" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 必须具备TEM晶粒观测（~10 nm）和DSC两阶段析晶分析条件。</text>
+    </g>
+
+    <!-- Gate 3 -->
+    <g transform="translate(24, 276)">
+      <rect width="517" height="95" rx="4" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+      <text x="16" y="28" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4">门槛 3：课题目标聚焦高频超高磁导率元器件</text>
+      <text x="16" y="58" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 目标是制备μe>10000的纳米晶磁芯，而非仅考核粉末粒度及得率；</text>
+      <text x="16" y="82" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 具备磁粉芯包覆压制、高频B-H分析仪测试成型器件的能力。</text>
+    </g>
+
+    <!-- Gate 4 Summary -->
+    <g transform="translate(24, 384)">
+      <rect width="517" height="95" rx="4" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1"/>
+      <text x="16" y="28" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#B91C1C">判定结果：若上述装备不具备，严禁盲目升级</text>
+      <text x="16" y="58" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#7F1D1D">• 缺少晶化退火，直接放电粉末与FeSiB同为非晶态，无任何性能优势；</text>
+      <text x="16" y="82" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#7F1D1D">• 盲目采用1K107带材徒增材料成本与Nb元素烧损不确定性。</text>
+    </g>
+  </g>
+
+  <!-- Right: Upgrade Decision Logic -->
+  <g transform="translate(655, 126)">
+    <rect width="565" height="510" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+    <rect width="565" height="42" rx="6" fill="#EBF3FB"/>
+    <text x="20" y="28" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4">本科课题阶段性决策路径与角色定位</text>
+
+    <text x="24" y="80" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0F172A">定位：Cu-Nb体系定位为“可选进阶对照”，非主线</text>
+    
+    <g transform="translate(24, 100)">
+      <rect width="517" height="150" rx="4" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+      <text x="16" y="30" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4">方案 A (推荐基线)：Fe78Si9B13 独挑主线</text>
+      <text x="16" y="62" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 全力探索放电间隙、脉冲能量、介质流速对粉末成形影响；</text>
+      <text x="16" y="90" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 以极低试错成本确保本科论文实验 100% 顺利按期闭环；</text>
+      <text x="16" y="120" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#059669">✓ 结论确凿，进度可控，抗风险能力最强。</text>
+    </g>
+
+    <g transform="translate(24, 270)">
+      <rect width="517" height="150" rx="4" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+      <text x="16" y="30" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#64748B">方案 B (进阶拓展)：1K107 作为单点平行对照</text>
+      <text x="16" y="62" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 仅在基线放电工艺已彻底跑通的前提下，采购少量1K107薄带；</text>
+      <text x="16" y="90" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 在相同能量下制备一批粉末，做XRD弥散峰与非晶粉芯损耗比对；</text>
+      <text x="16" y="120" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4">✓ 仅作为复现 59.1 vs 70.1 mW/cm³ 的佐证。</text>
+    </g>
+
+    <line x1="24" y1="440" x2="541" y2="440" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="24" y="475" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#64748B">学术依据：Yoshizawa 1990 原文机制；Liu 2024 JMPT p8 对照论断</text>
+  </g>
+
+  <!-- Footer Info -->
+  <text x="60" y="680" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#64748B">北京航空航天大学 本科毕业设计材料选型论证 · 批次H候选稿</text>
+  <text x="1170" y="680" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4">第 7 页</text>
+</svg>

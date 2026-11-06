@@ -1,0 +1,354 @@
+
+=== 2026-11-01T03:09:02.293Z NOTE id=e2e8768180c3 ===
+Project initialized: profile=default; canvas=ppt169; path=C:\Users\alone\OneDrive\Desktop\tools\projects\bachelor_C_revision_01_ppt169_20261101
+
+=== 2026-11-01T03:09:06.378Z PYTHON run=4f471e3311cd ===
+cwd: C:\Users\alone\OneDrive\Desktop\tools
+argv: ["C:\\Program Files\\Python311\\python.exe", "C:\\Users\\alone\\OneDrive\\Desktop\\tools\\ppt-master\\skills\\ppt-master\\scripts\\apply_template.py", "C:\\Users\\alone\\OneDrive\\Desktop\\tools\\projects\\bachelor_C_revision_01_ppt169_20261101", "--style", "reference-research-blue"]
+stderr:
+  usage: apply_template.py [-h] [--root WORKSPACE_ROOT] [--dry-run]
+                           [--skip-validation]
+                           project_path
+  apply_template.py: error: unrecognized arguments: --style reference-research-blue
+=== 2026-11-01T03:09:06.662Z END run=4f471e3311cd elapsed_ms=281 output_lines=4 retained=4 omitted=0 ===
+
+=== 2026-11-01T03:09:15.804Z PYTHON run=4d12abb62476 ===
+cwd: C:\Users\alone\OneDrive\Desktop\tools
+argv: ["C:\\Program Files\\Python311\\python.exe", "C:\\Users\\alone\\OneDrive\\Desktop\\tools\\ppt-master\\skills\\ppt-master\\scripts\\apply_template.py", "--root", "C:\\Users\\alone\\OneDrive\\Desktop\\tools\\ppt-master\\skills\\ppt-master\\templates\\styles\\reference-research-blue", "C:\\Users\\alone\\OneDrive\\Desktop\\tools\\projects\\bachelor_C_revision_01_ppt169_20261101"]
+stdout:
+  [OK] installed 1 file(s) into C:\Users\alone\OneDrive\Desktop\tools\projects\bachelor_C_revision_01_ppt169_20261101
+=== 2026-11-01T03:09:18.407Z END run=4d12abb62476 elapsed_ms=2610 output_lines=4 retained=1 omitted=3 ===
+
+=== 2026-11-01T03:09:57.403Z PYTHON run=5e7bf4bae376 ===
+cwd: C:\Users\alone\OneDrive\Desktop\tools
+argv: ["C:\\Program Files\\Python311\\python.exe", "C:\\Users\\alone\\OneDrive\\Desktop\\tools\\ppt-master\\skills\\ppt-master\\scripts\\svg_quality_checker.py", "C:\\Users\\alone\\OneDrive\\Desktop\\tools\\projects\\bachelor_C_revision_01_ppt169_20261101"]
+stdout:
+  [ERROR] No SVG files found in: C:\Users\alone\OneDrive\Desktop\tools\projects\bachelor_C_revision_01_ppt169_20261101
+  [SUMMARY] Check Summary
+  Total files: 0
+    [OK] Fully passed: 0 (0%)
+    [WARN] With warnings: 0 (0%)
+    [ERROR] With errors: 1 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 0        advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  Issue categories:
+    Input issues: 1
+    1. XML well-formedness: write typography as raw Unicode (—, ©, →, NBSP); escape XML reserved chars as &amp; &lt; &gt; &quot; &apos; — never use HTML named entities like &nbsp; &mdash; &copy;
+    2. viewBox issues: root viewBox is the canvas authority (see references/canvas-formats.md)
+    3. Paint recommendation: generated SVG prefers uppercase #RRGGBB plus channel-specific opacity; compatible alternatives remain non-blocking
+    4. foreignObject: Use <text> + <tspan> for manual line breaks
+=== 2026-11-01T03:09:59.286Z END run=5e7bf4bae376 elapsed_ms=1891 output_lines=21 retained=17 omitted=4 ===
+
+=== 2026-11-01T03:11:55.127Z PYTHON run=272abc4ba918 ===
+cwd: C:\Users\alone\OneDrive\Desktop\tools
+argv: ["C:\\Program Files\\Python311\\python.exe", "C:\\Users\\alone\\OneDrive\\Desktop\\tools\\ppt-master\\skills\\ppt-master\\scripts\\svg_quality_checker.py", "C:\\Users\\alone\\OneDrive\\Desktop\\tools\\projects\\bachelor_C_revision_01_ppt169_20261101"]
+stdout:
+  [ERROR] slide_01.svg - Failed
+     viewBox: 0 0 1280 720
+     [ERROR] <image id="img_buaa_logo"> invalid image source: External image not found: images/buaa_logo.png
+     [ERROR] <rect id="bg"> data-pptx-bounds is valid only on <g> layout modules
+     [ERROR] <text id="slide_title"> data-pptx-bounds is valid only on <g> layout modules
+     [ERROR] <image id="img_buaa_logo"> data-pptx-bounds is valid only on <g> layout modules
+     [ERROR] <rect id="th_bg"> data-pptx-bounds is valid only on <g> layout modules
+     [ERROR] <text id="th_c1"> data-pptx-bounds is valid only on <g> layout modules
+     [ERROR] <text id="th_c2"> data-pptx-bounds is valid only on <g> layout modules
+     [ERROR] <text id="th_c3"> data-pptx-bounds is valid only on <g> layout modules
+     [ERROR] <rect id="r1_bg"> data-pptx-bounds is valid only on <g> layout modules
+     [ERROR] <text id="r1_c1"> data-pptx-bounds is valid only on <g> layout modules
+     [ERROR] <text id="r1_c2"> data-pptx-bounds is valid only on <g> layout modules
+     [ERROR] <text id="r1_c3"> data-pptx-bounds is valid only on <g> layout modules
+     [ERROR] <rect id="r2_bg"> data-pptx-bounds is valid only on <g> layout modules
+     [ERROR] <text id="r2_c1"> data-pptx-bounds is valid only on <g> layout modules
+     [ERROR] <text id="r2_c2"> data-pptx-bounds is valid only on <g> layout modules
+     [ERROR] <text id="r2_c3"> data-pptx-bounds is valid only on <g> layout modules
+     [ERROR] <rect id="r3_bg"> data-pptx-bounds is valid only on <g> layout modules
+     [ERROR] <text id="r3_c1"> data-pptx-bounds is valid only on <g> layout modules
+     [ERROR] <text id="r3_c2"> data-pptx-bounds is valid only on <g> layout modules
+     [ERROR] <text id="r3_c3"> data-pptx-bounds is valid only on <g> layout modules
+     [ERROR] <rect id="r_sum_bg"> data-pptx-bounds is valid only on <g> layout modules
+     [ERROR] <text id="r_sum_txt"> data-pptx-bounds is valid only on <g> layout modules
+     [ERROR] <rect id="card_bg"> data-pptx-bounds is valid only on <g> layout modules
+     [ERROR] <rect id="card_header"> data-pptx-bounds is valid only on <g> layout modules
+     [ERROR] <text id="card_title"> data-pptx-bounds is valid only on <g> layout modules
+     [ERROR] <text id="p1_tag"> data-pptx-bounds is valid only on <g> layout modules
+     [ERROR] <text id="p1_txt"> data-pptx-bounds is valid only on <g> layout modules
+     [ERROR] <text id="p2_tag"> data-pptx-bounds is valid only on <g> layout modules
+     [ERROR] <text id="p2_txt"> data-pptx-bounds is valid only on <g> layout modules
+     [ERROR] <text id="p3_tag"> data-pptx-bounds is valid only on <g> layout modules
+     [ERROR] <text id="p3_txt"> data-pptx-bounds is valid only on <g> layout modules
+     [ERROR] <text id="p4_tag"> data-pptx-bounds is valid only on <g> layout modules
+     [ERROR] <text id="p4_txt"> data-pptx-bounds is valid only on <g> layout modules
+     [ERROR] <text id="footnote"> data-pptx-bounds is valid only on <g> layout modules
+     [ERROR] <text id="r1_c3"> exceeds <g id="table_group"> data-pptx-bounds on the horizontal axis: content (410.0, 211.2)-(802.7, 284.8), container (60.0, 125.0)-(730.0, 640.0), overflow horizontal 10.8%, vertical 0.0% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text; ≈23.1 px per mixed char at 28px incl. headroom; ≈29 chars fit in 670 px
+     [ERROR] <text id="r2_c3"> exceeds <g id="table_group"> data-pptx-bounds on the horizontal axis: content (410.0, 321.2)-(802.7, 394.8), container (60.0, 125.0)-(730.0, 640.0), overflow horizontal 10.8%, vertical 0.0% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text; ≈23.1 px per mixed char at 28px incl. headroom; ≈29 chars fit in 670 px
+     [ERROR] <text id="r3_c3"> exceeds <g id="table_group"> data-pptx-bounds on the horizontal axis: content (410.0, 431.2)-(802.7, 504.8), container (60.0, 125.0)-(730.0, 640.0), overflow horizontal 10.8%, vertical 0.0% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text; ≈23.1 px per mixed char at 28px incl. headroom; ≈29 chars fit in 670 px
+     [ERROR] <text id="r_sum_txt"> exceeds <g id="table_group"> data-pptx-bounds on the horizontal axis: content (80.0, 531.6)-(797.6, 560.4), container (60.0, 125.0)-(730.0, 640.0), overflow horizontal 10.1%, vertical 0.0% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text; ≈25.6 px per mixed char at 24px incl. headroom; ≈26 chars fit in 670 px
+     [WARN] <text id="p4_txt"> exceeds <g id="card_group"> data-pptx-bounds on the horizontal axis: content (790.0, 541.2)-(1227.6, 574.8), container (760.0, 125.0)-(1220.0, 640.0), overflow horizontal 1.6%, vertical 0.0% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text; ≈27.3 px per mixed char at 28px incl. headroom; ≈16 chars fit in 460 px
+     [WARN] header_group: unknown data-pptx-role='group'
+     [WARN] slide_title: unknown data-pptx-role='title'
+     [WARN] img_buaa_logo: unknown data-pptx-role='image'
+     [WARN] table_group: unknown data-pptx-role='group'
+     [WARN] card_group: unknown data-pptx-role='group'
+  [ERROR] slide_02.svg - Failed
+     viewBox: 0 0 1280 720
+     [ERROR] <image id="img_buaa_logo"> invalid image source: External image not found: images/buaa_logo.png
+     [ERROR] <rect id="bg"> data-pptx-bounds is valid only on <g> layout modules
+     [ERROR] <text id="slide_title"> data-pptx-bounds is valid only on <g> layout modules
+     [ERROR] <image id="img_buaa_logo"> data-pptx-bounds is valid only on <g> layout modules
+     [ERROR] <rect id="c1_bg"> data-pptx-bounds is valid only on <g> layout modules
+     [ERROR] <rect id="c1_header"> data-pptx-bounds is valid only on <g> layout modules
+     [ERROR] <text id="c1_title"> data-pptx-bounds is valid only on <g> layout modules
+     [ERROR] <text id="c1_p1_tag"> data-pptx-bounds is valid only on <g> layout modules
+     [ERROR] <text id="c1_p1_txt"> data-pptx-bounds is valid only on <g> layout modules
+     [ERROR] <text id="c1_p2_tag"> data-pptx-bounds is valid only on <g> layout modules
+     [ERROR] <text id="c1_p2_txt"> data-pptx-bounds is valid only on <g> layout modules
+     [ERROR] <text id="c1_p3_tag"> data-pptx-bounds is valid only on <g> layout modules
+     [ERROR] <text id="c1_p3_txt"> data-pptx-bounds is valid only on <g> layout modules
+     [ERROR] <rect id="c2_bg"> data-pptx-bounds is valid only on <g> layout modules
+     [ERROR] <rect id="c2_header"> data-pptx-bounds is valid only on <g> layout modules
+     [ERROR] <text id="c2_title"> data-pptx-bounds is valid only on <g> layout modules
+     [ERROR] <text id="c2_p1_tag"> data-pptx-bounds is valid only on <g> layout modules
+     [ERROR] <text id="c2_p1_txt"> data-pptx-bounds is valid only on <g> layout modules
+     [ERROR] <text id="c2_p2_tag"> data-pptx-bounds is valid only on <g> layout modules
+     [ERROR] <text id="c2_p2_txt"> data-pptx-bounds is valid only on <g> layout modules
+     [ERROR] <text id="c2_p3_tag"> data-pptx-bounds is valid only on <g> layout modules
+     [ERROR] <text id="c2_p3_txt"> data-pptx-bounds is valid only on <g> layout modules
+     [ERROR] <rect id="c3_bg"> data-pptx-bounds is valid only on <g> layout modules
+     [ERROR] <rect id="c3_header"> data-pptx-bounds is valid only on <g> layout modules
+     [ERROR] <text id="c3_title"> data-pptx-bounds is valid only on <g> layout modules
+     [ERROR] <text id="c3_p1_tag"> data-pptx-bounds is valid only on <g> layout modules
+     [ERROR] <text id="c3_p1_txt"> data-pptx-bounds is valid only on <g> layout modules
+     [ERROR] <text id="c3_p2_tag"> data-pptx-bounds is valid only on <g> layout modules
+     [ERROR] <text id="c3_p2_txt"> data-pptx-bounds is valid only on <g> layout modules
+     [ERROR] <text id="c3_p3_tag"> data-pptx-bounds is valid only on <g> layout modules
+     [ERROR] <text id="c3_p3_txt"> data-pptx-bounds is valid only on <g> layout modules
+     [ERROR] <rect id="bb_bg"> data-pptx-bounds is valid only on <g> layout modules
+     [ERROR] <text id="bb_title"> data-pptx-bounds is valid only on <g> layout modules
+     [ERROR] <text id="bb_txt"> data-pptx-bounds is valid only on <g> layout modules
+     [ERROR] <text id="footnote"> data-pptx-bounds is valid only on <g> layout modules
+     [ERROR] <text id="bb_txt"> exceeds <g id="bottom_banner"> data-pptx-bounds on the horizontal axis: content (80.0, 584.6)-(1341.5, 613.4), container (60.0, 535.0)-(1220.0, 630.0), overflow horizontal 10.5%, vertical 0.0% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text; ≈25.2 px per mixed char at 24px incl. headroom; ≈45 chars fit in 1160 px
+     [WARN] header_group: unknown data-pptx-role='group'
+     [WARN] slide_title: unknown data-pptx-role='title'
+     [WARN] img_buaa_logo: unknown data-pptx-role='image'
+     [WARN] card1_group: unknown data-pptx-role='group'
+     [WARN] card2_group: unknown data-pptx-role='group'
+     [WARN] card3_group: unknown data-pptx-role='group'
+  [ERROR] slide_03.svg - Failed
+     viewBox: 0 0 1280 720
+     [ERROR] <image id="img_buaa_logo"> invalid image source: External image not found: images/buaa_logo.png
+     [ERROR] <rect id="bg"> data-pptx-bounds is valid only on <g> layout modules
+     [ERROR] <text id="slide_title"> data-pptx-bounds is valid only on <g> layout modules
+     [ERROR] <image id="img_buaa_logo"> data-pptx-bounds is valid only on <g> layout modules
+     [ERROR] <rect id="lc_bg"> data-pptx-bounds is valid only on <g> layout modules
+     [ERROR] <rect id="lc_header"> data-pptx-bounds is valid only on <g> layout modules
+     [ERROR] <text id="lc_title"> data-pptx-bounds is valid only on <g> layout modules
+     [ERROR] <text id="lc_p1_tag"> data-pptx-bounds is valid only on <g> layout modules
+     [ERROR] <text id="lc_p1_txt"> data-pptx-bounds is valid only on <g> layout modules
+     [ERROR] <text id="lc_p2_tag"> data-pptx-bounds is valid only on <g> layout modules
+     [ERROR] <text id="lc_p2_txt"> data-pptx-bounds is valid only on <g> layout modules
+     [ERROR] <text id="lc_p3_tag"> data-pptx-bounds is valid only on <g> layout modules
+     [ERROR] <text id="lc_p3_txt"> data-pptx-bounds is valid only on <g> layout modules
+     [ERROR] <text id="lc_p4_tag"> data-pptx-bounds is valid only on <g> layout modules
+     [ERROR] <text id="lc_p4_txt"> data-pptx-bounds is valid only on <g> layout modules
+     [ERROR] <rect id="rc_bg"> data-pptx-bounds is valid only on <g> layout modules
+     [ERROR] <rect id="rc_header"> data-pptx-bounds is valid only on <g> layout modules
+     [ERROR] <text id="rc_title"> data-pptx-bounds is valid only on <g> layout modules
+     [ERROR] <text id="rc_s1_tag"> data-pptx-bounds is valid only on <g> layout modules
+     [ERROR] <text id="rc_s1_txt"> data-pptx-bounds is valid only on <g> layout modules
+     [ERROR] <text id="rc_s2_tag"> data-pptx-bounds is valid only on <g> layout modules
+     [ERROR] <text id="rc_s2_txt"> data-pptx-bounds is valid only on <g> layout modules
+     [ERROR] <text id="rc_s3_tag"> data-pptx-bounds is valid only on <g> layout modules
+     [ERROR] <text id="rc_s3_txt"> data-pptx-bounds is valid only on <g> layout modules
+     [ERROR] <text id="rc_s4_tag"> data-pptx-bounds is valid only on <g> layout modules
+     [ERROR] <text id="rc_s4_txt"> data-pptx-bounds is valid only on <g> layout modules
+     [ERROR] <text id="footnote"> data-pptx-bounds is valid only on <g> layout modules
+     [ERROR] <text id="lc_p3_txt"> exceeds <g id="left_col_group"> data-pptx-bounds on the horizontal axis: content (80.0, 441.2)-(673.6, 474.8), container (60.0, 125.0)-(620.0, 640.0), overflow horizontal 9.6%, vertical 0.0% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text; ≈29.7 px per CJK char at 28px incl. headroom; ≈18 chars fit in 560 px
+     [ERROR] <text id="lc_p4_txt"> exceeds <g id="left_col_group"> data-pptx-bounds on the horizontal axis: content (80.0, 541.2)-(703.3, 574.8), container (60.0, 125.0)-(620.0, 640.0), overflow horizontal 14.9%, vertical 0.0% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text; ≈29.7 px per CJK char at 28px incl. headroom; ≈18 chars fit in 560 px
+     [WARN] <text id="lc_p2_txt"> exceeds <g id="left_col_group"> data-pptx-bounds on the horizontal axis: content (80.0, 341.2)-(643.9, 374.8), container (60.0, 125.0)-(620.0, 640.0), overflow horizontal 4.3%, vertical 0.0% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text; ≈29.7 px per CJK char at 28px incl. headroom; ≈18 chars fit in 560 px
+     [WARN] header_group: unknown data-pptx-role='group'
+     [WARN] slide_title: unknown data-pptx-role='title'
+     [WARN] img_buaa_logo: unknown data-pptx-role='image'
+  [SUMMARY] Check Summary
+  Total files: 3
+    [OK] Fully passed: 0 (0%)
+    [WARN] With warnings: 0 (0%)
+    [ERROR] With errors: 4 (100%)
+  Provenance categories:
+    blocking: 104        hard findings; gate also requires exit 0
+    introduced: 19       advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 3 | text: 69 | images: 3 | icons: 0
+    Geometry: SVG elements 21 | native presets 0 | page-frame elements 3 | marker uses 0
+    [ERROR] Communication trace: design_spec.md must contain ## IX. Content Outline.
+    1. XML well-formedness: write typography as raw Unicode (—, ©, →, NBSP); escape XML reserved chars as &amp; &lt; &gt; &quot; &apos; — never use HTML named entities like &nbsp; &mdash; &copy;
+    2. viewBox issues: root viewBox is the canvas authority (see references/canvas-formats.md)
+    3. Paint recommendation: generated SVG prefers uppercase #RRGGBB plus channel-specific opacity; compatible alternatives remain non-blocking
+    4. foreignObject: Use <text> + <tspan> for manual line breaks
+=== 2026-11-01T03:11:57.341Z END run=272abc4ba918 elapsed_ms=2202 output_lines=175 retained=143 omitted=32 ===
+
+=== 2026-11-01T03:13:42.729Z PYTHON run=63c239351b44 ===
+cwd: C:\Users\alone\OneDrive\Desktop\tools
+argv: ["C:\\Program Files\\Python311\\python.exe", "C:\\Users\\alone\\OneDrive\\Desktop\\tools\\ppt-master\\skills\\ppt-master\\scripts\\svg_quality_checker.py", "C:\\Users\\alone\\OneDrive\\Desktop\\tools\\projects\\bachelor_C_revision_01_ppt169_20261101"]
+stdout:
+  [WARN] slide_01.svg - Passed (with warnings)
+     [WARN] Detected 3 paragraph-like line run(s) split across sibling <text> elements (<g id="table_group"> x=410.0, y=235.0..275.0, 2 lines; <g id="table_group"> x=410.0, y=345.0..385.0, 2 lines; <g id="table_group"> x=410.0, y=455.0..495.0, 2 lines). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy="0". Keep semantically independent text frames separate.
+  [WARN] slide_02.svg - Passed (with warnings)
+     [WARN] <text id="bb_txt"> exceeds <g id="bottom_banner"> data-pptx-bounds on the horizontal axis: content (80.0, 586.3)-(1236.4, 612.7), container (60.0, 535.0)-(1220.0, 630.0), overflow horizontal 1.4%, vertical 0.0% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text; ≈23.1 px per mixed char at 22px incl. headroom; ≈50 chars fit in 1160 px
+  [OK] slide_03.svg - Passed
+  [SUMMARY] Check Summary
+  Total files: 3
+    [OK] Fully passed: 1 (33%)
+    [WARN] With warnings: 2 (66%)
+    [ERROR] With errors: 1 (33%)
+  Provenance categories:
+    blocking: 1          hard findings; gate also requires exit 0
+    introduced: 2        advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 3 | text: 72 | images: 3 | icons: 0
+    Geometry: SVG elements 21 | native presets 0 | page-frame elements 0 | marker uses 0
+    [ERROR] Communication trace: design_spec.md §IX contains no Slide blocks.
+    1. XML well-formedness: write typography as raw Unicode (—, ©, →, NBSP); escape XML reserved chars as &amp; &lt; &gt; &quot; &apos; — never use HTML named entities like &nbsp; &mdash; &copy;
+    2. viewBox issues: root viewBox is the canvas authority (see references/canvas-formats.md)
+    3. Paint recommendation: generated SVG prefers uppercase #RRGGBB plus channel-specific opacity; compatible alternatives remain non-blocking
+    4. foreignObject: Use <text> + <tspan> for manual line breaks
+=== 2026-11-01T03:13:44.900Z END run=63c239351b44 elapsed_ms=2172 output_lines=54 retained=23 omitted=31 ===
+
+=== 2026-11-01T03:14:36.964Z PYTHON run=992d150b1cc7 ===
+cwd: C:\Users\alone\OneDrive\Desktop\tools
+argv: ["C:\\Program Files\\Python311\\python.exe", "C:\\Users\\alone\\OneDrive\\Desktop\\tools\\ppt-master\\skills\\ppt-master\\scripts\\svg_quality_checker.py", "C:\\Users\\alone\\OneDrive\\Desktop\\tools\\projects\\bachelor_C_revision_01_ppt169_20261101"]
+stdout:
+  [OK] slide_01.svg - Passed
+  [SUMMARY] Check Summary
+  Total files: 3
+    [OK] Fully passed: 3 (100%)
+    [WARN] With warnings: 0 (0%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 0        advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 3 | text: 69 | images: 3 | icons: 0
+    Geometry: SVG elements 21 | native presets 0 | page-frame elements 0 | marker uses 0
+=== 2026-11-01T03:14:39.118Z END run=992d150b1cc7 elapsed_ms=2156 output_lines=42 retained=14 omitted=28 ===
+
+=== 2026-11-01T03:14:44.108Z PYTHON run=d002dc490f47 ===
+cwd: C:\Users\alone\OneDrive\Desktop\tools
+argv: ["C:\\Program Files\\Python311\\python.exe", "C:\\Users\\alone\\OneDrive\\Desktop\\tools\\ppt-master\\skills\\ppt-master\\scripts\\svg_to_pptx.py", "C:\\Users\\alone\\OneDrive\\Desktop\\tools\\projects\\bachelor_C_revision_01_ppt169_20261101"]
+stderr:
+  Error: default release export requires a passing final SVG quality report for the current svg_output/; found not-provided.
+  Run: python3 skills/ppt-master/scripts/svg_quality_checker.py "C:\Users\alone\OneDrive\Desktop\tools\projects\bachelor_C_revision_01_ppt169_20261101" --canonical-authoring --stage final --json
+=== 2026-11-01T03:14:46.317Z END run=d002dc490f47 elapsed_ms=2202 output_lines=2 retained=2 omitted=0 ===
+
+=== 2026-11-01T03:14:50.513Z PYTHON run=b0129377a518 ===
+cwd: C:\Users\alone\OneDrive\Desktop\tools
+argv: ["C:\\Program Files\\Python311\\python.exe", "C:\\Users\\alone\\OneDrive\\Desktop\\tools\\ppt-master\\skills\\ppt-master\\scripts\\svg_quality_checker.py", "C:\\Users\\alone\\OneDrive\\Desktop\\tools\\projects\\bachelor_C_revision_01_ppt169_20261101", "--canonical-authoring", "--stage", "final", "--json"]
+stdout:
+  [WARN] slide_01.svg - Passed (with warnings)
+     [WARN] Noncanonical compact authoring: Visible text requires one direct root font-family default; semantic groups and text elements keep only real overrides (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (25 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): svg[1]:font-family None -> 'Microsoft YaHei, Arial, sans-serif'; slide_title:font-family 'Microsoft YaHei, Arial, sans-serif' -> None; th_c1:font-family 'Microsoft YaHei, Arial, sans-serif' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+  [WARN] slide_02.svg - Passed (with warnings)
+  [SUMMARY] Check Summary
+  Total files: 3
+    [OK] Fully passed: 0 (0%)
+    [WARN] With warnings: 3 (100%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 6        advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 3 | text: 69 | images: 3 | icons: 0
+    Geometry: SVG elements 21 | native presets 0 | page-frame elements 0 | marker uses 0
+  [REPORT] JSON quality report exported: C:\Users\alone\OneDrive\Desktop\tools\projects\bachelor_C_revision_01_ppt169_20261101\validation\svg_quality_report.json
+=== 2026-11-01T03:14:52.728Z END run=b0129377a518 elapsed_ms=2218 output_lines=55 retained=18 omitted=37 ===
+
+=== 2026-11-01T03:14:56.879Z PYTHON run=f5d3a28597e2 ===
+cwd: C:\Users\alone\OneDrive\Desktop\tools
+argv: ["C:\\Program Files\\Python311\\python.exe", "C:\\Users\\alone\\OneDrive\\Desktop\\tools\\ppt-master\\skills\\ppt-master\\scripts\\svg_to_pptx.py", "C:\\Users\\alone\\OneDrive\\Desktop\\tools\\projects\\bachelor_C_revision_01_ppt169_20261101"]
+stdout:
+  [Done] Saved: C:\Users\alone\OneDrive\Desktop\tools\projects\bachelor_C_revision_01_ppt169_20261101\exports\bachelor_C_revision_01_20261101_111458.pptx
+    [POSTFLIGHT] status=passed-with-warnings quality_gate=passed slides=3 warning_categories=1
+    [POSTFLIGHT][WARNING] quality_introduced_warnings=6
+    [PPTX] C:\Users\alone\OneDrive\Desktop\tools\projects\bachelor_C_revision_01_ppt169_20261101\exports\bachelor_C_revision_01_20261101_111458.pptx
+    [REPORT] C:\Users\alone\OneDrive\Desktop\tools\projects\bachelor_C_revision_01_ppt169_20261101\validation\bachelor_C_revision_01_20261101_111458.report.json
+=== 2026-11-01T03:15:00.621Z END run=f5d3a28597e2 elapsed_ms=3734 output_lines=30 retained=5 omitted=25 ===
+
+=== 2026-11-01T03:16:32.069Z PYTHON run=e68bb24cc20b ===
+cwd: C:\Users\alone\OneDrive\Desktop\tools
+argv: ["C:\\Program Files\\Python311\\python.exe", "C:\\Users\\alone\\OneDrive\\Desktop\\tools\\ppt-master\\skills\\ppt-master\\scripts\\svg_quality_checker.py", "C:\\Users\\alone\\OneDrive\\Desktop\\tools\\projects\\bachelor_C_revision_01_ppt169_20261101", "--canonical-authoring", "--stage", "final", "--json"]
+stdout:
+  [WARN] slide_01.svg - Passed (with warnings)
+     [WARN] Noncanonical compact authoring: Visible text requires one direct root font-family default; semantic groups and text elements keep only real overrides (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (25 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): svg[1]:font-family None -> 'Microsoft YaHei, Arial, sans-serif'; slide_title:font-family 'Microsoft YaHei, Arial, sans-serif' -> None; th_c1:font-family 'Microsoft YaHei, Arial, sans-serif' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] <text id="r_sum_txt"> exceeds <g id="table_group"> data-pptx-bounds on the horizontal axis: content (75.0, 535.6)-(792.6, 564.4), container (60.0, 130.0)-(790.0, 630.0), overflow horizontal 0.4%, vertical 0.0% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text; ≈25.6 px per mixed char at 24px incl. headroom; ≈28 chars fit in 730 px
+  [SUMMARY] Check Summary
+  Total files: 3
+    [OK] Fully passed: 0 (0%)
+    [WARN] With warnings: 3 (100%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 7        advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 3 | text: 69 | images: 3 | icons: 0
+    Geometry: SVG elements 21 | native presets 0 | page-frame elements 0 | marker uses 0
+  [REPORT] JSON quality report exported: C:\Users\alone\OneDrive\Desktop\tools\projects\bachelor_C_revision_01_ppt169_20261101\validation\svg_quality_report.json
+=== 2026-11-01T03:16:34.261Z END run=e68bb24cc20b elapsed_ms=2187 output_lines=56 retained=18 omitted=38 ===
+
+=== 2026-11-01T03:16:34.636Z PYTHON run=14d6047d8f64 ===
+cwd: C:\Users\alone\OneDrive\Desktop\tools
+argv: ["C:\\Program Files\\Python311\\python.exe", "C:\\Users\\alone\\OneDrive\\Desktop\\tools\\ppt-master\\skills\\ppt-master\\scripts\\svg_to_pptx.py", "C:\\Users\\alone\\OneDrive\\Desktop\\tools\\projects\\bachelor_C_revision_01_ppt169_20261101"]
+stdout:
+  [Done] Saved: C:\Users\alone\OneDrive\Desktop\tools\projects\bachelor_C_revision_01_ppt169_20261101\exports\bachelor_C_revision_01_20261101_111636.pptx
+    [POSTFLIGHT] status=passed-with-warnings quality_gate=passed slides=3 warning_categories=1
+    [POSTFLIGHT][WARNING] quality_introduced_warnings=7
+    [PPTX] C:\Users\alone\OneDrive\Desktop\tools\projects\bachelor_C_revision_01_ppt169_20261101\exports\bachelor_C_revision_01_20261101_111636.pptx
+    [REPORT] C:\Users\alone\OneDrive\Desktop\tools\projects\bachelor_C_revision_01_ppt169_20261101\validation\bachelor_C_revision_01_20261101_111636.report.json
+=== 2026-11-01T03:16:37.789Z END run=14d6047d8f64 elapsed_ms=3156 output_lines=30 retained=5 omitted=25 ===
+
+=== 2026-11-01T03:16:49.974Z PYTHON run=11887471c3e4 ===
+cwd: C:\Users\alone\OneDrive\Desktop\tools
+argv: ["C:\\Program Files\\Python311\\python.exe", "C:\\Users\\alone\\OneDrive\\Desktop\\tools\\ppt-master\\skills\\ppt-master\\scripts\\svg_quality_checker.py", "C:\\Users\\alone\\OneDrive\\Desktop\\tools\\projects\\bachelor_C_revision_01_ppt169_20261101", "--canonical-authoring", "--stage", "final", "--json"]
+stdout:
+  [WARN] slide_01.svg - Passed (with warnings)
+     [WARN] Noncanonical compact authoring: Visible text requires one direct root font-family default; semantic groups and text elements keep only real overrides (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (25 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): svg[1]:font-family None -> 'Microsoft YaHei, Arial, sans-serif'; slide_title:font-family 'Microsoft YaHei, Arial, sans-serif' -> None; th_c1:font-family 'Microsoft YaHei, Arial, sans-serif' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+  [WARN] slide_02.svg - Passed (with warnings)
+  [SUMMARY] Check Summary
+  Total files: 3
+    [OK] Fully passed: 0 (0%)
+    [WARN] With warnings: 3 (100%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 6        advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 3 | text: 69 | images: 3 | icons: 0
+    Geometry: SVG elements 21 | native presets 0 | page-frame elements 0 | marker uses 0
+  [REPORT] JSON quality report exported: C:\Users\alone\OneDrive\Desktop\tools\projects\bachelor_C_revision_01_ppt169_20261101\validation\svg_quality_report.json
+=== 2026-11-01T03:16:52.191Z END run=11887471c3e4 elapsed_ms=2219 output_lines=55 retained=18 omitted=37 ===
+
+=== 2026-11-01T03:16:52.587Z PYTHON run=39a2e359cb21 ===
+cwd: C:\Users\alone\OneDrive\Desktop\tools
+argv: ["C:\\Program Files\\Python311\\python.exe", "C:\\Users\\alone\\OneDrive\\Desktop\\tools\\ppt-master\\skills\\ppt-master\\scripts\\svg_to_pptx.py", "C:\\Users\\alone\\OneDrive\\Desktop\\tools\\projects\\bachelor_C_revision_01_ppt169_20261101"]
+stdout:
+  [Done] Saved: C:\Users\alone\OneDrive\Desktop\tools\projects\bachelor_C_revision_01_ppt169_20261101\exports\bachelor_C_revision_01_20261101_111654.pptx
+    [POSTFLIGHT] status=passed-with-warnings quality_gate=passed slides=3 warning_categories=1
+    [POSTFLIGHT][WARNING] quality_introduced_warnings=6
+    [PPTX] C:\Users\alone\OneDrive\Desktop\tools\projects\bachelor_C_revision_01_ppt169_20261101\exports\bachelor_C_revision_01_20261101_111654.pptx
+    [REPORT] C:\Users\alone\OneDrive\Desktop\tools\projects\bachelor_C_revision_01_ppt169_20261101\validation\bachelor_C_revision_01_20261101_111654.report.json
+=== 2026-11-01T03:16:55.727Z END run=39a2e359cb21 elapsed_ms=3140 output_lines=30 retained=5 omitted=25 ===

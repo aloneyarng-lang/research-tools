@@ -1,0 +1,6 @@
+alloy_composition,state,grain_size_nm,Bs_T,B800_T,Hc_A_m,effective_permeability_1kHz,resistivity_uOhm_m,core_loss_W15_50_W_kg,annealing_condition,source_locator
+Fe85Si2B8P4Cu1,Nanocrystalline,16,1.85,1.82,6.1,27000,0.727,0.25,"465 C, 600 s, vacuum","Kubota et al., J. Alloys Compd. 509S (2011) S416, Table 1"
+Fe83.3Si4B8P4Cu0.7,Nanocrystalline,10,1.80,1.76,4.6,27000,0.864,0.28,"475 C, 600 s, vacuum","Kubota et al., J. Alloys Compd. 509S (2011) S416, Table 1"
+Fe73.5Si13.5B9Nb3Cu1,Nanocrystalline (FINEMET),20,1.24,1.23,0.5,150000,1.150,-,"Optimal nanocrystallization anneal","Kubota et al., J. Alloys Compd. 509S (2011) S416, Table 1"
+Fe78Si9B13,Amorphous (Metglas 2605),-,1.54,1.49,2.6,10600,1.350,0.68,"380 C, 7.2 ks","Kubota et al., J. Alloys Compd. 509S (2011) S416, Table 1"
+Fe85.5B10Si2P2C0.5,Nanocrystalline (Li2021),21,1.87,-,12.0,15000,-,-,"500 C, 12 s, fast contact annealing","Li et al., Materials Today 42 (2021) 49-56, Fig 2"

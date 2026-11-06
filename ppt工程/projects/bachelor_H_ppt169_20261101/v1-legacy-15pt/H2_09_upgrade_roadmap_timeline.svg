@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="1280" height="8" fill="#0352A4"/>
+  
+  <!-- Header & Logo -->
+  <text x="60" y="52" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4" letter-spacing="1">候选稿 H2-09 · 升级演进时间轴</text>
+  <text x="60" y="90" font-size="28" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0F172A">软磁合金体系升级演化时间轴：从本科毕设到硕博深造</text>
+  <line x1="60" y1="108" x2="1220" y2="108" stroke="#CBD5E1" stroke-width="1.5"/>
+  <image href="../images/buaa_logo.png" x="1060" y="28" width="160" height="36" preserveAspectRatio="xMidYMid meet"/>
+
+  <!-- 3 Evolutionary Stage Columns -->
+  <!-- Phase 1: Bachelor Thesis -->
+  <g transform="translate(60, 126)">
+    <rect width="365" height="510" rx="6" fill="#F8FAFC" stroke="#0352A4" stroke-width="2"/>
+    <rect width="365" height="42" rx="6" fill="#0352A4"/>
+    <text x="16" y="28" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#FFFFFF">第一阶段：本科毕业设计 (当前基线)</text>
+
+    <g transform="translate(16, 60)">
+      <text x="0" y="24" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#059669">核心目标：放电物理机制解耦</text>
+      <text x="0" y="56" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• <tspan font-weight="bold" fill="#0352A4">基准合金：</tspan>Fe78Si9B13 (1K101) 标准条带；</text>
+      <text x="0" y="84" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• <tspan font-weight="bold" fill="#0352A4">物理焦点：</tspan>脉冲能量与电弧微熔滴破碎；</text>
+      <text x="0" y="112" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• <tspan font-weight="bold" fill="#0352A4">关键表征：</tspan>SEM微球化率、XRD非晶相、VSM；</text>
+      <text x="0" y="140" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• <tspan font-weight="bold" fill="#0352A4">实验环境：</tspan>利用现有70V电源与常温水槽。</text>
+
+      <line x1="0" y1="165" x2="333" y2="165" stroke="#E2E8F0" stroke-width="1"/>
+
+      <rect y="180" width="333" height="135" rx="4" fill="#FFFFFF" stroke="#0352A4" stroke-width="1.5"/>
+      <text x="12" y="32" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4">达成的科学产出：</text>
+      <text x="12" y="62" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#0F172A">① 建立单脉冲能量-D50控制方程；</text>
+      <text x="12" y="90" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#0F172A">② 验证原位 ~40 nm 绝缘层形成机制；</text>
+      <text x="12" y="118" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#0F172A">③ 完成 100% 严谨闭环的本科毕业论文。</text>
+
+      <rect y="330" width="333" height="75" rx="4" fill="#EBF3FB"/>
+      <text x="12" y="32" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4">时间周期：</text>
+      <text x="12" y="58" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">3~4 个月完成全部实验与答辩</text>
+    </g>
+  </g>
+
+  <!-- Phase 2: Master Degree -->
+  <g transform="translate(457, 126)">
+    <rect width="365" height="510" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+    <rect width="365" height="42" rx="6" fill="#EBF3FB"/>
+    <text x="16" y="28" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4">第二阶段：硕士研究生 (进阶升级)</text>
+
+    <g transform="translate(16, 60)">
+      <text x="0" y="24" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0F172A">核心目标：纳米晶化组织调控</text>
+      <text x="0" y="56" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• <tspan font-weight="bold" fill="#0352A4">升级合金：</tspan>Fe-Si-B-Cu-Nb (1K107) 前驱体；</text>
+      <text x="0" y="84" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• <tspan font-weight="bold" fill="#0352A4">新增装备：</tspan>高真空/可控纯氮保护退火炉；</text>
+      <text x="0" y="112" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• <tspan font-weight="bold" fill="#0352A4">关键表征：</tspan>TEM 晶粒分析(~10nm)、高频损耗；</text>
+      <text x="0" y="140" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• <tspan font-weight="bold" fill="#0352A4">工艺难点：</tspan>解决微细粉末在550℃防烧结钝化。</text>
+
+      <line x1="0" y1="165" x2="333" y2="165" stroke="#E2E8F0" stroke-width="1"/>
+
+      <rect y="180" width="333" height="135" rx="4" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+      <text x="12" y="32" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4">达成的科学产出：</text>
+      <text x="12" y="62" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">① 研制出低损耗纳米晶磁粉芯；</text>
+      <text x="12" y="90" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">② 探明Nb阻碍晶界迁移的动力学方程；</text>
+      <text x="12" y="118" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">③ 发表高水平SCI学术论文。</text>
+
+      <rect y="330" width="333" height="75" rx="4" fill="#F1F5F9"/>
+      <text x="12" y="32" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4">时间周期：</text>
+      <text x="12" y="58" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">1~2 年系统深入科研训练</text>
+    </g>
+  </g>
+
+  <!-- Phase 3: PhD / Future -->
+  <g transform="translate(855, 126)">
+    <rect width="365" height="510" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+    <rect width="365" height="42" rx="6" fill="#EBF3FB"/>
+    <text x="16" y="28" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4">第三阶段：博士/国家专项 (前沿极限)</text>
+
+    <g transform="translate(16, 60)">
+      <text x="0" y="24" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0F172A">核心目标：极端装备与高Bs极限</text>
+      <text x="0" y="56" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• <tspan font-weight="bold" fill="#0352A4">前沿合金：</tspan>Fe-Si-B-P-Cu / Fe-B-Si-P-C；</text>
+      <text x="0" y="84" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• <tspan font-weight="bold" fill="#0352A4">核心装备：</tspan>自主研制秒级接触式/流态快热炉；</text>
+      <text x="0" y="112" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• <tspan font-weight="bold" fill="#0352A4">极限指标：</tspan>Bs > 1.85 T，兼顾低铁损；</text>
+      <text x="0" y="140" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• <tspan font-weight="bold" fill="#0352A4">产业对标：</tspan>对标第三代半导体高频电感需求。</text>
+
+      <line x1="0" y1="165" x2="333" y2="165" stroke="#E2E8F0" stroke-width="1"/>
+
+      <rect y="180" width="333" height="135" rx="4" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+      <text x="12" y="32" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4">达成的重大意义：</text>
+      <text x="12" y="62" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">① 突破高Fe纳米晶快热产业化瓶颈；</text>
+      <text x="12" y="90" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">② 摆脱对关键稀有金属Nb的依赖；</text>
+      <text x="12" y="118" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">③ 申请国家核心发明专利。</text>
+
+      <rect y="330" width="333" height="75" rx="4" fill="#F1F5F9"/>
+      <text x="12" y="32" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4">时间周期：</text>
+      <text x="12" y="58" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">3~4 年国家自然科学基金攻关</text>
+    </g>
+  </g>
+
+  <!-- Footer Info -->
+  <text x="60" y="680" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#64748B">北京航空航天大学 本科毕业设计材料选型论证 · 批次H候选稿</text>
+  <text x="1160" y="680" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4">第 20 页</text>
+</svg>

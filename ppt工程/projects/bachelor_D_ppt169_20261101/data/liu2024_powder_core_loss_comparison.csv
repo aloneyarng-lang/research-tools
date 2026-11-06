@@ -1,0 +1,4 @@
+sample_id,nominal_formula,initial_ribbon_state,powder_xrd_phase,resin_wt_pct,compaction_MPa,anneal_treatment,mu_e_1kHz,Pcv_mW_per_cm3_100kHz_50mT,source
+FeSiB-SS,Fe78Si9B13,Amorphous,Amorphous,1.0,800,423K 1h + 673K 1h (N2),28.2,59.1,Liu2024 JMPT p3 & p8-9 Fig5
+FeSiBCuNb-SS,Fe73.5Si13.5B9Cu1Nb3,Amorphous,Amorphous,1.0,800,423K 1h + 673K 1h (N2),28.5,70.1,Liu2024 JMPT p3 & p8-9 Fig5
+FeSi-SS,Fe94.2Si5.8,Crystalline,Crystalline,1.0,800,423K 1h + 673K 1h (N2),not_reported,122.6,Liu2024 JMPT p3 & p8-9 Fig5

@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="1280" height="8" fill="#0352A4"/>
+  
+  <!-- Header & Logo -->
+  <text x="60" y="52" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4" letter-spacing="1">候选稿 H1-03 · 基线选择现实依据</text>
+  <text x="60" y="90" font-size="28" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0F172A">首选Fe78Si9B13基线体系的四大现实依据与实验保障</text>
+  <line x1="60" y1="108" x2="1220" y2="108" stroke="#CBD5E1" stroke-width="1.5"/>
+  <image href="../images/buaa_logo.png" x="1060" y="28" width="160" height="36" preserveAspectRatio="xMidYMid meet"/>
+
+  <!-- 4 Feature Cards Layout: 2x2 Grid -->
+  <!-- Card 1: Raw Material -->
+  <g transform="translate(60, 126)">
+    <rect width="565" height="240" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+    <rect width="565" height="40" rx="6" fill="#EBF3FB"/>
+    <text x="20" y="27" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4">1. 原料供应链极成熟，杜绝源头缺陷</text>
+    
+    <text x="24" y="75" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0F172A">国家标准规范牌号 (GB/T 15019-2017 · 1K101)</text>
+    <text x="24" y="110" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 商业非晶薄带现货充足，厚度稳定（~30 μm，公差±2 μm）；</text>
+    <text x="24" y="142" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 机械连续送料顺畅，无自铸棒材/板材的缩孔与脆裂问题；</text>
+    <text x="24" y="174" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 避免自配母合金熔炼烧损带来的未知成分偏差。</text>
+    <text x="24" y="215" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#64748B">来源核验：GB/T 15019-2017 标准牌号规范；JMPT 2024原料对照</text>
+  </g>
+
+  <!-- Card 2: Direct Process Evidence -->
+  <g transform="translate(655, 126)">
+    <rect width="565" height="240" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+    <rect width="565" height="40" rx="6" fill="#EBF3FB"/>
+    <text x="20" y="27" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4">2. 放电制粉完全同工艺直接文献闭环</text>
+
+    <text x="24" y="75" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0F172A">水介质条带脉冲放电实测验证 (Liu 2024 JMPT)</text>
+    <text x="24" y="110" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 原型文献采用完全相同的条带正极+旋转石墨负极+纯水体系；</text>
+    <text x="24" y="142" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 明确证实制备出粒径 3~6 μm 的高球形度非晶微球；</text>
+    <text x="24" y="174" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 实验路径具备明确复现参照系，非未经检验的假想方案。</text>
+    <text x="24" y="215" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#64748B">来源核验：JMPT 333 (2024) 118610; 事实库 F001-F005</text>
+  </g>
+
+  <!-- Card 3: Non-crystalline Stability -->
+  <g transform="translate(60, 386)">
+    <rect width="565" height="240" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+    <rect width="565" height="40" rx="6" fill="#EBF3FB"/>
+    <text x="20" y="27" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4">3. 热力学高非晶形成能力与组织稳定性</text>
+
+    <text x="24" y="75" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0F172A">近共晶配方提供极强抗结晶驱动力</text>
+    <text x="24" y="110" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• Fe78Si9B13深共晶区液相流动性佳，放电微熔滴表面张力均匀；</text>
+    <text x="24" y="142" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 水介质冷速下临界冷却速率低，全粒径范围保持100%非晶弥散；</text>
+    <text x="24" y="174" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 不会在放电局部热影响区析出脆性金属间化合物或α-Fe硬磁相。</text>
+    <text x="24" y="215" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#64748B">来源核验：JMPT 2024 Fig.5a XRD结果及非晶弥散峰确认</text>
+  </g>
+
+  <!-- Card 4: Clear Characterization Loop -->
+  <g transform="translate(655, 386)">
+    <rect width="565" height="240" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+    <rect width="565" height="40" rx="6" fill="#EBF3FB"/>
+    <text x="20" y="27" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4">4. 表征指标基线完备，易于严谨对齐</text>
+
+    <text x="24" y="75" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0F172A">校内外基础测试闭环可直接比对评价</text>
+    <text x="24" y="110" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• XRD弥散宽峰（~44°）、DSC晶化起始温度Tx具有权威参照；</text>
+    <text x="24" y="142" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 室温VSM磁滞回线饱和磁化强度 Ms (~1.56 T) 指标明确；</text>
+    <text x="24" y="174" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 极大提高本科论文实验数据真实性核验的置信度。</text>
+    <text x="24" y="215" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#64748B">来源核验：JMPT 2024 Fig.5b 磁滞回线及对应母带VSM对照</text>
+  </g>
+
+  <!-- Footer Info -->
+  <text x="60" y="680" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#64748B">北京航空航天大学 本科毕业设计材料选型论证 · 批次H候选稿</text>
+  <text x="1170" y="680" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4">第 3 页</text>
+</svg>

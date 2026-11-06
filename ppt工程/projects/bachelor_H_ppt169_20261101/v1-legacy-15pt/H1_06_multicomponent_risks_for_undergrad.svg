@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="1280" height="8" fill="#0352A4"/>
+  
+  <!-- Header & Logo -->
+  <text x="60" y="52" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4" letter-spacing="1">候选稿 H1-06 · 实验工程风险分析</text>
+  <text x="60" y="90" font-size="28" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0F172A">多元微合金化对本科放电制粉实验的工程风险传导机制</text>
+  <line x1="60" y1="108" x2="1220" y2="108" stroke="#CBD5E1" stroke-width="1.5"/>
+  <image href="../images/buaa_logo.png" x="1060" y="28" width="160" height="36" preserveAspectRatio="xMidYMid meet"/>
+
+  <!-- 3 Horizontal Risk Columns -->
+  <!-- Risk 1 -->
+  <g transform="translate(60, 126)">
+    <rect width="365" height="510" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+    <rect width="365" height="42" rx="6" fill="#FEE2E2"/>
+    <text x="16" y="28" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#B91C1C">风险 1：电弧选择性烧损</text>
+
+    <g transform="translate(16, 60)">
+      <text x="0" y="24" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0F172A">元素蒸发导致化学计量失真</text>
+      <text x="0" y="60" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• 等离子体通道瞬态达数千度；</text>
+      <text x="0" y="92" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• P/C低沸点组分极易在电弧中气化；<tspan x="0" dy="24">• 导致放电粉末成分严重偏离母带；</tspan><tspan x="0" dy="24">• JMST证实不同粒径间轻元素严重漂移。</tspan></text>
+
+      <rect y="295" width="333" height="120" rx="4" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+      <text x="12" y="32" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#C00000">本科后果：</text>
+      <text x="12" y="62" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#7F1D1D">粉体成分实际完全不可知，动摇论文根基。</text>
+    </g>
+  </g>
+
+  <!-- Risk 2 -->
+  <g transform="translate(457, 126)">
+    <rect width="365" height="510" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+    <rect width="365" height="42" rx="6" fill="#FEE2E2"/>
+    <text x="16" y="28" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#B91C1C">风险 2：轻元素表征壁垒</text>
+
+    <g transform="translate(16, 60)">
+      <text x="0" y="24" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0F172A">常规校内设备难以精确检出</text>
+      <text x="0" y="60" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• EDS对B/C/P/O轻元素误差极大；<tspan x="0" dy="24">• JMST作者明确声明EDS不可作定量依据，</tspan><tspan x="0" dy="24">  必须依赖专用的C/S与O/N/H分析仪；</tspan><tspan x="0" dy="24">• 本科毕设缺乏专用高频分析机时与经费。</tspan></text>
+
+      <rect y="295" width="333" height="120" rx="4" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+      <text x="12" y="32" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#C00000">本科后果：</text>
+      <text x="12" y="62" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#7F1D1D">无法提供定量凭证，难经答辩审查。</text>
+    </g>
+  </g>
+
+  <!-- Risk 3 -->
+  <g transform="translate(855, 126)">
+    <rect width="365" height="510" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+    <rect width="365" height="42" rx="6" fill="#EBF3FB"/>
+    <text x="16" y="28" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4">基线优势：Fe-Si-B单相容限</text>
+
+    <g transform="translate(16, 60)">
+      <text x="0" y="24" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0F172A">三元共晶系带来超宽工艺窗口</text>
+      <text x="0" y="60" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#334155">• Fe78Si9B13仅含三元素，沸点匹配优；<tspan x="0" dy="24">• 无微量添加剂在电弧中的复杂副反应；</tspan><tspan x="0" dy="24">• 单相非晶抗析晶容限极高，水冷不析晶；</tspan><tspan x="0" dy="24">• 实验重复性达到最高级别，闭环确定。</tspan></text>
+
+      <rect y="295" width="333" height="120" rx="4" fill="#FFFFFF" stroke="#0352A4" stroke-width="1.5"/>
+      <text x="12" y="32" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4">研判收束：</text>
+      <text x="12" y="62" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#0F172A">Fe-Si-B是本科唯一能实现全闭环的确定路线。</text>
+    </g>
+  </g>
+
+  <!-- Footer Info -->
+  <text x="60" y="680" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" fill="#64748B">北京航空航天大学 本科毕业设计材料选型论证 · 批次H候选稿</text>
+  <text x="1170" y="680" font-size="18" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="bold" fill="#0352A4">第 6 页</text>
+</svg>

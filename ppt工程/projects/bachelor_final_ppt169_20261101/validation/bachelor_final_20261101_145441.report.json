@@ -1,0 +1,206 @@
+{
+  "schema": "ppt-master.pptx-postflight-report.v1",
+  "status": "passed",
+  "output": {
+    "path": "C:\\Users\\alone\\OneDrive\\Desktop\\tools\\projects\\bachelor_final_ppt169_20261101\\exports\\bachelor_final_20261101_145441.pptx",
+    "bytes": 287491
+  },
+  "source": {
+    "svg_slide_count": 9,
+    "layout_definition_count": 0,
+    "fingerprint": {
+      "algorithm": "sha256",
+      "digest": "2f61b99b667a820feaa139ef0b54ba288186f61a900093e227c35dcb6cdef817",
+      "file_count": 9,
+      "files": [
+        {
+          "file": "01_selection.svg",
+          "sha256": "aa16c8f048b68b58b803473dcdba43c814075005a1e994b1fcc15104a1d04303"
+        },
+        {
+          "file": "02_state.svg",
+          "sha256": "9e8314001346dbaef4e500dd82a3bb09a2161f7f8e571e48711f4db7e2cbda8b"
+        },
+        {
+          "file": "03_scope.svg",
+          "sha256": "931d7b76391e04d3cf30246f4d6e226cbcf9f0eecfc0f1fc59b828f79a34624e"
+        },
+        {
+          "file": "04_energy.svg",
+          "sha256": "d6a5439463f01227d83474a6035c32f4fbda581451d228d42d25fe2a220db3e2"
+        },
+        {
+          "file": "05_xrd.svg",
+          "sha256": "0fb69e280e513fc8d6679e1e5587ff35ca81a401d2fb060ff68c4890daf20e4c"
+        },
+        {
+          "file": "06_loss.svg",
+          "sha256": "491b2bbb163d804b751a649f5dd1345a8daeabda9193170ddbd4f2fdbb20c497"
+        },
+        {
+          "file": "07_high_fe.svg",
+          "sha256": "5bd022e1b7808a4ea94b702f3ee681aed70881c960ab06439e59d78b507bcab7"
+        },
+        {
+          "file": "08_experiment.svg",
+          "sha256": "26039d2c59bef76f2354933b97bef98f46c5b4b82177f5d730acee13fca89048"
+        },
+        {
+          "file": "09_validation.svg",
+          "sha256": "90fc53299b9fce9271c14dd062a685338e112024f368edcab6e600b09d2091e5"
+        }
+      ]
+    },
+    "authoring_roundtrip": null
+  },
+  "package": {
+    "zip_integrity": "passed",
+    "corrupt_member": null,
+    "slides": 9,
+    "notes": 9,
+    "masters": 1,
+    "layouts": 1
+  },
+  "checks": {
+    "zip_integrity": "passed",
+    "slide_count": "passed",
+    "internal_relationships": "enforced-at-build",
+    "structured_package": "not-applicable",
+    "transitions": "enforced-at-build",
+    "animations": "enforced-at-build",
+    "project_svg_contract": "enforced-at-build",
+    "compatibility_normalization": "not-applicable",
+    "authoring_roundtrip": "not-applicable",
+    "quality_gate": "passed",
+    "quality_warnings": "passed",
+    "template_tokens": "passed",
+    "external_images": "passed",
+    "font_portability": "passed"
+  },
+  "quality": {
+    "status": "loaded",
+    "path": "projects\\bachelor_final_ppt169_20261101\\validation\\svg_quality_report.json",
+    "schema": "ppt-master.svg-quality-report.v1",
+    "stage": "final",
+    "source_match": "passed",
+    "source_fingerprint": {
+      "algorithm": "sha256",
+      "digest": "2f61b99b667a820feaa139ef0b54ba288186f61a900093e227c35dcb6cdef817",
+      "file_count": 9,
+      "files": [
+        {
+          "file": "01_selection.svg",
+          "sha256": "aa16c8f048b68b58b803473dcdba43c814075005a1e994b1fcc15104a1d04303"
+        },
+        {
+          "file": "02_state.svg",
+          "sha256": "9e8314001346dbaef4e500dd82a3bb09a2161f7f8e571e48711f4db7e2cbda8b"
+        },
+        {
+          "file": "03_scope.svg",
+          "sha256": "931d7b76391e04d3cf30246f4d6e226cbcf9f0eecfc0f1fc59b828f79a34624e"
+        },
+        {
+          "file": "04_energy.svg",
+          "sha256": "d6a5439463f01227d83474a6035c32f4fbda581451d228d42d25fe2a220db3e2"
+        },
+        {
+          "file": "05_xrd.svg",
+          "sha256": "0fb69e280e513fc8d6679e1e5587ff35ca81a401d2fb060ff68c4890daf20e4c"
+        },
+        {
+          "file": "06_loss.svg",
+          "sha256": "491b2bbb163d804b751a649f5dd1345a8daeabda9193170ddbd4f2fdbb20c497"
+        },
+        {
+          "file": "07_high_fe.svg",
+          "sha256": "5bd022e1b7808a4ea94b702f3ee681aed70881c960ab06439e59d78b507bcab7"
+        },
+        {
+          "file": "08_experiment.svg",
+          "sha256": "26039d2c59bef76f2354933b97bef98f46c5b4b82177f5d730acee13fca89048"
+        },
+        {
+          "file": "09_validation.svg",
+          "sha256": "90fc53299b9fce9271c14dd062a685338e112024f368edcab6e600b09d2091e5"
+        }
+      ]
+    },
+    "summary": {
+      "total": 9,
+      "passed": 9,
+      "warnings": 0,
+      "errors": 0
+    },
+    "categories": {
+      "blocking": {
+        "count": 0,
+        "issues": []
+      },
+      "introduced": {
+        "count": 0,
+        "issues": []
+      },
+      "inherited": {
+        "count": 0,
+        "issues": []
+      },
+      "source-import": {
+        "count": 0,
+        "summary": {
+          "warning_count": 0,
+          "by_code": {}
+        }
+      }
+    }
+  },
+  "resources": {
+    "unresolved_template_tokens": [],
+    "fonts": {
+      "stacks": [
+        "Microsoft YaHei, Arial"
+      ],
+      "generic_only_stacks": [],
+      "unsafe_exported_faces": []
+    },
+    "images": {
+      "data_uri": 0,
+      "local": 10,
+      "external": 0,
+      "external_references": []
+    }
+  },
+  "export_policy": {
+    "project_svg_contract": "strict",
+    "dangerous_normalization_count": 0
+  },
+  "deck_motion": {
+    "transition": {
+      "effect": null,
+      "effect_options": {},
+      "duration": 0.4,
+      "auto_advance": null,
+      "sound": null
+    },
+    "animation": {
+      "effect": "none",
+      "effect_request": null,
+      "duration": 0.4,
+      "stagger": 0.5,
+      "trigger": "after-previous"
+    },
+    "cli_overrides": {
+      "transition": false,
+      "transition_duration": false,
+      "auto_advance": false,
+      "transition_sound": false,
+      "animation": false,
+      "animation_duration": false,
+      "animation_stagger": false,
+      "animation_trigger": false
+    },
+    "narration_timings": false
+  },
+  "backup_path": "C:\\Users\\alone\\OneDrive\\Desktop\\tools\\projects\\bachelor_final_ppt169_20261101\\backup\\20261101_145441\\svg_output",
+  "conversion_trace_path": null
+}

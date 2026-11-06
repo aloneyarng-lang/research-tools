@@ -1,0 +1,5 @@
+system_category,representative_formula,primary_phase_mechanism,raw_material_availability,water_spark_discharge_evidence,post_treatment_dependency,bachelor_thesis_assessment,judgment_role
+Fe-Si-B,Fe78Si9B13 (1K101),单一非晶相/高玻璃形成能力/典型金属-类金属体系,成熟商业化条带(安泰科技等)/供货稳定低门槛,直接具备水介质条带放电实验(Liu 2024 JMPT)/D50=3.9-5.9um,放电后即为非晶态/无需高温纳米化结晶退火,最佳基准材料/变量唯一/易出可闭环结果,推荐首选基准
+Fe-Si-B-Cu-Nb,Fe73.5Si13.5B9Cu1Nb3 (1K107),Cu富集形核+Nb偏析抑制长大/依赖受控退火析出纳米晶,商业化非晶前驱体条带易得,直接具备同工况水介质放电数据/同粉芯Pcv=70.1 mW/cm3,必须经历精密退火方能纳晶化/放电态仍为非晶,理想成分对比样/可探究元素对放电形貌与氧层的影响,推荐作为成分对照
+High-Fe (Fe-Si-B-P-Cu / Fe-B-Si-P-C),Fe85Si2B8P4Cu1 / Fe85.5B10Si2P2C0.5,高Fe基体+P/Cu协同形核或淬态原子团簇形核/Bs达1.85-1.87T,需实验室熔炼自制或特殊定制/市售工业宽带极少,无水介质条带放电制粉实测数据/仅见熔态快淬带材,极度依赖445-465C窄温区或12s接触式秒级快退火,本科周期硬件壁垒高/工艺变量耦合过大,列为扩展与展望
+Cr/Co/Refractory modified,Fe-Cr-Si-B / Fe-Co-B / Fe-Zr-B,Cr增电阻耐蚀但降Bs与Tc; Co提Tc与Bs但成本极高且磁致伸缩大,多为非标特种材料/定制成本高周期长,缺乏水介质连续条带放电直接证据,依赖特定气氛热处理及成分精准控制,本科毕设难以解耦多元素效应/偏离工艺核心,不建议选为主线

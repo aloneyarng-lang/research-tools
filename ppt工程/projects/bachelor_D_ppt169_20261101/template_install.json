@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "project": "C:\\Users\\alone\\OneDrive\\Desktop\\tools\\projects\\bachelor_D_ppt169_20261101",
+  "selection_sha256": null,
+  "roots": [
+    {
+      "workspace_root": "C:\\Users\\alone\\OneDrive\\Desktop\\tools\\ppt工程\\ppt-master\\skills\\ppt-master\\templates\\styles\\reference-research-blue",
+      "source": "library",
+      "kinds": [
+        "style"
+      ],
+      "specs": [
+        {
+          "kind": "style",
+          "id": "reference-research-blue",
+          "path": "templates/design_spec.md"
+        }
+      ]
+    }
+  ],
+  "installed_specs": [
+    "design_spec.style.reference-research-blue.md"
+  ],
+  "active_roster": null
+}
